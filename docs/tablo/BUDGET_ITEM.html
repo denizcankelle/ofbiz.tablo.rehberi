@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BUDGET_ITEM tablosu: Bütçe kalemleri | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz BUDGET_ITEM tablosu: Bütçe kalemleri. 6 alanın Türkçe açıklaması ve tipi: BUDGET_ID, BUDGET_ITEM_SEQ_ID, BUDGET_ITEM_TYPE_ID, AMOUNT, PURPOSE, JUSTIFICATION.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/BUDGET_ITEM.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/BUDGET_ITEM.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/BUDGET_ITEM.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Tablo Rehberi", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "BUDGET_ITEM", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/BUDGET_ITEM.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Tablo Rehberi</a> / <a href="../tablolar.html#m15">Muhasebe ve Bütçe</a></nav>
+<h1><code>BUDGET_ITEM</code> tablosu</h1>
+<p>Bütçe kalemleri. Apache OFBiz veritabanında, Muhasebe ve Bütçe modülünde yer alır.</p>
+<p>Birincil anahtar: <code>BUDGET_ID + BUDGET_ITEM_SEQ_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>BUDGET_ID</code></td><td>Bütçe</td><td>varchar (20)</td></tr>
+<tr><td><code>BUDGET_ITEM_SEQ_ID</code></td><td>Bütçe kalemi numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>BUDGET_ITEM_TYPE_ID</code></td><td>Bütçe kalemi türü</td><td>varchar (20)</td></tr>
+<tr><td><code>AMOUNT</code></td><td>Tutar</td><td>numeric (18,2)</td></tr>
+<tr><td><code>PURPOSE</code></td><td>Amaç</td><td>varchar (255)</td></tr>
+<tr><td><code>JUSTIFICATION</code></td><td>Gerekçe</td><td>varchar (255)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>BUDGET_ID</code></td><td><a href="BUDGET.html"><code>BUDGET</code></a></td><td>BUDGET_ID ile eşleşir</td></tr>
+<tr><td><code>BUDGET_ITEM_TYPE_ID</code></td><td><a href="BUDGET_ITEM_TYPE.html"><code>BUDGET_ITEM_TYPE</code></a></td><td>BUDGET_ITEM_TYPE_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="REQUIREMENT_BUDGET_ALLOCATION.html"><code>REQUIREMENT_BUDGET_ALLOCATION</code></a>, <a href="PAYMENT_BUDGET_ALLOCATION.html"><code>PAYMENT_BUDGET_ALLOCATION</code></a>, <a href="BUDGET_ITEM_ATTRIBUTE.html"><code>BUDGET_ITEM_ATTRIBUTE</code></a>, <a href="BUDGET_REVISION_IMPACT.html"><code>BUDGET_REVISION_IMPACT</code></a>, <a href="BUDGET_SCENARIO_APPLICATION.html"><code>BUDGET_SCENARIO_APPLICATION</code></a>, <a href="EMPL_POSITION.html"><code>EMPL_POSITION</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/moduller/16-muhasebe.md#budget_item">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Apache OFBiz kaynak koduna göre hazırlandı (Aralık 2026). Tablolar sürüme ve yüklü eklentilere göre değişir. Resmî OFBiz dokümanı değildir. Apache OFBiz, Apache Software Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/BUDGET_ITEM.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>COMMUNICATION_EVENT tablosu: Görüşme, e-posta ve mesaj kayıtları | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz COMMUNICATION_EVENT tablosu: Görüşme, e-posta ve mesaj kayıtları. 27 alanın Türkçe açıklaması ve tipi: COMMUNICATION_EVENT_ID, COMMUNICATION_EVENT_TYPE_ID, ORIG_COMM_EVENT_ID, PARENT_COMM_EVENT_ID, STATUS_ID, CONTACT_MECH_TYPE_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/COMMUNICATION_EVENT.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/COMMUNICATION_EVENT.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/COMMUNICATION_EVENT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Tablo Rehberi", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "COMMUNICATION_EVENT", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/COMMUNICATION_EVENT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Tablo Rehberi</a> / <a href="../tablolar.html#m1">Adres ve İletişim</a></nav>
+<h1><code>COMMUNICATION_EVENT</code> tablosu</h1>
+<p>Görüşme, e-posta ve mesaj kayıtları. Apache OFBiz veritabanında, Adres ve İletişim modülünde yer alır.</p>
+<p>Birincil anahtar: <code>COMMUNICATION_EVENT_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>COMMUNICATION_EVENT_ID</code></td><td>Kaydın kodu (birincil anahtar)</td><td>varchar (20)</td></tr>
+<tr><td><code>COMMUNICATION_EVENT_TYPE_ID</code></td><td>Görüşme türü</td><td>varchar (20)</td></tr>
+<tr><td><code>ORIG_COMM_EVENT_ID</code></td><td>İlk görüşme</td><td>varchar (20)</td></tr>
+<tr><td><code>PARENT_COMM_EVENT_ID</code></td><td>Yanıtlanan görüşme</td><td>varchar (20)</td></tr>
+<tr><td><code>STATUS_ID</code></td><td>Durum kodu</td><td>varchar (20)</td></tr>
+<tr><td><code>CONTACT_MECH_TYPE_ID</code></td><td>İletişim bilgisi türü</td><td>varchar (20)</td></tr>
+<tr><td><code>CONTACT_MECH_ID_FROM</code></td><td>Gönderenin iletişim bilgisi</td><td>varchar (20)</td></tr>
+<tr><td><code>CONTACT_MECH_ID_TO</code></td><td>Alıcının iletişim bilgisi</td><td>varchar (20)</td></tr>
+<tr><td><code>ROLE_TYPE_ID_FROM</code></td><td>İlk tarafın rolü</td><td>varchar (20)</td></tr>
+<tr><td><code>ROLE_TYPE_ID_TO</code></td><td>İkinci tarafın rolü</td><td>varchar (20)</td></tr>
+<tr><td><code>PARTY_ID_FROM</code></td><td>İlişkinin ilk tarafı</td><td>varchar (20)</td></tr>
+<tr><td><code>PARTY_ID_TO</code></td><td>İlişkinin ikinci tarafı</td><td>varchar (20)</td></tr>
+<tr><td><code>ENTRY_DATE</code></td><td>Kayıt tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>DATETIME_STARTED</code></td><td>Başlama zamanı</td><td>timestamptz</td></tr>
+<tr><td><code>DATETIME_ENDED</code></td><td>Bitiş zamanı</td><td>timestamptz</td></tr>
+<tr><td><code>SUBJECT</code></td><td>Konu</td><td>varchar (255)</td></tr>
+<tr><td><code>CONTENT_MIME_TYPE_ID</code></td><td>İçeriğin dosya türü</td><td>varchar (255)</td></tr>
+<tr><td><code>CONTENT</code></td><td>İçerik metni</td><td>text</td></tr>
+<tr><td><code>NOTE</code></td><td>Not</td><td>varchar (255)</td></tr>
+<tr><td><code>REASON_ENUM_ID</code></td><td>Neden</td><td>varchar (20)</td></tr>
+<tr><td><code>CONTACT_LIST_ID</code></td><td>İletişim listesi</td><td>varchar (20)</td></tr>
+<tr><td><code>HEADER_STRING</code></td><td>E-posta başlıkları</td><td>text</td></tr>
+<tr><td><code>FROM_STRING</code></td><td>Gönderen</td><td>text</td></tr>
+<tr><td><code>TO_STRING</code></td><td>Alıcı</td><td>text</td></tr>
+<tr><td><code>CC_STRING</code></td><td>Bilgi (CC)</td><td>text</td></tr>
+<tr><td><code>BCC_STRING</code></td><td>Gizli (BCC)</td><td>text</td></tr>
+<tr><td><code>MESSAGE_ID</code></td><td>E-posta ileti kimliği</td><td>varchar (255)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>COMMUNICATION_EVENT_TYPE_ID</code></td><td><a href="COMMUNICATION_EVENT_TYPE.html"><code>COMMUNICATION_EVENT_TYPE</code></a></td><td>COMMUNICATION_EVENT_TYPE_ID ile eşleşir</td></tr>
+<tr><td><code>PARTY_ID_TO</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>PARTY_ID ile eşleşir</td></tr>
+<tr><td><code>ROLE_TYPE_ID_TO</code></td><td><a href="ROLE_TYPE.html"><code>ROLE_TYPE</code></a></td><td>ROLE_TYPE_ID ile eşleşir</td></tr>
+<tr><td><code>ROLE_TYPE_ID_TO</code></td><td><a href="PARTY_ROLE.html"><code>PARTY_ROLE</code></a></td><td>PARTY_ID_TO, ROLE_TYPE_ID_TO birlikte eşleşir</td></tr>
+<tr><td><code>PARTY_ID_FROM</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>PARTY_ID ile eşleşir</td></tr>
+<tr><td><code>ROLE_TYPE_ID_FROM</code></td><td><a href="ROLE_TYPE.html"><code>ROLE_TYPE</code></a></td><td>ROLE_TYPE_ID ile eşleşir</td></tr>
+<tr><td><code>ROLE_TYPE_ID_FROM</code></td><td><a href="PARTY_ROLE.html"><code>PARTY_ROLE</code></a></td><td>PARTY_ID_FROM, ROLE_TYPE_ID_FROM birlikte eşleşir</td></tr>
+<tr><td><code>STATUS_ID</code></td><td><a href="STATUS_ITEM.html"><code>STATUS_ITEM</code></a></td><td>STATUS_ID ile eşleşir</td></tr>
+<tr><td><code>CONTACT_MECH_TYPE_ID</code></td><td><a href="CONTACT_MECH_TYPE.html"><code>CONTACT_MECH_TYPE</code></a></td><td>CONTACT_MECH_TYPE_ID ile eşleşir</td></tr>
+<tr><td><code>CONTACT_MECH_ID_FROM</code></td><td><a href="CONTACT_MECH.html"><code>CONTACT_MECH</code></a></td><td>CONTACT_MECH_ID ile eşleşir</td></tr>
+<tr><td><code>CONTACT_MECH_ID_TO</code></td><td><a href="CONTACT_MECH.html"><code>CONTACT_MECH</code></a></td><td>CONTACT_MECH_ID ile eşleşir</td></tr>
+<tr><td><code>CONTACT_LIST_ID</code></td><td><a href="CONTACT_LIST.html"><code>CONTACT_LIST</code></a></td><td>CONTACT_LIST_ID ile eşleşir</td></tr>
+<tr><td><code>CONTENT_MIME_TYPE_ID</code></td><td><a href="MIME_TYPE.html"><code>MIME_TYPE</code></a></td><td>MIME_TYPE_ID ile eşleşir</td></tr>
+<tr><td><code>REASON_ENUM_ID</code></td><td><a href="ENUMERATION.html"><code>ENUMERATION</code></a></td><td>ENUM_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="PARTY_NEED.html"><code>PARTY_NEED</code></a>, <a href="COMMUNICATION_EVENT_ROLE.html"><code>COMMUNICATION_EVENT_ROLE</code></a>, <a href="COMMUNICATION_EVENT_PRODUCT.html"><code>COMMUNICATION_EVENT_PRODUCT</code></a>, <a href="COMMUNICATION_EVENT_PURPOSE.html"><code>COMMUNICATION_EVENT_PURPOSE</code></a>, <a href="COMM_EVENT_CONTENT_ASSOC.html"><code>COMM_EVENT_CONTENT_ASSOC</code></a>, <a href="SUBSCRIPTION_COMM_EVENT.html"><code>SUBSCRIPTION_COMM_EVENT</code></a>, <a href="COMMUNICATION_EVENT_ORDER.html"><code>COMMUNICATION_EVENT_ORDER</code></a>, <a href="CUST_REQUEST_COMM_EVENT.html"><code>CUST_REQUEST_COMM_EVENT</code></a>, <a href="COMMUNICATION_EVENT_RETURN.html"><code>COMMUNICATION_EVENT_RETURN</code></a>, <a href="COMMUNICATION_EVENT_WORK_EFF.html"><code>COMMUNICATION_EVENT_WORK_EFF</code></a>, <a href="CONTACT_LIST_COMM_STATUS.html"><code>CONTACT_LIST_COMM_STATUS</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/moduller/02-iletisim.md#communication_event">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Apache OFBiz kaynak koduna göre hazırlandı (Aralık 2026). Tablolar sürüme ve yüklü eklentilere göre değişir. Resmî OFBiz dokümanı değildir. Apache OFBiz, Apache Software Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/COMMUNICATION_EVENT.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

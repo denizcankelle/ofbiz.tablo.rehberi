@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CONTACT_MECH tablosu: İletişim bilgilerinin ana kaydı (adres, telefon, e-posta) | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz CONTACT_MECH tablosu: İletişim bilgilerinin ana kaydı (adres, telefon, e-posta). 3 alanın Türkçe açıklaması ve tipi: CONTACT_MECH_ID, CONTACT_MECH_TYPE_ID, INFO_STRING.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/CONTACT_MECH.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/CONTACT_MECH.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/CONTACT_MECH.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Tablo Rehberi", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CONTACT_MECH", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/CONTACT_MECH.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Tablo Rehberi</a> / <a href="../tablolar.html#m1">Adres ve İletişim</a></nav>
+<h1><code>CONTACT_MECH</code> tablosu</h1>
+<p>İletişim bilgilerinin ana kaydı (adres, telefon, e-posta). Apache OFBiz veritabanında, Adres ve İletişim modülünde yer alır.</p>
+<p>Birincil anahtar: <code>CONTACT_MECH_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>CONTACT_MECH_ID</code></td><td>Kaydın kodu (birincil anahtar)</td><td>varchar (20)</td></tr>
+<tr><td><code>CONTACT_MECH_TYPE_ID</code></td><td>İletişim bilgisi türü</td><td>varchar (20)</td></tr>
+<tr><td><code>INFO_STRING</code></td><td>Bilgi metni (adres, telefon veya e-posta)</td><td>varchar (255)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>CONTACT_MECH_TYPE_ID</code></td><td><a href="CONTACT_MECH_TYPE.html"><code>CONTACT_MECH_TYPE</code></a></td><td>CONTACT_MECH_TYPE_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="CONTACT_MECH_ATTRIBUTE.html"><code>CONTACT_MECH_ATTRIBUTE</code></a>, <a href="CONTACT_MECH_LINK.html"><code>CONTACT_MECH_LINK</code></a>, <a href="PARTY_CONTACT_MECH.html"><code>PARTY_CONTACT_MECH</code></a>, <a href="PARTY_CONTACT_MECH_PURPOSE.html"><code>PARTY_CONTACT_MECH_PURPOSE</code></a>, <a href="POSTAL_ADDRESS.html"><code>POSTAL_ADDRESS</code></a>, <a href="TELECOM_NUMBER.html"><code>TELECOM_NUMBER</code></a>, <a href="FTP_ADDRESS.html"><code>FTP_ADDRESS</code></a>, <a href="EMAIL_ADDRESS_VERIFICATION.html"><code>EMAIL_ADDRESS_VERIFICATION</code></a>, <a href="COMMUNICATION_EVENT.html"><code>COMMUNICATION_EVENT</code></a>, <a href="COMMUNICATION_EVENT_ROLE.html"><code>COMMUNICATION_EVENT_ROLE</code></a>, <a href="PROD_PROMO_CODE_CONTACT_MECH.html"><code>PROD_PROMO_CODE_CONTACT_MECH</code></a>, <a href="SUBSCRIPTION.html"><code>SUBSCRIPTION</code></a>, <a href="FACILITY_CONTACT_MECH.html"><code>FACILITY_CONTACT_MECH</code></a>, <a href="FACILITY_CONTACT_MECH_PURPOSE.html"><code>FACILITY_CONTACT_MECH_PURPOSE</code></a>, <a href="ORDER_ITEM_SHIP_GROUP.html"><code>ORDER_ITEM_SHIP_GROUP</code></a>, <a href="ORDER_ITEM_CONTACT_MECH.html"><code>ORDER_ITEM_CONTACT_MECH</code></a>, <a href="ORDER_CONTACT_MECH.html"><code>ORDER_CONTACT_MECH</code></a>, <a href="SHOPPING_LIST.html"><code>SHOPPING_LIST</code></a>, <a href="CUST_REQUEST.html"><code>CUST_REQUEST</code></a>, <a href="RESPONDING_PARTY.html"><code>RESPONDING_PARTY</code></a>, <a href="RETURN_HEADER.html"><code>RETURN_HEADER</code></a>, <a href="RETURN_CONTACT_MECH.html"><code>RETURN_CONTACT_MECH</code></a>, <a href="SHIPMENT.html"><code>SHIPMENT</code></a>, <a href="SHIPMENT_ROUTE_SEGMENT.html"><code>SHIPMENT_ROUTE_SEGMENT</code></a>, <a href="SHIPMENT_CONTACT_MECH.html"><code>SHIPMENT_CONTACT_MECH</code></a>, <a href="INVOICE.html"><code>INVOICE</code></a>, <a href="INVOICE_CONTACT_MECH.html"><code>INVOICE_CONTACT_MECH</code></a>, <a href="BILLING_ACCOUNT.html"><code>BILLING_ACCOUNT</code></a>, <a href="CREDIT_CARD.html"><code>CREDIT_CARD</code></a>, <a href="EFT_ACCOUNT.html"><code>EFT_ACCOUNT</code></a>, <a href="CHECK_ACCOUNT.html"><code>CHECK_ACCOUNT</code></a>, <a href="GIFT_CARD.html"><code>GIFT_CARD</code></a>, <a href="PAY_PAL_PAYMENT_METHOD.html"><code>PAY_PAL_PAYMENT_METHOD</code></a>, <a href="WORK_EFFORT_CONTACT_MECH_NEW.html"><code>WORK_EFFORT_CONTACT_MECH_NEW</code></a>, <a href="WORK_EFFORT_EVENT_REMINDER.html"><code>WORK_EFFORT_EVENT_REMINDER</code></a>, <a href="CONTACT_LIST_COMM_STATUS.html"><code>CONTACT_LIST_COMM_STATUS</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/moduller/02-iletisim.md#contact_mech">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Apache OFBiz kaynak koduna göre hazırlandı (Aralık 2026). Tablolar sürüme ve yüklü eklentilere göre değişir. Resmî OFBiz dokümanı değildir. Apache OFBiz, Apache Software Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/CONTACT_MECH.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

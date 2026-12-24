@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ORDER_PAYMENT_PREFERENCE table: Payment preferences of an order | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz table ORDER_PAYMENT_PREFERENCE: Payment preferences of an order. Descriptions and types of its 19 fields: ORDER_PAYMENT_PREFERENCE_ID, ORDER_ID, ORDER_ITEM_SEQ_ID, SHIP_GROUP_SEQ_ID, PRODUCT_PRICE_PURPOSE_ID, PAYMENT_METHOD_TYPE_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/ORDER_PAYMENT_PREFERENCE.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/ORDER_PAYMENT_PREFERENCE.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/ORDER_PAYMENT_PREFERENCE.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Table Guide", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ORDER_PAYMENT_PREFERENCE", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/ORDER_PAYMENT_PREFERENCE.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Table Guide</a> / <a href="../tablolar.html#m9">Orders</a></nav>
+<h1><code>ORDER_PAYMENT_PREFERENCE</code> table</h1>
+<p>Payment preferences of an order. Part of the Orders module in the Apache OFBiz database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>ORDER_PAYMENT_PREFERENCE_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ORDER_PAYMENT_PREFERENCE_ID</code></td><td>Record ID (primary key)</td><td>varchar (20)</td></tr>
+<tr><td><code>ORDER_ID</code></td><td>Order</td><td>varchar (20)</td></tr>
+<tr><td><code>ORDER_ITEM_SEQ_ID</code></td><td>Order line number</td><td>varchar (20)</td></tr>
+<tr><td><code>SHIP_GROUP_SEQ_ID</code></td><td>Ship group number</td><td>varchar (20)</td></tr>
+<tr><td><code>PRODUCT_PRICE_PURPOSE_ID</code></td><td>Product price purpose</td><td>varchar (20)</td></tr>
+<tr><td><code>PAYMENT_METHOD_TYPE_ID</code></td><td>Payment method type</td><td>varchar (20)</td></tr>
+<tr><td><code>PAYMENT_METHOD_ID</code></td><td>Payment method</td><td>varchar (20)</td></tr>
+<tr><td><code>FIN_ACCOUNT_ID</code></td><td>Financial account</td><td>varchar (20)</td></tr>
+<tr><td><code>SECURITY_CODE</code></td><td>Security code</td><td>varchar (255)</td></tr>
+<tr><td><code>MAX_AMOUNT</code></td><td>Maximum amount</td><td>numeric (18,2)</td></tr>
+<tr><td><code>PROCESS_ATTEMPT</code></td><td>Processing attempt</td><td>numeric (20,0)</td></tr>
+<tr><td><code>BILLING_POSTAL_CODE</code></td><td>Billing postal code</td><td>varchar (60)</td></tr>
+<tr><td><code>MANUAL_AUTH_CODE</code></td><td>Manual authorization code</td><td>varchar (60)</td></tr>
+<tr><td><code>MANUAL_REF_NUM</code></td><td>Manual reference number</td><td>varchar (60)</td></tr>
+<tr><td><code>STATUS_ID</code></td><td>Status code</td><td>varchar (20)</td></tr>
+<tr><td><code>CREATED_DATE</code></td><td>Creation date</td><td>timestamptz</td></tr>
+<tr><td><code>CREATED_BY_USER_LOGIN</code></td><td>Created by user</td><td>varchar (255)</td></tr>
+<tr><td><code>LAST_MODIFIED_DATE</code></td><td>Last modified date</td><td>timestamptz</td></tr>
+<tr><td><code>LAST_MODIFIED_BY_USER_LOGIN</code></td><td>Last modified by user</td><td>varchar (255)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>ORDER_ID</code></td><td><a href="ORDER_HEADER.html"><code>ORDER_HEADER</code></a></td><td>matches ORDER_ID</td></tr>
+<tr><td><code>ORDER_ITEM_SEQ_ID</code></td><td><a href="ORDER_ITEM.html"><code>ORDER_ITEM</code></a></td><td>ORDER_ID, ORDER_ITEM_SEQ_ID match together</td></tr>
+<tr><td><code>SHIP_GROUP_SEQ_ID</code></td><td><a href="ORDER_ITEM_SHIP_GROUP.html"><code>ORDER_ITEM_SHIP_GROUP</code></a></td><td>ORDER_ID, SHIP_GROUP_SEQ_ID match together</td></tr>
+<tr><td><code>PRODUCT_PRICE_PURPOSE_ID</code></td><td><a href="PRODUCT_PRICE_PURPOSE.html"><code>PRODUCT_PRICE_PURPOSE</code></a></td><td>matches PRODUCT_PRICE_PURPOSE_ID</td></tr>
+<tr><td><code>PAYMENT_METHOD_TYPE_ID</code></td><td><a href="PAYMENT_METHOD_TYPE.html"><code>PAYMENT_METHOD_TYPE</code></a></td><td>matches PAYMENT_METHOD_TYPE_ID</td></tr>
+<tr><td><code>PAYMENT_METHOD_ID</code></td><td><a href="PAYMENT_METHOD.html"><code>PAYMENT_METHOD</code></a></td><td>matches PAYMENT_METHOD_ID</td></tr>
+<tr><td><code>FIN_ACCOUNT_ID</code></td><td><a href="FIN_ACCOUNT.html"><code>FIN_ACCOUNT</code></a></td><td>matches FIN_ACCOUNT_ID</td></tr>
+<tr><td><code>STATUS_ID</code></td><td><a href="STATUS_ITEM.html"><code>STATUS_ITEM</code></a></td><td>matches STATUS_ID</td></tr>
+<tr><td><code>CREATED_BY_USER_LOGIN</code></td><td><a href="USER_LOGIN.html"><code>USER_LOGIN</code></a></td><td>matches USER_LOGIN_ID</td></tr>
+<tr><td><code>PAYMENT_METHOD_ID</code></td><td><a href="CREDIT_CARD.html"><code>CREDIT_CARD</code></a></td><td>matches PAYMENT_METHOD_ID</td></tr>
+<tr><td><code>PAYMENT_METHOD_ID</code></td><td><a href="EFT_ACCOUNT.html"><code>EFT_ACCOUNT</code></a></td><td>matches PAYMENT_METHOD_ID</td></tr>
+<tr><td><code>PAYMENT_METHOD_ID</code></td><td><a href="GIFT_CARD.html"><code>GIFT_CARD</code></a></td><td>matches PAYMENT_METHOD_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="ORDER_STATUS.html"><code>ORDER_STATUS</code></a>, <a href="RETURN_ITEM_RESPONSE.html"><code>RETURN_ITEM_RESPONSE</code></a>, <a href="PAYMENT.html"><code>PAYMENT</code></a>, <a href="PAYMENT_GATEWAY_RESPONSE.html"><code>PAYMENT_GATEWAY_RESPONSE</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/en/modules/10-siparis.md#order_payment_preference">Open on GitHub</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the Apache OFBiz source code (December 2026). Tables vary by version and installed plugins. Not official OFBiz documentation. Apache OFBiz is a trademark of the Apache Software Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/ORDER_PAYMENT_PREFERENCE.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

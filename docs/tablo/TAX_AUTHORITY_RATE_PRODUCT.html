@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TAX_AUTHORITY_RATE_PRODUCT tablosu: Vergi oranları | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz TAX_AUTHORITY_RATE_PRODUCT tablosu: Vergi oranları. 15 alanın Türkçe açıklaması ve tipi: TAX_AUTHORITY_RATE_SEQ_ID, TAX_AUTH_GEO_ID, TAX_AUTH_PARTY_ID, TAX_AUTHORITY_RATE_TYPE_ID, PRODUCT_STORE_ID, PRODUCT_CATEGORY_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/TAX_AUTHORITY_RATE_PRODUCT.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/TAX_AUTHORITY_RATE_PRODUCT.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/TAX_AUTHORITY_RATE_PRODUCT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Tablo Rehberi", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TAX_AUTHORITY_RATE_PRODUCT", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/TAX_AUTHORITY_RATE_PRODUCT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Tablo Rehberi</a> / <a href="../tablolar.html#m13">Fatura ve Vergi</a></nav>
+<h1><code>TAX_AUTHORITY_RATE_PRODUCT</code> tablosu</h1>
+<p>Vergi oranları. Apache OFBiz veritabanında, Fatura ve Vergi modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>TAX_AUTHORITY_RATE_SEQ_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>TAX_AUTHORITY_RATE_SEQ_ID</code></td><td>Kaydın kodu (birincil anahtar)</td><td>varchar (20)</td></tr>
+<tr><td><code>TAX_AUTH_GEO_ID</code></td><td>Vergi bölgesi</td><td>varchar (20)</td></tr>
+<tr><td><code>TAX_AUTH_PARTY_ID</code></td><td>Vergi dairesinin kodu</td><td>varchar (20)</td></tr>
+<tr><td><code>TAX_AUTHORITY_RATE_TYPE_ID</code></td><td>Vergi oranı türü</td><td>varchar (20)</td></tr>
+<tr><td><code>PRODUCT_STORE_ID</code></td><td>Mağaza</td><td>varchar (20)</td></tr>
+<tr><td><code>PRODUCT_CATEGORY_ID</code></td><td>Ürün kategorisi</td><td>varchar (20)</td></tr>
+<tr><td><code>MIN_ITEM_PRICE</code></td><td>En az birim fiyat</td><td>numeric (18,2)</td></tr>
+<tr><td><code>MIN_PURCHASE</code></td><td>En az alışveriş tutarı</td><td>numeric (18,2)</td></tr>
+<tr><td><code>TAX_SHIPPING</code></td><td>Kargo vergilenir mi? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>TAX_PERCENTAGE</code></td><td>Vergi yüzdesi</td><td>numeric (18,6)</td></tr>
+<tr><td><code>TAX_PROMOTIONS</code></td><td>Kampanyalar vergiyi etkiler mi? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>FROM_DATE</code></td><td>Başlangıç tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>THRU_DATE</code></td><td>Bitiş tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>DESCRIPTION</code></td><td>Açıklama</td><td>varchar (255)</td></tr>
+<tr><td><code>IS_TAX_IN_SHIPPING_PRICE</code></td><td>Kargo ücretine vergi dahil mi? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>TAX_AUTH_PARTY_ID</code></td><td><a href="TAX_AUTHORITY.html"><code>TAX_AUTHORITY</code></a></td><td>TAX_AUTH_GEO_ID, TAX_AUTH_PARTY_ID birlikte eşleşir</td></tr>
+<tr><td><code>TAX_AUTHORITY_RATE_TYPE_ID</code></td><td><a href="TAX_AUTHORITY_RATE_TYPE.html"><code>TAX_AUTHORITY_RATE_TYPE</code></a></td><td>TAX_AUTHORITY_RATE_TYPE_ID ile eşleşir</td></tr>
+<tr><td><code>PRODUCT_STORE_ID</code></td><td><a href="PRODUCT_STORE.html"><code>PRODUCT_STORE</code></a></td><td>PRODUCT_STORE_ID ile eşleşir</td></tr>
+<tr><td><code>PRODUCT_CATEGORY_ID</code></td><td><a href="PRODUCT_CATEGORY.html"><code>PRODUCT_CATEGORY</code></a></td><td>PRODUCT_CATEGORY_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="ORDER_ADJUSTMENT.html"><code>ORDER_ADJUSTMENT</code></a>, <a href="RETURN_ADJUSTMENT.html"><code>RETURN_ADJUSTMENT</code></a>, <a href="INVOICE_ITEM.html"><code>INVOICE_ITEM</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/moduller/14-fatura.md#tax_authority_rate_product">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Apache OFBiz kaynak koduna göre hazırlandı (Aralık 2026). Tablolar sürüme ve yüklü eklentilere göre değişir. Resmî OFBiz dokümanı değildir. Apache OFBiz, Apache Software Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/TAX_AUTHORITY_RATE_PRODUCT.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

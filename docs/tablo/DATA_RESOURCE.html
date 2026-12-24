@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DATA_RESOURCE tablosu: İçeriğin veri kaynağı (metin, dosya, bağlantı) | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz DATA_RESOURCE tablosu: İçeriğin veri kaynağı (metin, dosya, bağlantı). 18 alanın Türkçe açıklaması ve tipi: DATA_RESOURCE_ID, DATA_RESOURCE_TYPE_ID, DATA_TEMPLATE_TYPE_ID, DATA_CATEGORY_ID, DATA_SOURCE_ID, STATUS_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/DATA_RESOURCE.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/DATA_RESOURCE.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/DATA_RESOURCE.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Tablo Rehberi", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "DATA_RESOURCE", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/DATA_RESOURCE.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Tablo Rehberi</a> / <a href="../tablolar.html#m21">İçerik, Web Sitesi ve Anket</a></nav>
+<h1><code>DATA_RESOURCE</code> tablosu</h1>
+<p>İçeriğin veri kaynağı (metin, dosya, bağlantı). Apache OFBiz veritabanında, İçerik, Web Sitesi ve Anket modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>DATA_RESOURCE_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>DATA_RESOURCE_ID</code></td><td>Kaydın kodu (birincil anahtar)</td><td>varchar (20)</td></tr>
+<tr><td><code>DATA_RESOURCE_TYPE_ID</code></td><td>Veri kaynağı türü</td><td>varchar (20)</td></tr>
+<tr><td><code>DATA_TEMPLATE_TYPE_ID</code></td><td>Veri şablonu türü</td><td>varchar (20)</td></tr>
+<tr><td><code>DATA_CATEGORY_ID</code></td><td>Veri kategorisi</td><td>varchar (20)</td></tr>
+<tr><td><code>DATA_SOURCE_ID</code></td><td>Veri kaynağı tanımı</td><td>varchar (20)</td></tr>
+<tr><td><code>STATUS_ID</code></td><td>Durum kodu</td><td>varchar (20)</td></tr>
+<tr><td><code>DATA_RESOURCE_NAME</code></td><td>Veri kaynağının adı</td><td>varchar (255)</td></tr>
+<tr><td><code>LOCALE_STRING</code></td><td>Dil kodu</td><td>varchar (10)</td></tr>
+<tr><td><code>MIME_TYPE_ID</code></td><td>Dosya (MIME) türü</td><td>varchar (255)</td></tr>
+<tr><td><code>CHARACTER_SET_ID</code></td><td>Karakter kümesi</td><td>varchar (60)</td></tr>
+<tr><td><code>OBJECT_INFO</code></td><td>Dosya yolu veya adres</td><td>varchar (255)</td></tr>
+<tr><td><code>SURVEY_ID</code></td><td>Anket</td><td>varchar (20)</td></tr>
+<tr><td><code>SURVEY_RESPONSE_ID</code></td><td>Anket yanıtı</td><td>varchar (20)</td></tr>
+<tr><td><code>IS_PUBLIC</code></td><td>Herkese açık mı? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>CREATED_DATE</code></td><td>Oluşturma tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>CREATED_BY_USER_LOGIN</code></td><td>Oluşturan kullanıcı</td><td>varchar (255)</td></tr>
+<tr><td><code>LAST_MODIFIED_DATE</code></td><td>Son değişiklik tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>LAST_MODIFIED_BY_USER_LOGIN</code></td><td>Son değiştiren kullanıcı</td><td>varchar (255)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>STATUS_ID</code></td><td><a href="STATUS_ITEM.html"><code>STATUS_ITEM</code></a></td><td>STATUS_ID ile eşleşir</td></tr>
+<tr><td><code>DATA_RESOURCE_TYPE_ID</code></td><td><a href="DATA_RESOURCE_TYPE.html"><code>DATA_RESOURCE_TYPE</code></a></td><td>DATA_RESOURCE_TYPE_ID ile eşleşir</td></tr>
+<tr><td><code>DATA_TEMPLATE_TYPE_ID</code></td><td><a href="DATA_TEMPLATE_TYPE.html"><code>DATA_TEMPLATE_TYPE</code></a></td><td>DATA_TEMPLATE_TYPE_ID ile eşleşir</td></tr>
+<tr><td><code>DATA_CATEGORY_ID</code></td><td><a href="DATA_CATEGORY.html"><code>DATA_CATEGORY</code></a></td><td>DATA_CATEGORY_ID ile eşleşir</td></tr>
+<tr><td><code>DATA_SOURCE_ID</code></td><td><a href="DATA_SOURCE.html"><code>DATA_SOURCE</code></a></td><td>DATA_SOURCE_ID ile eşleşir</td></tr>
+<tr><td><code>MIME_TYPE_ID</code></td><td><a href="MIME_TYPE.html"><code>MIME_TYPE</code></a></td><td>MIME_TYPE_ID ile eşleşir</td></tr>
+<tr><td><code>CHARACTER_SET_ID</code></td><td><a href="CHARACTER_SET.html"><code>CHARACTER_SET</code></a></td><td>CHARACTER_SET_ID ile eşleşir</td></tr>
+<tr><td><code>CREATED_BY_USER_LOGIN</code></td><td><a href="USER_LOGIN.html"><code>USER_LOGIN</code></a></td><td>USER_LOGIN_ID ile eşleşir</td></tr>
+<tr><td><code>LAST_MODIFIED_BY_USER_LOGIN</code></td><td><a href="USER_LOGIN.html"><code>USER_LOGIN</code></a></td><td>USER_LOGIN_ID ile eşleşir</td></tr>
+<tr><td><code>SURVEY_ID</code></td><td><a href="SURVEY.html"><code>SURVEY</code></a></td><td>SURVEY_ID ile eşleşir</td></tr>
+<tr><td><code>SURVEY_RESPONSE_ID</code></td><td><a href="SURVEY_RESPONSE.html"><code>SURVEY_RESPONSE</code></a></td><td>SURVEY_RESPONSE_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="PRODUCT_FEATURE_DATA_RESOURCE.html"><code>PRODUCT_FEATURE_DATA_RESOURCE</code></a>, <a href="CONTENT.html"><code>CONTENT</code></a>, <a href="DATA_RESOURCE_ROLE.html"><code>DATA_RESOURCE_ROLE</code></a>, <a href="DATA_RESOURCE_ATTRIBUTE.html"><code>DATA_RESOURCE_ATTRIBUTE</code></a>, <a href="AUDIO_DATA_RESOURCE.html"><code>AUDIO_DATA_RESOURCE</code></a>, <a href="IMAGE_DATA_RESOURCE.html"><code>IMAGE_DATA_RESOURCE</code></a>, <a href="VIDEO_DATA_RESOURCE.html"><code>VIDEO_DATA_RESOURCE</code></a>, <a href="OTHER_DATA_RESOURCE.html"><code>OTHER_DATA_RESOURCE</code></a>, <a href="ELECTRONIC_TEXT.html"><code>ELECTRONIC_TEXT</code></a>, <a href="DATA_RESOURCE_META_DATA.html"><code>DATA_RESOURCE_META_DATA</code></a>, <a href="DATA_RESOURCE_PURPOSE.html"><code>DATA_RESOURCE_PURPOSE</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/moduller/22-icerik.md#data_resource">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Apache OFBiz kaynak koduna göre hazırlandı (Aralık 2026). Tablolar sürüme ve yüklü eklentilere göre değişir. Resmî OFBiz dokümanı değildir. Apache OFBiz, Apache Software Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/DATA_RESOURCE.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

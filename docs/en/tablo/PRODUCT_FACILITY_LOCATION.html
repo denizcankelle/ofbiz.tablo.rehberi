@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PRODUCT_FACILITY_LOCATION table: Minimum stock settings of a product in a location | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz table PRODUCT_FACILITY_LOCATION: Minimum stock settings of a product in a location. Descriptions and types of its 5 fields: PRODUCT_ID, FACILITY_ID, LOCATION_SEQ_ID, MINIMUM_STOCK, MOVE_QUANTITY.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/PRODUCT_FACILITY_LOCATION.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/PRODUCT_FACILITY_LOCATION.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/PRODUCT_FACILITY_LOCATION.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Table Guide", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PRODUCT_FACILITY_LOCATION", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/PRODUCT_FACILITY_LOCATION.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Table Guide</a> / <a href="../tablolar.html#m7">Stock and Facilities</a></nav>
+<h1><code>PRODUCT_FACILITY_LOCATION</code> table</h1>
+<p>Minimum stock settings of a product in a location. Part of the Stock and Facilities module in the Apache OFBiz database.</p>
+<p>Primary key: <code>PRODUCT_ID + FACILITY_ID + LOCATION_SEQ_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>PRODUCT_ID</code></td><td>Product</td><td>varchar (20)</td></tr>
+<tr><td><code>FACILITY_ID</code></td><td>Facility</td><td>varchar (20)</td></tr>
+<tr><td><code>LOCATION_SEQ_ID</code></td><td>Location number</td><td>varchar (20)</td></tr>
+<tr><td><code>MINIMUM_STOCK</code></td><td>Minimum stock</td><td>numeric (18,6)</td></tr>
+<tr><td><code>MOVE_QUANTITY</code></td><td>Move quantity</td><td>numeric (18,6)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>PRODUCT_ID</code></td><td><a href="PRODUCT.html"><code>PRODUCT</code></a></td><td>matches PRODUCT_ID</td></tr>
+<tr><td><code>FACILITY_ID</code></td><td><a href="FACILITY.html"><code>FACILITY</code></a></td><td>matches FACILITY_ID</td></tr>
+<tr><td><code>LOCATION_SEQ_ID</code></td><td><a href="FACILITY_LOCATION.html"><code>FACILITY_LOCATION</code></a></td><td>FACILITY_ID, LOCATION_SEQ_ID match together</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="INVENTORY_ITEM.html"><code>INVENTORY_ITEM</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/en/modules/08-stok.md#product_facility_location">Open on GitHub</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the Apache OFBiz source code (December 2026). Tables vary by version and installed plugins. Not official OFBiz documentation. Apache OFBiz is a trademark of the Apache Software Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PRODUCT_FACILITY_LOCATION.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

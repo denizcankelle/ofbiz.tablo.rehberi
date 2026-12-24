@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EMPLOYMENT table: Employments | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz table EMPLOYMENT: Employments. Descriptions and types of its 8 fields: ROLE_TYPE_ID_FROM, ROLE_TYPE_ID_TO, PARTY_ID_FROM, PARTY_ID_TO, FROM_DATE, THRU_DATE.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/EMPLOYMENT.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/EMPLOYMENT.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/EMPLOYMENT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Table Guide", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "EMPLOYMENT", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/EMPLOYMENT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Table Guide</a> / <a href="../tablolar.html#m19">Human Resources</a></nav>
+<h1><code>EMPLOYMENT</code> table</h1>
+<p>Employments. Part of the Human Resources module in the Apache OFBiz database.</p>
+<p>Primary key: <code>ROLE_TYPE_ID_FROM + ROLE_TYPE_ID_TO + PARTY_ID_FROM + PARTY_ID_TO + FROM_DATE</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ROLE_TYPE_ID_FROM</code></td><td>Role of the first party</td><td>varchar (20)</td></tr>
+<tr><td><code>ROLE_TYPE_ID_TO</code></td><td>Role of the second party</td><td>varchar (20)</td></tr>
+<tr><td><code>PARTY_ID_FROM</code></td><td>First party of the relationship</td><td>varchar (20)</td></tr>
+<tr><td><code>PARTY_ID_TO</code></td><td>Second party of the relationship</td><td>varchar (20)</td></tr>
+<tr><td><code>FROM_DATE</code></td><td>Start date</td><td>timestamptz</td></tr>
+<tr><td><code>THRU_DATE</code></td><td>End date</td><td>timestamptz</td></tr>
+<tr><td><code>TERMINATION_REASON_ID</code></td><td>Termination reason</td><td>varchar (20)</td></tr>
+<tr><td><code>TERMINATION_TYPE_ID</code></td><td>Termination type</td><td>varchar (20)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>PARTY_ID_TO</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>matches PARTY_ID</td></tr>
+<tr><td><code>ROLE_TYPE_ID_TO</code></td><td><a href="PARTY_ROLE.html"><code>PARTY_ROLE</code></a></td><td>PARTY_ID_TO, ROLE_TYPE_ID_TO match together</td></tr>
+<tr><td><code>PARTY_ID_FROM</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>matches PARTY_ID</td></tr>
+<tr><td><code>ROLE_TYPE_ID_FROM</code></td><td><a href="PARTY_ROLE.html"><code>PARTY_ROLE</code></a></td><td>PARTY_ID_FROM, ROLE_TYPE_ID_FROM match together</td></tr>
+<tr><td><code>TERMINATION_REASON_ID</code></td><td><a href="TERMINATION_REASON.html"><code>TERMINATION_REASON</code></a></td><td>matches TERMINATION_REASON_ID</td></tr>
+<tr><td><code>TERMINATION_TYPE_ID</code></td><td><a href="TERMINATION_TYPE.html"><code>TERMINATION_TYPE</code></a></td><td>matches TERMINATION_TYPE_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="AGREEMENT_EMPLOYMENT_APPL.html"><code>AGREEMENT_EMPLOYMENT_APPL</code></a>, <a href="PAY_HISTORY.html"><code>PAY_HISTORY</code></a>, <a href="UNEMPLOYMENT_CLAIM.html"><code>UNEMPLOYMENT_CLAIM</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/en/modules/20-ik.md#employment">Open on GitHub</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the Apache OFBiz source code (December 2026). Tables vary by version and installed plugins. Not official OFBiz documentation. Apache OFBiz is a trademark of the Apache Software Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/EMPLOYMENT.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

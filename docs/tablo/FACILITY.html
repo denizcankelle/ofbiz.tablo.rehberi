@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FACILITY tablosu: Tesisler: depo, mağaza, fabrika | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz FACILITY tablosu: Tesisler: depo, mağaza, fabrika. 13 alanın Türkçe açıklaması ve tipi: FACILITY_ID, FACILITY_TYPE_ID, PARENT_FACILITY_ID, OWNER_PARTY_ID, FACILITY_NAME, FACILITY_SIZE.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/FACILITY.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/FACILITY.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/FACILITY.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Tablo Rehberi", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FACILITY", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/FACILITY.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Tablo Rehberi</a> / <a href="../tablolar.html#m7">Stok ve Depo</a></nav>
+<h1><code>FACILITY</code> tablosu</h1>
+<p>Tesisler: depo, mağaza, fabrika. Apache OFBiz veritabanında, Stok ve Depo modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>FACILITY_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>FACILITY_ID</code></td><td>Kaydın kodu (birincil anahtar)</td><td>varchar (20)</td></tr>
+<tr><td><code>FACILITY_TYPE_ID</code></td><td>Tesis türü</td><td>varchar (20)</td></tr>
+<tr><td><code>PARENT_FACILITY_ID</code></td><td>Üst tesis</td><td>varchar (20)</td></tr>
+<tr><td><code>OWNER_PARTY_ID</code></td><td>Sahibi olan taraf</td><td>varchar (20)</td></tr>
+<tr><td><code>FACILITY_NAME</code></td><td>Tesis adı</td><td>varchar (100)</td></tr>
+<tr><td><code>FACILITY_SIZE</code></td><td>Tesis büyüklüğü</td><td>numeric (18,6)</td></tr>
+<tr><td><code>FACILITY_SIZE_UOM_ID</code></td><td>Tesis büyüklüğü (birim)</td><td>varchar (20)</td></tr>
+<tr><td><code>PRODUCT_STORE_ID</code></td><td>Mağaza</td><td>varchar (20)</td></tr>
+<tr><td><code>DEFAULT_DAYS_TO_SHIP</code></td><td>Varsayılan sevk süresi (gün)</td><td>numeric (20,0)</td></tr>
+<tr><td><code>OPENED_DATE</code></td><td>Açılış tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>CLOSED_DATE</code></td><td>Kapanış tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>DESCRIPTION</code></td><td>Açıklama</td><td>varchar (255)</td></tr>
+<tr><td><code>GEO_POINT_ID</code></td><td>Konum</td><td>varchar (20)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>FACILITY_TYPE_ID</code></td><td><a href="FACILITY_TYPE.html"><code>FACILITY_TYPE</code></a></td><td>FACILITY_TYPE_ID ile eşleşir</td></tr>
+<tr><td><code>OWNER_PARTY_ID</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>PARTY_ID ile eşleşir</td></tr>
+<tr><td><code>PRODUCT_STORE_ID</code></td><td><a href="PRODUCT_STORE.html"><code>PRODUCT_STORE</code></a></td><td>PRODUCT_STORE_ID ile eşleşir</td></tr>
+<tr><td><code>GEO_POINT_ID</code></td><td><a href="GEO_POINT.html"><code>GEO_POINT</code></a></td><td>GEO_POINT_ID ile eşleşir</td></tr>
+<tr><td><code>FACILITY_SIZE_UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>UOM_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="AGREEMENT_FACILITY_APPL.html"><code>AGREEMENT_FACILITY_APPL</code></a>, <a href="PRODUCT.html"><code>PRODUCT</code></a>, <a href="PROD_CATALOG_INV_FACILITY.html"><code>PROD_CATALOG_INV_FACILITY</code></a>, <a href="PRODUCT_STORE.html"><code>PRODUCT_STORE</code></a>, <a href="PRODUCT_STORE_FACILITY.html"><code>PRODUCT_STORE_FACILITY</code></a>, <a href="INVENTORY_ITEM.html"><code>INVENTORY_ITEM</code></a>, <a href="INVENTORY_TRANSFER.html"><code>INVENTORY_TRANSFER</code></a>, <a href="CONTAINER.html"><code>CONTAINER</code></a>, <a href="FACILITY_CONTENT.html"><code>FACILITY_CONTENT</code></a>, <a href="FACILITY_ATTRIBUTE.html"><code>FACILITY_ATTRIBUTE</code></a>, <a href="FACILITY_CALENDAR.html"><code>FACILITY_CALENDAR</code></a>, <a href="FACILITY_CARRIER_SHIPMENT.html"><code>FACILITY_CARRIER_SHIPMENT</code></a>, <a href="FACILITY_CONTACT_MECH.html"><code>FACILITY_CONTACT_MECH</code></a>, <a href="FACILITY_CONTACT_MECH_PURPOSE.html"><code>FACILITY_CONTACT_MECH_PURPOSE</code></a>, <a href="FACILITY_GROUP_MEMBER.html"><code>FACILITY_GROUP_MEMBER</code></a>, <a href="FACILITY_LOCATION.html"><code>FACILITY_LOCATION</code></a>, <a href="FACILITY_PARTY.html"><code>FACILITY_PARTY</code></a>, <a href="PRODUCT_FACILITY.html"><code>PRODUCT_FACILITY</code></a>, <a href="PRODUCT_FACILITY_ASSOC.html"><code>PRODUCT_FACILITY_ASSOC</code></a>, <a href="PRODUCT_FACILITY_LOCATION.html"><code>PRODUCT_FACILITY_LOCATION</code></a>, <a href="REORDER_GUIDELINE.html"><code>REORDER_GUIDELINE</code></a>, <a href="REQUIREMENT.html"><code>REQUIREMENT</code></a>, <a href="ORDER_HEADER.html"><code>ORDER_HEADER</code></a>, <a href="ORDER_ITEM_SHIP_GROUP.html"><code>ORDER_ITEM_SHIP_GROUP</code></a>, <a href="ORDER_SUMMARY_ENTRY.html"><code>ORDER_SUMMARY_ENTRY</code></a>, <a href="RETURN_HEADER.html"><code>RETURN_HEADER</code></a>, <a href="SHIPMENT.html"><code>SHIPMENT</code></a>, <a href="SHIPMENT_ROUTE_SEGMENT.html"><code>SHIPMENT_ROUTE_SEGMENT</code></a>, <a href="DELIVERY.html"><code>DELIVERY</code></a>, <a href="PICKLIST.html"><code>PICKLIST</code></a>, <a href="PRODUCT_AVERAGE_COST.html"><code>PRODUCT_AVERAGE_COST</code></a>, <a href="FIXED_ASSET.html"><code>FIXED_ASSET</code></a>, <a href="MRP_EVENT.html"><code>MRP_EVENT</code></a>, <a href="MRP_RUN_LOG.html"><code>MRP_RUN_LOG</code></a>, <a href="WORK_EFFORT.html"><code>WORK_EFFORT</code></a>, <a href="WORK_EFFORT_PARTY_ASSIGNMENT.html"><code>WORK_EFFORT_PARTY_ASSIGNMENT</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/moduller/08-stok.md#facility">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Apache OFBiz kaynak koduna göre hazırlandı (Aralık 2026). Tablolar sürüme ve yüklü eklentilere göre değişir. Resmî OFBiz dokümanı değildir. Apache OFBiz, Apache Software Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/FACILITY.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RETURN_ADJUSTMENT tablosu: İadedeki vergi, kargo ve iskonto | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz RETURN_ADJUSTMENT tablosu: İadedeki vergi, kargo ve iskonto. 31 alanın Türkçe açıklaması ve tipi: RETURN_ADJUSTMENT_ID, RETURN_ADJUSTMENT_TYPE_ID, RETURN_ID, RETURN_ITEM_SEQ_ID, SHIP_GROUP_SEQ_ID, COMMENTS.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/RETURN_ADJUSTMENT.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/RETURN_ADJUSTMENT.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/RETURN_ADJUSTMENT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Tablo Rehberi", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "RETURN_ADJUSTMENT", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/RETURN_ADJUSTMENT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Tablo Rehberi</a> / <a href="../tablolar.html#m11">İadeler</a></nav>
+<h1><code>RETURN_ADJUSTMENT</code> tablosu</h1>
+<p>İadedeki vergi, kargo ve iskonto. Apache OFBiz veritabanında, İadeler modülünde yer alır.</p>
+<p>Birincil anahtar: <code>RETURN_ADJUSTMENT_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>RETURN_ADJUSTMENT_ID</code></td><td>Kaydın kodu (birincil anahtar)</td><td>varchar (20)</td></tr>
+<tr><td><code>RETURN_ADJUSTMENT_TYPE_ID</code></td><td>İade düzeltmesi türü</td><td>varchar (20)</td></tr>
+<tr><td><code>RETURN_ID</code></td><td>İade</td><td>varchar (20)</td></tr>
+<tr><td><code>RETURN_ITEM_SEQ_ID</code></td><td>İade satır numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>SHIP_GROUP_SEQ_ID</code></td><td>Sevkiyat grubu numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>COMMENTS</code></td><td>Yorum</td><td>varchar (255)</td></tr>
+<tr><td><code>DESCRIPTION</code></td><td>Açıklama</td><td>varchar (255)</td></tr>
+<tr><td><code>RETURN_TYPE_ID</code></td><td>İade türü</td><td>varchar (20)</td></tr>
+<tr><td><code>ORDER_ADJUSTMENT_ID</code></td><td>Sipariş düzeltmesi</td><td>varchar (20)</td></tr>
+<tr><td><code>AMOUNT</code></td><td>Tutar</td><td>numeric (18,3)</td></tr>
+<tr><td><code>PRODUCT_PROMO_ID</code></td><td>Kampanya</td><td>varchar (20)</td></tr>
+<tr><td><code>PRODUCT_PROMO_RULE_ID</code></td><td>Kampanya kuralı</td><td>varchar (20)</td></tr>
+<tr><td><code>PRODUCT_PROMO_ACTION_SEQ_ID</code></td><td>Kampanya sonucu sıra numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>PRODUCT_FEATURE_ID</code></td><td>Ürün özelliği</td><td>varchar (20)</td></tr>
+<tr><td><code>CORRESPONDING_PRODUCT_ID</code></td><td>Karşılık gelen ürün</td><td>varchar (20)</td></tr>
+<tr><td><code>TAX_AUTHORITY_RATE_SEQ_ID</code></td><td>Vergi oranı numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>SOURCE_REFERENCE_ID</code></td><td>Kaynak kaydın kodu</td><td>varchar (60)</td></tr>
+<tr><td><code>SOURCE_PERCENTAGE</code></td><td>Kaynak yüzdesi</td><td>numeric (18,6)</td></tr>
+<tr><td><code>CUSTOMER_REFERENCE_ID</code></td><td>Müşterinin referans numarası</td><td>varchar (60)</td></tr>
+<tr><td><code>PRIMARY_GEO_ID</code></td><td>Ülke veya asıl bölge</td><td>varchar (20)</td></tr>
+<tr><td><code>SECONDARY_GEO_ID</code></td><td>İl veya ikincil bölge</td><td>varchar (20)</td></tr>
+<tr><td><code>EXEMPT_AMOUNT</code></td><td>Vergiden muaf tutar</td><td>numeric (18,2)</td></tr>
+<tr><td><code>TAX_AUTH_GEO_ID</code></td><td>Vergi bölgesi</td><td>varchar (20)</td></tr>
+<tr><td><code>TAX_AUTH_PARTY_ID</code></td><td>Vergi dairesinin kodu</td><td>varchar (20)</td></tr>
+<tr><td><code>OVERRIDE_GL_ACCOUNT_ID</code></td><td>Elle seçilen muhasebe hesabı</td><td>varchar (20)</td></tr>
+<tr><td><code>INCLUDE_IN_TAX</code></td><td>Vergi matrahına dahil mi? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>INCLUDE_IN_SHIPPING</code></td><td>Kargo hesabına dahil mi? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>CREATED_DATE</code></td><td>Oluşturma tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>CREATED_BY_USER_LOGIN</code></td><td>Oluşturan kullanıcı</td><td>varchar (255)</td></tr>
+<tr><td><code>LAST_MODIFIED_DATE</code></td><td>Son değişiklik tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>LAST_MODIFIED_BY_USER_LOGIN</code></td><td>Son değiştiren kullanıcı</td><td>varchar (255)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>RETURN_ADJUSTMENT_TYPE_ID</code></td><td><a href="RETURN_ADJUSTMENT_TYPE.html"><code>RETURN_ADJUSTMENT_TYPE</code></a></td><td>RETURN_ADJUSTMENT_TYPE_ID ile eşleşir</td></tr>
+<tr><td><code>RETURN_ID</code></td><td><a href="RETURN_HEADER.html"><code>RETURN_HEADER</code></a></td><td>RETURN_ID ile eşleşir</td></tr>
+<tr><td><code>CREATED_BY_USER_LOGIN</code></td><td><a href="USER_LOGIN.html"><code>USER_LOGIN</code></a></td><td>USER_LOGIN_ID ile eşleşir</td></tr>
+<tr><td><code>RETURN_ITEM_SEQ_ID</code></td><td><a href="RETURN_ITEM.html"><code>RETURN_ITEM</code></a></td><td>RETURN_ID, RETURN_ITEM_SEQ_ID birlikte eşleşir</td></tr>
+<tr><td><code>PRODUCT_PROMO_ID</code></td><td><a href="PRODUCT_PROMO.html"><code>PRODUCT_PROMO</code></a></td><td>PRODUCT_PROMO_ID ile eşleşir</td></tr>
+<tr><td><code>PRODUCT_PROMO_RULE_ID</code></td><td><a href="PRODUCT_PROMO_RULE.html"><code>PRODUCT_PROMO_RULE</code></a></td><td>PRODUCT_PROMO_ID, PRODUCT_PROMO_RULE_ID birlikte eşleşir</td></tr>
+<tr><td><code>PRODUCT_PROMO_ACTION_SEQ_ID</code></td><td><a href="PRODUCT_PROMO_ACTION.html"><code>PRODUCT_PROMO_ACTION</code></a></td><td>PRODUCT_PROMO_ID, PRODUCT_PROMO_RULE_ID, PRODUCT_PROMO_ACTION_SEQ_ID birlikte eşleşir</td></tr>
+<tr><td><code>PRIMARY_GEO_ID</code></td><td><a href="GEO.html"><code>GEO</code></a></td><td>GEO_ID ile eşleşir</td></tr>
+<tr><td><code>SECONDARY_GEO_ID</code></td><td><a href="GEO.html"><code>GEO</code></a></td><td>GEO_ID ile eşleşir</td></tr>
+<tr><td><code>TAX_AUTH_PARTY_ID</code></td><td><a href="TAX_AUTHORITY.html"><code>TAX_AUTHORITY</code></a></td><td>TAX_AUTH_GEO_ID, TAX_AUTH_PARTY_ID birlikte eşleşir</td></tr>
+<tr><td><code>OVERRIDE_GL_ACCOUNT_ID</code></td><td><a href="GL_ACCOUNT.html"><code>GL_ACCOUNT</code></a></td><td>GL_ACCOUNT_ID ile eşleşir</td></tr>
+<tr><td><code>RETURN_TYPE_ID</code></td><td><a href="RETURN_TYPE.html"><code>RETURN_TYPE</code></a></td><td>RETURN_TYPE_ID ile eşleşir</td></tr>
+<tr><td><code>ORDER_ADJUSTMENT_ID</code></td><td><a href="ORDER_ADJUSTMENT.html"><code>ORDER_ADJUSTMENT</code></a></td><td>ORDER_ADJUSTMENT_ID ile eşleşir</td></tr>
+<tr><td><code>TAX_AUTHORITY_RATE_SEQ_ID</code></td><td><a href="TAX_AUTHORITY_RATE_PRODUCT.html"><code>TAX_AUTHORITY_RATE_PRODUCT</code></a></td><td>TAX_AUTHORITY_RATE_SEQ_ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/moduller/12-iade.md#return_adjustment">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Apache OFBiz kaynak koduna göre hazırlandı (Aralık 2026). Tablolar sürüme ve yüklü eklentilere göre değişir. Resmî OFBiz dokümanı değildir. Apache OFBiz, Apache Software Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/RETURN_ADJUSTMENT.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

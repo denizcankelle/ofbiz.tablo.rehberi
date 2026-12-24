@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PRODUCT_MANUFACTURING_RULE tablosu: Üretimde malzeme değiştirme kuralları | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz PRODUCT_MANUFACTURING_RULE tablosu: Üretimde malzeme değiştirme kuralları. 10 alanın Türkçe açıklaması ve tipi: RULE_ID, PRODUCT_ID, PRODUCT_ID_FOR, PRODUCT_ID_IN, FROM_DATE, PRODUCT_ID_IN_SUBST.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/PRODUCT_MANUFACTURING_RULE.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/PRODUCT_MANUFACTURING_RULE.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/PRODUCT_MANUFACTURING_RULE.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Tablo Rehberi", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PRODUCT_MANUFACTURING_RULE", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/PRODUCT_MANUFACTURING_RULE.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Tablo Rehberi</a> / <a href="../tablolar.html#m17">Üretim ve Maliyet</a></nav>
+<h1><code>PRODUCT_MANUFACTURING_RULE</code> tablosu</h1>
+<p>Üretimde malzeme değiştirme kuralları. Apache OFBiz veritabanında, Üretim ve Maliyet modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>RULE_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>RULE_ID</code></td><td>Kaydın kodu (birincil anahtar)</td><td>varchar (20)</td></tr>
+<tr><td><code>PRODUCT_ID</code></td><td>Ürün</td><td>varchar (20)</td></tr>
+<tr><td><code>PRODUCT_ID_FOR</code></td><td>Kuralın geçerli olduğu ürün</td><td>varchar (20)</td></tr>
+<tr><td><code>PRODUCT_ID_IN</code></td><td>Değiştirilecek malzeme</td><td>varchar (20)</td></tr>
+<tr><td><code>FROM_DATE</code></td><td>Başlangıç tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>PRODUCT_ID_IN_SUBST</code></td><td>Yerine geçen malzeme</td><td>varchar (20)</td></tr>
+<tr><td><code>RULE_OPERATOR</code></td><td>Kural işleci</td><td>varchar (20)</td></tr>
+<tr><td><code>QUANTITY</code></td><td>Miktar</td><td>float8</td></tr>
+<tr><td><code>DESCRIPTION</code></td><td>Açıklama</td><td>varchar (255)</td></tr>
+<tr><td><code>THRU_DATE</code></td><td>Bitiş tarihi</td><td>timestamptz</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>PRODUCT_ID</code></td><td><a href="PRODUCT.html"><code>PRODUCT</code></a></td><td>PRODUCT_ID ile eşleşir</td></tr>
+<tr><td><code>PRODUCT_ID_FOR</code></td><td><a href="PRODUCT.html"><code>PRODUCT</code></a></td><td>PRODUCT_ID ile eşleşir</td></tr>
+<tr><td><code>PRODUCT_ID_IN</code></td><td><a href="PRODUCT.html"><code>PRODUCT</code></a></td><td>PRODUCT_ID ile eşleşir</td></tr>
+<tr><td><code>PRODUCT_ID_IN_SUBST</code></td><td><a href="PRODUCT.html"><code>PRODUCT</code></a></td><td>PRODUCT_ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/moduller/18-uretim.md#product_manufacturing_rule">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Apache OFBiz kaynak koduna göre hazırlandı (Aralık 2026). Tablolar sürüme ve yüklü eklentilere göre değişir. Resmî OFBiz dokümanı değildir. Apache OFBiz, Apache Software Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/PRODUCT_MANUFACTURING_RULE.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

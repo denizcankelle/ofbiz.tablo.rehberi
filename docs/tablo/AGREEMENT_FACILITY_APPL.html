@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AGREEMENT_FACILITY_APPL tablosu: Sözleşmenin geçerli olduğu tesisler | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz AGREEMENT_FACILITY_APPL tablosu: Sözleşmenin geçerli olduğu tesisler. 3 alanın Türkçe açıklaması ve tipi: AGREEMENT_ID, AGREEMENT_ITEM_SEQ_ID, FACILITY_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/AGREEMENT_FACILITY_APPL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/AGREEMENT_FACILITY_APPL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/AGREEMENT_FACILITY_APPL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Tablo Rehberi", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "AGREEMENT_FACILITY_APPL", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/AGREEMENT_FACILITY_APPL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Tablo Rehberi</a> / <a href="../tablolar.html#m2">Sözleşmeler</a></nav>
+<h1><code>AGREEMENT_FACILITY_APPL</code> tablosu</h1>
+<p>Sözleşmenin geçerli olduğu tesisler. Apache OFBiz veritabanında, Sözleşmeler modülünde yer alır.</p>
+<p>Birincil anahtar: <code>AGREEMENT_ID + AGREEMENT_ITEM_SEQ_ID + FACILITY_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>AGREEMENT_ID</code></td><td>Sözleşme</td><td>varchar (20)</td></tr>
+<tr><td><code>AGREEMENT_ITEM_SEQ_ID</code></td><td>Sözleşme madde numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>FACILITY_ID</code></td><td>Tesis</td><td>varchar (20)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>AGREEMENT_ID</code></td><td><a href="AGREEMENT.html"><code>AGREEMENT</code></a></td><td>AGREEMENT_ID ile eşleşir</td></tr>
+<tr><td><code>AGREEMENT_ITEM_SEQ_ID</code></td><td><a href="AGREEMENT_ITEM.html"><code>AGREEMENT_ITEM</code></a></td><td>AGREEMENT_ID, AGREEMENT_ITEM_SEQ_ID birlikte eşleşir</td></tr>
+<tr><td><code>FACILITY_ID</code></td><td><a href="FACILITY.html"><code>FACILITY</code></a></td><td>FACILITY_ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/moduller/03-sozlesme.md#agreement_facility_appl">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Apache OFBiz kaynak koduna göre hazırlandı (Aralık 2026). Tablolar sürüme ve yüklü eklentilere göre değişir. Resmî OFBiz dokümanı değildir. Apache OFBiz, Apache Software Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/AGREEMENT_FACILITY_APPL.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

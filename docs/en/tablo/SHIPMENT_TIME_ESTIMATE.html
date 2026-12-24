@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SHIPMENT_TIME_ESTIMATE table: Estimated transport times | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz table SHIPMENT_TIME_ESTIMATE: Estimated transport times. Descriptions and types of its 10 fields: SHIPMENT_METHOD_TYPE_ID, PARTY_ID, ROLE_TYPE_ID, GEO_ID_TO, GEO_ID_FROM, FROM_DATE.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/SHIPMENT_TIME_ESTIMATE.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/SHIPMENT_TIME_ESTIMATE.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/SHIPMENT_TIME_ESTIMATE.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Table Guide", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "SHIPMENT_TIME_ESTIMATE", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/SHIPMENT_TIME_ESTIMATE.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Table Guide</a> / <a href="../tablolar.html#m12">Shipping and Receiving</a></nav>
+<h1><code>SHIPMENT_TIME_ESTIMATE</code> table</h1>
+<p>Estimated transport times. Part of the Shipping and Receiving module in the Apache OFBiz database.</p>
+<p>Primary key: <code>SHIPMENT_METHOD_TYPE_ID + PARTY_ID + ROLE_TYPE_ID + GEO_ID_TO + GEO_ID_FROM + FROM_DATE</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>SHIPMENT_METHOD_TYPE_ID</code></td><td>Shipment method type</td><td>varchar (20)</td></tr>
+<tr><td><code>PARTY_ID</code></td><td>Party</td><td>varchar (20)</td></tr>
+<tr><td><code>ROLE_TYPE_ID</code></td><td>Role type</td><td>varchar (20)</td></tr>
+<tr><td><code>GEO_ID_TO</code></td><td>Second region</td><td>varchar (20)</td></tr>
+<tr><td><code>GEO_ID_FROM</code></td><td>From region</td><td>varchar (20)</td></tr>
+<tr><td><code>FROM_DATE</code></td><td>Start date</td><td>timestamptz</td></tr>
+<tr><td><code>THRU_DATE</code></td><td>End date</td><td>timestamptz</td></tr>
+<tr><td><code>LEAD_TIME</code></td><td>Lead time</td><td>numeric (18,6)</td></tr>
+<tr><td><code>LEAD_TIME_UOM_ID</code></td><td>Lead time unit</td><td>varchar (20)</td></tr>
+<tr><td><code>SEQUENCE_NUMBER</code></td><td>Sequence number</td><td>numeric (20,0)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>ROLE_TYPE_ID</code></td><td><a href="CARRIER_SHIPMENT_METHOD.html"><code>CARRIER_SHIPMENT_METHOD</code></a></td><td>SHIPMENT_METHOD_TYPE_ID, PARTY_ID, ROLE_TYPE_ID match together</td></tr>
+<tr><td><code>GEO_ID_TO</code></td><td><a href="GEO.html"><code>GEO</code></a></td><td>matches GEO_ID</td></tr>
+<tr><td><code>GEO_ID_FROM</code></td><td><a href="GEO.html"><code>GEO</code></a></td><td>matches GEO_ID</td></tr>
+<tr><td><code>LEAD_TIME_UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>matches UOM_ID</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/en/modules/13-sevkiyat.md#shipment_time_estimate">Open on GitHub</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the Apache OFBiz source code (December 2026). Tables vary by version and installed plugins. Not official OFBiz documentation. Apache OFBiz is a trademark of the Apache Software Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/SHIPMENT_TIME_ESTIMATE.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

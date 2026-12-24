@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PRODUCT table: Products and services | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz table PRODUCT: Products and services. Descriptions and types of its 63 fields: PRODUCT_ID, PRODUCT_TYPE_ID, PRIMARY_PRODUCT_CATEGORY_ID, FACILITY_ID, INTRODUCTION_DATE, RELEASE_DATE.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/PRODUCT.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/PRODUCT.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/PRODUCT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Table Guide", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PRODUCT", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/PRODUCT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Table Guide</a> / <a href="../tablolar.html#m3">Products</a></nav>
+<h1><code>PRODUCT</code> table</h1>
+<p>Products and services. Part of the Products module in the Apache OFBiz database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>PRODUCT_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>PRODUCT_ID</code></td><td>Record ID (primary key)</td><td>varchar (20)</td></tr>
+<tr><td><code>PRODUCT_TYPE_ID</code></td><td>Product type</td><td>varchar (20)</td></tr>
+<tr><td><code>PRIMARY_PRODUCT_CATEGORY_ID</code></td><td>Primary category</td><td>varchar (20)</td></tr>
+<tr><td><code>FACILITY_ID</code></td><td>Facility</td><td>varchar (20)</td></tr>
+<tr><td><code>INTRODUCTION_DATE</code></td><td>Introduction date</td><td>timestamptz</td></tr>
+<tr><td><code>RELEASE_DATE</code></td><td>Release date</td><td>timestamptz</td></tr>
+<tr><td><code>SUPPORT_DISCONTINUATION_DATE</code></td><td>End of support date</td><td>timestamptz</td></tr>
+<tr><td><code>SALES_DISCONTINUATION_DATE</code></td><td>End of sales date</td><td>timestamptz</td></tr>
+<tr><td><code>INTERNAL_NAME</code></td><td>Internal name</td><td>varchar (255)</td></tr>
+<tr><td><code>BRAND_NAME</code></td><td>Brand name</td><td>varchar (100)</td></tr>
+<tr><td><code>COMMENTS</code></td><td>Comments</td><td>varchar (255)</td></tr>
+<tr><td><code>PRODUCT_NAME</code></td><td>Product name shown to customers</td><td>varchar (100)</td></tr>
+<tr><td><code>DESCRIPTION</code></td><td>Description</td><td>varchar (255)</td></tr>
+<tr><td><code>LONG_DESCRIPTION</code></td><td>Long description</td><td>text</td></tr>
+<tr><td><code>PRICE_DETAIL_TEXT</code></td><td>Price detail text</td><td>varchar (255)</td></tr>
+<tr><td><code>SMALL_IMAGE_URL</code></td><td>Small image</td><td>varchar (2000)</td></tr>
+<tr><td><code>MEDIUM_IMAGE_URL</code></td><td>Medium image</td><td>varchar (2000)</td></tr>
+<tr><td><code>LARGE_IMAGE_URL</code></td><td>Large image</td><td>varchar (2000)</td></tr>
+<tr><td><code>DETAIL_IMAGE_URL</code></td><td>Detail image</td><td>varchar (2000)</td></tr>
+<tr><td><code>ORIGINAL_IMAGE_URL</code></td><td>Original image</td><td>varchar (2000)</td></tr>
+<tr><td><code>DETAIL_SCREEN</code></td><td>Detail screen</td><td>varchar (255)</td></tr>
+<tr><td><code>INVENTORY_MESSAGE</code></td><td>Inventory message</td><td>varchar (255)</td></tr>
+<tr><td><code>INVENTORY_ITEM_TYPE_ID</code></td><td>Inventory item type</td><td>varchar (20)</td></tr>
+<tr><td><code>REQUIRE_INVENTORY</code></td><td>Stock required? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>QUANTITY_UOM_ID</code></td><td>Quantity unit</td><td>varchar (20)</td></tr>
+<tr><td><code>QUANTITY_INCLUDED</code></td><td>Quantity included</td><td>numeric (18,6)</td></tr>
+<tr><td><code>PIECES_INCLUDED</code></td><td>Pieces included</td><td>numeric (20,0)</td></tr>
+<tr><td><code>REQUIRE_AMOUNT</code></td><td>Amount required? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>FIXED_AMOUNT</code></td><td>Fixed amount</td><td>numeric (18,2)</td></tr>
+<tr><td><code>WEIGHT_UOM_ID</code></td><td>Weight unit</td><td>varchar (20)</td></tr>
+<tr><td><code>SHIPPING_WEIGHT</code></td><td>Shipping weight</td><td>numeric (18,6)</td></tr>
+<tr><td><code>PRODUCT_WEIGHT</code></td><td>Product weight</td><td>numeric (18,6)</td></tr>
+<tr><td><code>HEIGHT_UOM_ID</code></td><td>Height unit</td><td>varchar (20)</td></tr>
+<tr><td><code>PRODUCT_HEIGHT</code></td><td>Product height</td><td>numeric (18,6)</td></tr>
+<tr><td><code>SHIPPING_HEIGHT</code></td><td>Shipping height</td><td>numeric (18,6)</td></tr>
+<tr><td><code>WIDTH_UOM_ID</code></td><td>Width unit</td><td>varchar (20)</td></tr>
+<tr><td><code>PRODUCT_WIDTH</code></td><td>Product width</td><td>numeric (18,6)</td></tr>
+<tr><td><code>SHIPPING_WIDTH</code></td><td>Shipping width</td><td>numeric (18,6)</td></tr>
+<tr><td><code>DEPTH_UOM_ID</code></td><td>Depth unit</td><td>varchar (20)</td></tr>
+<tr><td><code>PRODUCT_DEPTH</code></td><td>Product depth</td><td>numeric (18,6)</td></tr>
+<tr><td><code>SHIPPING_DEPTH</code></td><td>Shipping depth</td><td>numeric (18,6)</td></tr>
+<tr><td><code>DIAMETER_UOM_ID</code></td><td>Diameter unit</td><td>varchar (20)</td></tr>
+<tr><td><code>PRODUCT_DIAMETER</code></td><td>Product diameter</td><td>numeric (18,6)</td></tr>
+<tr><td><code>PRODUCT_RATING</code></td><td>Rating given</td><td>numeric (18,6)</td></tr>
+<tr><td><code>RETURNABLE</code></td><td>Returnable? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>TAXABLE</code></td><td>Taxable? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>CHARGE_SHIPPING</code></td><td>Shipping charged? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>INCLUDE_IN_PROMOTIONS</code></td><td>Included in promotions? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>IS_VIRTUAL</code></td><td>Virtual (parent) product? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>IS_VARIANT</code></td><td>Variant? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>ORIGIN_GEO_ID</code></td><td>Country of origin</td><td>varchar (20)</td></tr>
+<tr><td><code>REQUIREMENT_METHOD_ENUM_ID</code></td><td>Requirement method</td><td>varchar (20)</td></tr>
+<tr><td><code>BILL_OF_MATERIAL_LEVEL</code></td><td>Bill of materials level</td><td>numeric (20,0)</td></tr>
+<tr><td><code>RESERV_MAX_PERSONS</code></td><td>Maximum number of persons</td><td>numeric (18,6)</td></tr>
+<tr><td><code>RESERV2ND_P_P_PERC</code></td><td>Price percentage for the second person</td><td>numeric (18,6)</td></tr>
+<tr><td><code>RESERV_NTH_P_P_PERC</code></td><td>Price percentage for further persons</td><td>numeric (18,6)</td></tr>
+<tr><td><code>CONFIG_ID</code></td><td>Configuration ID</td><td>varchar (20)</td></tr>
+<tr><td><code>CREATED_DATE</code></td><td>Creation date</td><td>timestamptz</td></tr>
+<tr><td><code>CREATED_BY_USER_LOGIN</code></td><td>Created by user</td><td>varchar (255)</td></tr>
+<tr><td><code>LAST_MODIFIED_DATE</code></td><td>Last modified date</td><td>timestamptz</td></tr>
+<tr><td><code>LAST_MODIFIED_BY_USER_LOGIN</code></td><td>Last modified by user</td><td>varchar (255)</td></tr>
+<tr><td><code>IN_SHIPPING_BOX</code></td><td>Shipped in its own box? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>ORDER_DECIMAL_QUANTITY</code></td><td>Decimal quantities allowed? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>PRODUCT_TYPE_ID</code></td><td><a href="PRODUCT_TYPE.html"><code>PRODUCT_TYPE</code></a></td><td>matches PRODUCT_TYPE_ID</td></tr>
+<tr><td><code>PRIMARY_PRODUCT_CATEGORY_ID</code></td><td><a href="PRODUCT_CATEGORY.html"><code>PRODUCT_CATEGORY</code></a></td><td>matches PRODUCT_CATEGORY_ID</td></tr>
+<tr><td><code>FACILITY_ID</code></td><td><a href="FACILITY.html"><code>FACILITY</code></a></td><td>matches FACILITY_ID</td></tr>
+<tr><td><code>QUANTITY_UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>matches UOM_ID</td></tr>
+<tr><td><code>WEIGHT_UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>matches UOM_ID</td></tr>
+<tr><td><code>HEIGHT_UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>matches UOM_ID</td></tr>
+<tr><td><code>WIDTH_UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>matches UOM_ID</td></tr>
+<tr><td><code>DEPTH_UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>matches UOM_ID</td></tr>
+<tr><td><code>DIAMETER_UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>matches UOM_ID</td></tr>
+<tr><td><code>REQUIREMENT_METHOD_ENUM_ID</code></td><td><a href="ENUMERATION.html"><code>ENUMERATION</code></a></td><td>matches ENUM_ID</td></tr>
+<tr><td><code>ORIGIN_GEO_ID</code></td><td><a href="GEO.html"><code>GEO</code></a></td><td>matches GEO_ID</td></tr>
+<tr><td><code>CREATED_BY_USER_LOGIN</code></td><td><a href="USER_LOGIN.html"><code>USER_LOGIN</code></a></td><td>matches USER_LOGIN_ID</td></tr>
+<tr><td><code>LAST_MODIFIED_BY_USER_LOGIN</code></td><td><a href="USER_LOGIN.html"><code>USER_LOGIN</code></a></td><td>matches USER_LOGIN_ID</td></tr>
+<tr><td><code>INVENTORY_ITEM_TYPE_ID</code></td><td><a href="INVENTORY_ITEM_TYPE.html"><code>INVENTORY_ITEM_TYPE</code></a></td><td>matches INVENTORY_ITEM_TYPE_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="PARTY_NEED.html"><code>PARTY_NEED</code></a>, <a href="COMMUNICATION_EVENT_PRODUCT.html"><code>COMMUNICATION_EVENT_PRODUCT</code></a>, <a href="AGREEMENT.html"><code>AGREEMENT</code></a>, <a href="AGREEMENT_PRODUCT_APPL.html"><code>AGREEMENT_PRODUCT_APPL</code></a>, <a href="PRODUCT_KEYWORD_NEW.html"><code>PRODUCT_KEYWORD_NEW</code></a>, <a href="PRODUCT_CONTENT.html"><code>PRODUCT_CONTENT</code></a>, <a href="PRODUCT_ATTRIBUTE.html"><code>PRODUCT_ATTRIBUTE</code></a>, <a href="PRODUCT_ROLE.html"><code>PRODUCT_ROLE</code></a>, <a href="PRODUCT_ASSOC.html"><code>PRODUCT_ASSOC</code></a>, <a href="GOOD_IDENTIFICATION.html"><code>GOOD_IDENTIFICATION</code></a>, <a href="PRODUCT_CALCULATED_INFO.html"><code>PRODUCT_CALCULATED_INFO</code></a>, <a href="PRODUCT_GEO.html"><code>PRODUCT_GEO</code></a>, <a href="PRODUCT_GL_ACCOUNT.html"><code>PRODUCT_GL_ACCOUNT</code></a>, <a href="PRODUCT_METER.html"><code>PRODUCT_METER</code></a>, <a href="PRODUCT_MAINT.html"><code>PRODUCT_MAINT</code></a>, <a href="PRODUCT_REVIEW.html"><code>PRODUCT_REVIEW</code></a>, <a href="PRODUCT_GROUP_ORDER.html"><code>PRODUCT_GROUP_ORDER</code></a>, <a href="VENDOR_PRODUCT.html"><code>VENDOR_PRODUCT</code></a>, <a href="PRODUCT_CONFIG.html"><code>PRODUCT_CONFIG</code></a>, <a href="PRODUCT_CONFIG_PRODUCT.html"><code>PRODUCT_CONFIG_PRODUCT</code></a>, <a href="PRODUCT_CONFIG_STATS.html"><code>PRODUCT_CONFIG_STATS</code></a>, <a href="PRODUCT_CATEGORY_MEMBER.html"><code>PRODUCT_CATEGORY_MEMBER</code></a>, <a href="PRODUCT_FEATURE_APPL.html"><code>PRODUCT_FEATURE_APPL</code></a>, <a href="PRODUCT_FEATURE_APPL_ATTR.html"><code>PRODUCT_FEATURE_APPL_ATTR</code></a>, <a href="PRODUCT_PRICE.html"><code>PRODUCT_PRICE</code></a>, <a href="PRODUCT_PAYMENT_METHOD_TYPE.html"><code>PRODUCT_PAYMENT_METHOD_TYPE</code></a>, <a href="PRODUCT_PROMO_PRODUCT.html"><code>PRODUCT_PROMO_PRODUCT</code></a>, <a href="PRODUCT_STORE_SURVEY_APPL.html"><code>PRODUCT_STORE_SURVEY_APPL</code></a>, <a href="SUBSCRIPTION.html"><code>SUBSCRIPTION</code></a>, <a href="PRODUCT_SUBSCRIPTION_RESOURCE.html"><code>PRODUCT_SUBSCRIPTION_RESOURCE</code></a>, <a href="INVENTORY_ITEM.html"><code>INVENTORY_ITEM</code></a>, <a href="INVENTORY_ITEM_TEMP_RES.html"><code>INVENTORY_ITEM_TEMP_RES</code></a>, <a href="PRODUCT_FACILITY.html"><code>PRODUCT_FACILITY</code></a>, <a href="PRODUCT_FACILITY_ASSOC.html"><code>PRODUCT_FACILITY_ASSOC</code></a>, <a href="PRODUCT_FACILITY_LOCATION.html"><code>PRODUCT_FACILITY_LOCATION</code></a>, <a href="SUPPLIER_PRODUCT.html"><code>SUPPLIER_PRODUCT</code></a>, <a href="REORDER_GUIDELINE.html"><code>REORDER_GUIDELINE</code></a>, <a href="REQUIREMENT.html"><code>REQUIREMENT</code></a>, <a href="ORDER_ITEM.html"><code>ORDER_ITEM</code></a>, <a href="ORDER_SUMMARY_ENTRY.html"><code>ORDER_SUMMARY_ENTRY</code></a>, <a href="PRODUCT_ORDER_ITEM.html"><code>PRODUCT_ORDER_ITEM</code></a>, <a href="CART_ABANDONED_LINE.html"><code>CART_ABANDONED_LINE</code></a>, <a href="SHOPPING_LIST_ITEM.html"><code>SHOPPING_LIST_ITEM</code></a>, <a href="QUOTE_ITEM.html"><code>QUOTE_ITEM</code></a>, <a href="CUST_REQUEST_ITEM.html"><code>CUST_REQUEST_ITEM</code></a>, <a href="RETURN_ITEM.html"><code>RETURN_ITEM</code></a>, <a href="SHIPMENT_ITEM.html"><code>SHIPMENT_ITEM</code></a>, <a href="SHIPMENT_RECEIPT.html"><code>SHIPMENT_RECEIPT</code></a>, <a href="SHIPMENT_PACKAGE_CONTENT.html"><code>SHIPMENT_PACKAGE_CONTENT</code></a>, <a href="INVOICE_ITEM.html"><code>INVOICE_ITEM</code></a>, <a href="PRODUCT_AVERAGE_COST.html"><code>PRODUCT_AVERAGE_COST</code></a>, <a href="FIXED_ASSET.html"><code>FIXED_ASSET</code></a>, <a href="FIXED_ASSET_PRODUCT.html"><code>FIXED_ASSET_PRODUCT</code></a>, <a href="PRODUCT_MANUFACTURING_RULE.html"><code>PRODUCT_MANUFACTURING_RULE</code></a>, <a href="MRP_EVENT.html"><code>MRP_EVENT</code></a>, <a href="COST_COMPONENT.html"><code>COST_COMPONENT</code></a>, <a href="PRODUCT_COST_COMPONENT_CALC.html"><code>PRODUCT_COST_COMPONENT_CALC</code></a>, <a href="WORK_EFFORT_GOOD_STANDARD.html"><code>WORK_EFFORT_GOOD_STANDARD</code></a>, <a href="WORK_EFFORT_INV_RES.html"><code>WORK_EFFORT_INV_RES</code></a>, <a href="SALES_FORECAST_DETAIL.html"><code>SALES_FORECAST_DETAIL</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/en/modules/04-urun.md#product">Open on GitHub</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the Apache OFBiz source code (December 2026). Tables vary by version and installed plugins. Not official OFBiz documentation. Apache OFBiz is a trademark of the Apache Software Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PRODUCT.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

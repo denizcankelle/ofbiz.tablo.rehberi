@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ORDER_ITEM table: Order lines | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz table ORDER_ITEM: Order lines. Descriptions and types of its 43 fields: ORDER_ID, ORDER_ITEM_SEQ_ID, EXTERNAL_ID, ORDER_ITEM_TYPE_ID, ORDER_ITEM_GROUP_SEQ_ID, FROM_INVENTORY_ITEM_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/ORDER_ITEM.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/ORDER_ITEM.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/ORDER_ITEM.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Table Guide", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ORDER_ITEM", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/ORDER_ITEM.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Table Guide</a> / <a href="../tablolar.html#m9">Orders</a></nav>
+<h1><code>ORDER_ITEM</code> table</h1>
+<p>Order lines. Part of the Orders module in the Apache OFBiz database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>ORDER_ID + ORDER_ITEM_SEQ_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ORDER_ID</code></td><td>Order</td><td>varchar (20)</td></tr>
+<tr><td><code>ORDER_ITEM_SEQ_ID</code></td><td>Order line number</td><td>varchar (20)</td></tr>
+<tr><td><code>EXTERNAL_ID</code></td><td>ID in an external system</td><td>varchar (20)</td></tr>
+<tr><td><code>ORDER_ITEM_TYPE_ID</code></td><td>Order item type</td><td>varchar (20)</td></tr>
+<tr><td><code>ORDER_ITEM_GROUP_SEQ_ID</code></td><td>Line group number</td><td>varchar (20)</td></tr>
+<tr><td><code>FROM_INVENTORY_ITEM_ID</code></td><td>Source stock record</td><td>varchar (20)</td></tr>
+<tr><td><code>BUDGET_ID</code></td><td>Budget</td><td>varchar (20)</td></tr>
+<tr><td><code>BUDGET_ITEM_SEQ_ID</code></td><td>Budget item number</td><td>varchar (20)</td></tr>
+<tr><td><code>PRODUCT_ID</code></td><td>Product</td><td>varchar (20)</td></tr>
+<tr><td><code>SUPPLIER_PRODUCT_ID</code></td><td>Product ID of the supplier</td><td>varchar (60)</td></tr>
+<tr><td><code>PRODUCT_FEATURE_ID</code></td><td>Product feature</td><td>varchar (20)</td></tr>
+<tr><td><code>PROD_CATALOG_ID</code></td><td>Product catalog</td><td>varchar (20)</td></tr>
+<tr><td><code>PRODUCT_CATEGORY_ID</code></td><td>Product category</td><td>varchar (20)</td></tr>
+<tr><td><code>IS_PROMO</code></td><td>Promotion line? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>QUOTE_ID</code></td><td>Quote</td><td>varchar (20)</td></tr>
+<tr><td><code>QUOTE_ITEM_SEQ_ID</code></td><td>Quotation line number</td><td>varchar (20)</td></tr>
+<tr><td><code>SHOPPING_LIST_ID</code></td><td>Shopping list</td><td>varchar (20)</td></tr>
+<tr><td><code>SHOPPING_LIST_ITEM_SEQ_ID</code></td><td>List line number</td><td>varchar (20)</td></tr>
+<tr><td><code>SUBSCRIPTION_ID</code></td><td>Subscription</td><td>varchar (20)</td></tr>
+<tr><td><code>QUANTITY</code></td><td>Quantity</td><td>numeric (18,6)</td></tr>
+<tr><td><code>CANCEL_QUANTITY</code></td><td>Cancelled quantity</td><td>numeric (18,6)</td></tr>
+<tr><td><code>SELECTED_AMOUNT</code></td><td>Selected amount (kg, metres)</td><td>numeric (18,6)</td></tr>
+<tr><td><code>UNIT_PRICE</code></td><td>Unit price</td><td>numeric (18,3)</td></tr>
+<tr><td><code>UNIT_LIST_PRICE</code></td><td>List price per unit</td><td>numeric (18,3)</td></tr>
+<tr><td><code>UNIT_AVERAGE_COST</code></td><td>Unit average cost</td><td>numeric (18,2)</td></tr>
+<tr><td><code>UNIT_RECURRING_PRICE</code></td><td>Unit recurring price</td><td>numeric (18,2)</td></tr>
+<tr><td><code>DISCOUNT_RATE</code></td><td>Discount rate</td><td>numeric (18,6)</td></tr>
+<tr><td><code>IS_MODIFIED_PRICE</code></td><td>Price changed manually? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>ITEM_DESCRIPTION</code></td><td>Line description</td><td>varchar (255)</td></tr>
+<tr><td><code>COMMENTS</code></td><td>Comments</td><td>varchar (255)</td></tr>
+<tr><td><code>CORRESPONDING_PO_ID</code></td><td>Corresponding purchase order</td><td>varchar (20)</td></tr>
+<tr><td><code>STATUS_ID</code></td><td>Status code</td><td>varchar (20)</td></tr>
+<tr><td><code>SYNC_STATUS_ID</code></td><td>Synchronization status</td><td>varchar (20)</td></tr>
+<tr><td><code>ESTIMATED_SHIP_DATE</code></td><td>Estimated ship date</td><td>timestamptz</td></tr>
+<tr><td><code>ESTIMATED_DELIVERY_DATE</code></td><td>Estimated delivery date</td><td>timestamptz</td></tr>
+<tr><td><code>AUTO_CANCEL_DATE</code></td><td>Automatic cancellation date</td><td>timestamptz</td></tr>
+<tr><td><code>DONT_CANCEL_SET_DATE</code></td><td>Date cancellation was blocked</td><td>timestamptz</td></tr>
+<tr><td><code>SHIP_BEFORE_DATE</code></td><td>Ship before</td><td>timestamptz</td></tr>
+<tr><td><code>SHIP_AFTER_DATE</code></td><td>Ship after</td><td>timestamptz</td></tr>
+<tr><td><code>RESERVE_AFTER_DATE</code></td><td>Reserve after</td><td>timestamptz</td></tr>
+<tr><td><code>OVERRIDE_GL_ACCOUNT_ID</code></td><td>Overriding ledger account</td><td>varchar (20)</td></tr>
+<tr><td><code>SALES_OPPORTUNITY_ID</code></td><td>Sales opportunity</td><td>varchar (20)</td></tr>
+<tr><td><code>CHANGE_BY_USER_LOGIN_ID</code></td><td>Changed by user</td><td>varchar (255)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>ORDER_ID</code></td><td><a href="ORDER_HEADER.html"><code>ORDER_HEADER</code></a></td><td>matches ORDER_ID</td></tr>
+<tr><td><code>ORDER_ITEM_TYPE_ID</code></td><td><a href="ORDER_ITEM_TYPE.html"><code>ORDER_ITEM_TYPE</code></a></td><td>matches ORDER_ITEM_TYPE_ID</td></tr>
+<tr><td><code>ORDER_ITEM_GROUP_SEQ_ID</code></td><td><a href="ORDER_ITEM_GROUP.html"><code>ORDER_ITEM_GROUP</code></a></td><td>ORDER_ID, ORDER_ITEM_GROUP_SEQ_ID match together</td></tr>
+<tr><td><code>PRODUCT_ID</code></td><td><a href="PRODUCT.html"><code>PRODUCT</code></a></td><td>matches PRODUCT_ID</td></tr>
+<tr><td><code>FROM_INVENTORY_ITEM_ID</code></td><td><a href="INVENTORY_ITEM.html"><code>INVENTORY_ITEM</code></a></td><td>matches INVENTORY_ITEM_ID</td></tr>
+<tr><td><code>STATUS_ID</code></td><td><a href="STATUS_ITEM.html"><code>STATUS_ITEM</code></a></td><td>matches STATUS_ID</td></tr>
+<tr><td><code>SYNC_STATUS_ID</code></td><td><a href="STATUS_ITEM.html"><code>STATUS_ITEM</code></a></td><td>matches STATUS_ID</td></tr>
+<tr><td><code>QUOTE_ITEM_SEQ_ID</code></td><td><a href="QUOTE_ITEM.html"><code>QUOTE_ITEM</code></a></td><td>QUOTE_ID, QUOTE_ITEM_SEQ_ID match together</td></tr>
+<tr><td><code>SHOPPING_LIST_ITEM_SEQ_ID</code></td><td><a href="SHOPPING_LIST_ITEM.html"><code>SHOPPING_LIST_ITEM</code></a></td><td>SHOPPING_LIST_ID, SHOPPING_LIST_ITEM_SEQ_ID match together</td></tr>
+<tr><td><code>OVERRIDE_GL_ACCOUNT_ID</code></td><td><a href="GL_ACCOUNT.html"><code>GL_ACCOUNT</code></a></td><td>matches GL_ACCOUNT_ID</td></tr>
+<tr><td><code>SALES_OPPORTUNITY_ID</code></td><td><a href="SALES_OPPORTUNITY.html"><code>SALES_OPPORTUNITY</code></a></td><td>matches SALES_OPPORTUNITY_ID</td></tr>
+<tr><td><code>CHANGE_BY_USER_LOGIN_ID</code></td><td><a href="USER_LOGIN.html"><code>USER_LOGIN</code></a></td><td>matches USER_LOGIN_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="SUBSCRIPTION.html"><code>SUBSCRIPTION</code></a>, <a href="ORDER_REQUIREMENT_COMMITMENT.html"><code>ORDER_REQUIREMENT_COMMITMENT</code></a>, <a href="ORDER_ADJUSTMENT.html"><code>ORDER_ADJUSTMENT</code></a>, <a href="ORDER_STATUS.html"><code>ORDER_STATUS</code></a>, <a href="ORDER_PAYMENT_PREFERENCE.html"><code>ORDER_PAYMENT_PREFERENCE</code></a>, <a href="ORDER_ITEM_SHIP_GROUP_ASSOC.html"><code>ORDER_ITEM_SHIP_GROUP_ASSOC</code></a>, <a href="ORDER_ITEM_SHIP_GRP_INV_RES.html"><code>ORDER_ITEM_SHIP_GRP_INV_RES</code></a>, <a href="ORDER_ITEM_BILLING.html"><code>ORDER_ITEM_BILLING</code></a>, <a href="ORDER_SHIPMENT.html"><code>ORDER_SHIPMENT</code></a>, <a href="ORDER_ITEM_ASSOC.html"><code>ORDER_ITEM_ASSOC</code></a>, <a href="ORDER_ITEM_CHANGE.html"><code>ORDER_ITEM_CHANGE</code></a>, <a href="ORDER_ITEM_CONTACT_MECH.html"><code>ORDER_ITEM_CONTACT_MECH</code></a>, <a href="ORDER_ITEM_GROUP_ORDER.html"><code>ORDER_ITEM_GROUP_ORDER</code></a>, <a href="ORDER_ITEM_PRICE_INFO.html"><code>ORDER_ITEM_PRICE_INFO</code></a>, <a href="ORDER_DELIVERY_SCHEDULE.html"><code>ORDER_DELIVERY_SCHEDULE</code></a>, <a href="PRODUCT_ORDER_ITEM.html"><code>PRODUCT_ORDER_ITEM</code></a>, <a href="WORK_ORDER_ITEM_FULFILLMENT.html"><code>WORK_ORDER_ITEM_FULFILLMENT</code></a>, <a href="ALLOCATION_PLAN_ITEM.html"><code>ALLOCATION_PLAN_ITEM</code></a>, <a href="ORDER_ITEM_ATTRIBUTE.html"><code>ORDER_ITEM_ATTRIBUTE</code></a>, <a href="ORDER_ITEM_ROLE.html"><code>ORDER_ITEM_ROLE</code></a>, <a href="ORDER_TERM.html"><code>ORDER_TERM</code></a>, <a href="RETURN_ITEM.html"><code>RETURN_ITEM</code></a>, <a href="SHIPMENT_RECEIPT.html"><code>SHIPMENT_RECEIPT</code></a>, <a href="ITEM_ISSUANCE.html"><code>ITEM_ISSUANCE</code></a>, <a href="PICKLIST_ITEM.html"><code>PICKLIST_ITEM</code></a>, <a href="GIFT_CARD_FULFILLMENT.html"><code>GIFT_CARD_FULFILLMENT</code></a>, <a href="FIN_ACCOUNT_TRANS.html"><code>FIN_ACCOUNT_TRANS</code></a>, <a href="FIXED_ASSET_MAINT_ORDER.html"><code>FIXED_ASSET_MAINT_ORDER</code></a>, <a href="SURVEY_RESPONSE.html"><code>SURVEY_RESPONSE</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/en/modules/10-siparis.md#order_item">Open on GitHub</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the Apache OFBiz source code (December 2026). Tables vary by version and installed plugins. Not official OFBiz documentation. Apache OFBiz is a trademark of the Apache Software Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/ORDER_ITEM.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

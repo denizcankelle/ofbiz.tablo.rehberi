@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EMAIL_ADDRESS_VERIFICATION tablosu: E-posta adresi doğrulamaları | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz EMAIL_ADDRESS_VERIFICATION tablosu: E-posta adresi doğrulamaları. 4 alanın Türkçe açıklaması ve tipi: PARTY_ID, CONTACT_MECH_ID, EMAIL_ADDRESS, EXPIRE_DATE.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/EMAIL_ADDRESS_VERIFICATION.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/EMAIL_ADDRESS_VERIFICATION.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/EMAIL_ADDRESS_VERIFICATION.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Tablo Rehberi", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "EMAIL_ADDRESS_VERIFICATION", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/EMAIL_ADDRESS_VERIFICATION.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Tablo Rehberi</a> / <a href="../tablolar.html#m1">Adres ve İletişim</a></nav>
+<h1><code>EMAIL_ADDRESS_VERIFICATION</code> tablosu</h1>
+<p>E-posta adresi doğrulamaları. Apache OFBiz veritabanında, Adres ve İletişim modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>PARTY_ID + CONTACT_MECH_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>PARTY_ID</code></td><td>Kişi veya kuruluş</td><td>varchar (20)</td></tr>
+<tr><td><code>CONTACT_MECH_ID</code></td><td>İletişim bilgisi</td><td>varchar (20)</td></tr>
+<tr><td><code>EMAIL_ADDRESS</code></td><td>E-posta adresi</td><td>varchar (255)</td></tr>
+<tr><td><code>EXPIRE_DATE</code></td><td>Son kullanma tarihi</td><td>timestamptz</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>PARTY_ID</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>PARTY_ID ile eşleşir</td></tr>
+<tr><td><code>CONTACT_MECH_ID</code></td><td><a href="CONTACT_MECH.html"><code>CONTACT_MECH</code></a></td><td>CONTACT_MECH_ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/moduller/02-iletisim.md#email_address_verification">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Apache OFBiz kaynak koduna göre hazırlandı (Aralık 2026). Tablolar sürüme ve yüklü eklentilere göre değişir. Resmî OFBiz dokümanı değildir. Apache OFBiz, Apache Software Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/EMAIL_ADDRESS_VERIFICATION.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

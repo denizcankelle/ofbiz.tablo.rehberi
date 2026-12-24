@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ORDER_ITEM tablosu: Sipariş satırları | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz ORDER_ITEM tablosu: Sipariş satırları. 43 alanın Türkçe açıklaması ve tipi: ORDER_ID, ORDER_ITEM_SEQ_ID, EXTERNAL_ID, ORDER_ITEM_TYPE_ID, ORDER_ITEM_GROUP_SEQ_ID, FROM_INVENTORY_ITEM_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/ORDER_ITEM.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/ORDER_ITEM.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/ORDER_ITEM.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Tablo Rehberi", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ORDER_ITEM", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/ORDER_ITEM.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Tablo Rehberi</a> / <a href="../tablolar.html#m9">Siparişler</a></nav>
+<h1><code>ORDER_ITEM</code> tablosu</h1>
+<p>Sipariş satırları. Apache OFBiz veritabanında, Siparişler modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>ORDER_ID + ORDER_ITEM_SEQ_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>ORDER_ID</code></td><td>Sipariş</td><td>varchar (20)</td></tr>
+<tr><td><code>ORDER_ITEM_SEQ_ID</code></td><td>Sipariş satır numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>EXTERNAL_ID</code></td><td>Dış sistemdeki kod</td><td>varchar (20)</td></tr>
+<tr><td><code>ORDER_ITEM_TYPE_ID</code></td><td>Sipariş satırı türü</td><td>varchar (20)</td></tr>
+<tr><td><code>ORDER_ITEM_GROUP_SEQ_ID</code></td><td>Satır grubu numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>FROM_INVENTORY_ITEM_ID</code></td><td>Kaynak stok kaydı</td><td>varchar (20)</td></tr>
+<tr><td><code>BUDGET_ID</code></td><td>Bütçe</td><td>varchar (20)</td></tr>
+<tr><td><code>BUDGET_ITEM_SEQ_ID</code></td><td>Bütçe kalemi numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>PRODUCT_ID</code></td><td>Ürün</td><td>varchar (20)</td></tr>
+<tr><td><code>SUPPLIER_PRODUCT_ID</code></td><td>Tedarikçinin ürün kodu</td><td>varchar (60)</td></tr>
+<tr><td><code>PRODUCT_FEATURE_ID</code></td><td>Ürün özelliği</td><td>varchar (20)</td></tr>
+<tr><td><code>PROD_CATALOG_ID</code></td><td>Katalog</td><td>varchar (20)</td></tr>
+<tr><td><code>PRODUCT_CATEGORY_ID</code></td><td>Ürün kategorisi</td><td>varchar (20)</td></tr>
+<tr><td><code>IS_PROMO</code></td><td>Kampanya satırı mı? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>QUOTE_ID</code></td><td>Teklif</td><td>varchar (20)</td></tr>
+<tr><td><code>QUOTE_ITEM_SEQ_ID</code></td><td>Teklif satır numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>SHOPPING_LIST_ID</code></td><td>Alışveriş listesi</td><td>varchar (20)</td></tr>
+<tr><td><code>SHOPPING_LIST_ITEM_SEQ_ID</code></td><td>Liste satır numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>SUBSCRIPTION_ID</code></td><td>Abonelik</td><td>varchar (20)</td></tr>
+<tr><td><code>QUANTITY</code></td><td>Miktar</td><td>numeric (18,6)</td></tr>
+<tr><td><code>CANCEL_QUANTITY</code></td><td>İptal edilen miktar</td><td>numeric (18,6)</td></tr>
+<tr><td><code>SELECTED_AMOUNT</code></td><td>Seçilen miktar (kg, metre)</td><td>numeric (18,6)</td></tr>
+<tr><td><code>UNIT_PRICE</code></td><td>Birim fiyat</td><td>numeric (18,3)</td></tr>
+<tr><td><code>UNIT_LIST_PRICE</code></td><td>Birim liste fiyatı</td><td>numeric (18,3)</td></tr>
+<tr><td><code>UNIT_AVERAGE_COST</code></td><td>Ortalama birim maliyet</td><td>numeric (18,2)</td></tr>
+<tr><td><code>UNIT_RECURRING_PRICE</code></td><td>Yinelenen birim fiyat</td><td>numeric (18,2)</td></tr>
+<tr><td><code>DISCOUNT_RATE</code></td><td>İskonto oranı</td><td>numeric (18,6)</td></tr>
+<tr><td><code>IS_MODIFIED_PRICE</code></td><td>Fiyat elle değiştirildi mi? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>ITEM_DESCRIPTION</code></td><td>Satır açıklaması</td><td>varchar (255)</td></tr>
+<tr><td><code>COMMENTS</code></td><td>Yorum</td><td>varchar (255)</td></tr>
+<tr><td><code>CORRESPONDING_PO_ID</code></td><td>Karşı tarafın sipariş numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>STATUS_ID</code></td><td>Durum kodu</td><td>varchar (20)</td></tr>
+<tr><td><code>SYNC_STATUS_ID</code></td><td>Eşitleme durumu</td><td>varchar (20)</td></tr>
+<tr><td><code>ESTIMATED_SHIP_DATE</code></td><td>Tahmini sevk tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>ESTIMATED_DELIVERY_DATE</code></td><td>Tahmini teslim tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>AUTO_CANCEL_DATE</code></td><td>Kendiliğinden iptal tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>DONT_CANCEL_SET_DATE</code></td><td>İptal engelinin konduğu tarih</td><td>timestamptz</td></tr>
+<tr><td><code>SHIP_BEFORE_DATE</code></td><td>Bu tarihten önce sevk et</td><td>timestamptz</td></tr>
+<tr><td><code>SHIP_AFTER_DATE</code></td><td>Bu tarihten sonra sevk et</td><td>timestamptz</td></tr>
+<tr><td><code>RESERVE_AFTER_DATE</code></td><td>Bu tarihten sonra stok ayır</td><td>timestamptz</td></tr>
+<tr><td><code>OVERRIDE_GL_ACCOUNT_ID</code></td><td>Elle seçilen muhasebe hesabı</td><td>varchar (20)</td></tr>
+<tr><td><code>SALES_OPPORTUNITY_ID</code></td><td>Satış fırsatı</td><td>varchar (20)</td></tr>
+<tr><td><code>CHANGE_BY_USER_LOGIN_ID</code></td><td>Değiştiren kullanıcı</td><td>varchar (255)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>ORDER_ID</code></td><td><a href="ORDER_HEADER.html"><code>ORDER_HEADER</code></a></td><td>ORDER_ID ile eşleşir</td></tr>
+<tr><td><code>ORDER_ITEM_TYPE_ID</code></td><td><a href="ORDER_ITEM_TYPE.html"><code>ORDER_ITEM_TYPE</code></a></td><td>ORDER_ITEM_TYPE_ID ile eşleşir</td></tr>
+<tr><td><code>ORDER_ITEM_GROUP_SEQ_ID</code></td><td><a href="ORDER_ITEM_GROUP.html"><code>ORDER_ITEM_GROUP</code></a></td><td>ORDER_ID, ORDER_ITEM_GROUP_SEQ_ID birlikte eşleşir</td></tr>
+<tr><td><code>PRODUCT_ID</code></td><td><a href="PRODUCT.html"><code>PRODUCT</code></a></td><td>PRODUCT_ID ile eşleşir</td></tr>
+<tr><td><code>FROM_INVENTORY_ITEM_ID</code></td><td><a href="INVENTORY_ITEM.html"><code>INVENTORY_ITEM</code></a></td><td>INVENTORY_ITEM_ID ile eşleşir</td></tr>
+<tr><td><code>STATUS_ID</code></td><td><a href="STATUS_ITEM.html"><code>STATUS_ITEM</code></a></td><td>STATUS_ID ile eşleşir</td></tr>
+<tr><td><code>SYNC_STATUS_ID</code></td><td><a href="STATUS_ITEM.html"><code>STATUS_ITEM</code></a></td><td>STATUS_ID ile eşleşir</td></tr>
+<tr><td><code>QUOTE_ITEM_SEQ_ID</code></td><td><a href="QUOTE_ITEM.html"><code>QUOTE_ITEM</code></a></td><td>QUOTE_ID, QUOTE_ITEM_SEQ_ID birlikte eşleşir</td></tr>
+<tr><td><code>SHOPPING_LIST_ITEM_SEQ_ID</code></td><td><a href="SHOPPING_LIST_ITEM.html"><code>SHOPPING_LIST_ITEM</code></a></td><td>SHOPPING_LIST_ID, SHOPPING_LIST_ITEM_SEQ_ID birlikte eşleşir</td></tr>
+<tr><td><code>OVERRIDE_GL_ACCOUNT_ID</code></td><td><a href="GL_ACCOUNT.html"><code>GL_ACCOUNT</code></a></td><td>GL_ACCOUNT_ID ile eşleşir</td></tr>
+<tr><td><code>SALES_OPPORTUNITY_ID</code></td><td><a href="SALES_OPPORTUNITY.html"><code>SALES_OPPORTUNITY</code></a></td><td>SALES_OPPORTUNITY_ID ile eşleşir</td></tr>
+<tr><td><code>CHANGE_BY_USER_LOGIN_ID</code></td><td><a href="USER_LOGIN.html"><code>USER_LOGIN</code></a></td><td>USER_LOGIN_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="SUBSCRIPTION.html"><code>SUBSCRIPTION</code></a>, <a href="ORDER_REQUIREMENT_COMMITMENT.html"><code>ORDER_REQUIREMENT_COMMITMENT</code></a>, <a href="ORDER_ADJUSTMENT.html"><code>ORDER_ADJUSTMENT</code></a>, <a href="ORDER_STATUS.html"><code>ORDER_STATUS</code></a>, <a href="ORDER_PAYMENT_PREFERENCE.html"><code>ORDER_PAYMENT_PREFERENCE</code></a>, <a href="ORDER_ITEM_SHIP_GROUP_ASSOC.html"><code>ORDER_ITEM_SHIP_GROUP_ASSOC</code></a>, <a href="ORDER_ITEM_SHIP_GRP_INV_RES.html"><code>ORDER_ITEM_SHIP_GRP_INV_RES</code></a>, <a href="ORDER_ITEM_BILLING.html"><code>ORDER_ITEM_BILLING</code></a>, <a href="ORDER_SHIPMENT.html"><code>ORDER_SHIPMENT</code></a>, <a href="ORDER_ITEM_ASSOC.html"><code>ORDER_ITEM_ASSOC</code></a>, <a href="ORDER_ITEM_CHANGE.html"><code>ORDER_ITEM_CHANGE</code></a>, <a href="ORDER_ITEM_CONTACT_MECH.html"><code>ORDER_ITEM_CONTACT_MECH</code></a>, <a href="ORDER_ITEM_GROUP_ORDER.html"><code>ORDER_ITEM_GROUP_ORDER</code></a>, <a href="ORDER_ITEM_PRICE_INFO.html"><code>ORDER_ITEM_PRICE_INFO</code></a>, <a href="ORDER_DELIVERY_SCHEDULE.html"><code>ORDER_DELIVERY_SCHEDULE</code></a>, <a href="PRODUCT_ORDER_ITEM.html"><code>PRODUCT_ORDER_ITEM</code></a>, <a href="WORK_ORDER_ITEM_FULFILLMENT.html"><code>WORK_ORDER_ITEM_FULFILLMENT</code></a>, <a href="ALLOCATION_PLAN_ITEM.html"><code>ALLOCATION_PLAN_ITEM</code></a>, <a href="ORDER_ITEM_ATTRIBUTE.html"><code>ORDER_ITEM_ATTRIBUTE</code></a>, <a href="ORDER_ITEM_ROLE.html"><code>ORDER_ITEM_ROLE</code></a>, <a href="ORDER_TERM.html"><code>ORDER_TERM</code></a>, <a href="RETURN_ITEM.html"><code>RETURN_ITEM</code></a>, <a href="SHIPMENT_RECEIPT.html"><code>SHIPMENT_RECEIPT</code></a>, <a href="ITEM_ISSUANCE.html"><code>ITEM_ISSUANCE</code></a>, <a href="PICKLIST_ITEM.html"><code>PICKLIST_ITEM</code></a>, <a href="GIFT_CARD_FULFILLMENT.html"><code>GIFT_CARD_FULFILLMENT</code></a>, <a href="FIN_ACCOUNT_TRANS.html"><code>FIN_ACCOUNT_TRANS</code></a>, <a href="FIXED_ASSET_MAINT_ORDER.html"><code>FIXED_ASSET_MAINT_ORDER</code></a>, <a href="SURVEY_RESPONSE.html"><code>SURVEY_RESPONSE</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/moduller/10-siparis.md#order_item">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Apache OFBiz kaynak koduna göre hazırlandı (Aralık 2026). Tablolar sürüme ve yüklü eklentilere göre değişir. Resmî OFBiz dokümanı değildir. Apache OFBiz, Apache Software Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/ORDER_ITEM.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

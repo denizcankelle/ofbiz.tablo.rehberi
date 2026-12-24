@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SHIPMENT_RECEIPT table: Goods receipts | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz table SHIPMENT_RECEIPT: Goods receipts. Descriptions and types of its 16 fields: RECEIPT_ID, INVENTORY_ITEM_ID, PRODUCT_ID, SHIPMENT_ID, SHIPMENT_ITEM_SEQ_ID, SHIPMENT_PACKAGE_SEQ_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/SHIPMENT_RECEIPT.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/SHIPMENT_RECEIPT.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/SHIPMENT_RECEIPT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Table Guide", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "SHIPMENT_RECEIPT", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/SHIPMENT_RECEIPT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Table Guide</a> / <a href="../tablolar.html#m12">Shipping and Receiving</a></nav>
+<h1><code>SHIPMENT_RECEIPT</code> table</h1>
+<p>Goods receipts. Part of the Shipping and Receiving module in the Apache OFBiz database.</p>
+<p>Primary key: <code>RECEIPT_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>RECEIPT_ID</code></td><td>Record ID (primary key)</td><td>varchar (20)</td></tr>
+<tr><td><code>INVENTORY_ITEM_ID</code></td><td>Inventory item</td><td>varchar (20)</td></tr>
+<tr><td><code>PRODUCT_ID</code></td><td>Product</td><td>varchar (20)</td></tr>
+<tr><td><code>SHIPMENT_ID</code></td><td>Shipment</td><td>varchar (20)</td></tr>
+<tr><td><code>SHIPMENT_ITEM_SEQ_ID</code></td><td>Shipment line number</td><td>varchar (20)</td></tr>
+<tr><td><code>SHIPMENT_PACKAGE_SEQ_ID</code></td><td>Package number</td><td>varchar (20)</td></tr>
+<tr><td><code>ORDER_ID</code></td><td>Order</td><td>varchar (20)</td></tr>
+<tr><td><code>ORDER_ITEM_SEQ_ID</code></td><td>Order line number</td><td>varchar (20)</td></tr>
+<tr><td><code>RETURN_ID</code></td><td>Return</td><td>varchar (20)</td></tr>
+<tr><td><code>RETURN_ITEM_SEQ_ID</code></td><td>Return line number</td><td>varchar (20)</td></tr>
+<tr><td><code>REJECTION_ID</code></td><td>Rejection reason</td><td>varchar (20)</td></tr>
+<tr><td><code>RECEIVED_BY_USER_LOGIN_ID</code></td><td>Received by user</td><td>varchar (255)</td></tr>
+<tr><td><code>DATETIME_RECEIVED</code></td><td>Date and time received</td><td>timestamptz</td></tr>
+<tr><td><code>ITEM_DESCRIPTION</code></td><td>Line description</td><td>varchar (255)</td></tr>
+<tr><td><code>QUANTITY_ACCEPTED</code></td><td>Quantity accepted</td><td>numeric (18,6)</td></tr>
+<tr><td><code>QUANTITY_REJECTED</code></td><td>Quantity rejected</td><td>numeric (18,6)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>INVENTORY_ITEM_ID</code></td><td><a href="INVENTORY_ITEM.html"><code>INVENTORY_ITEM</code></a></td><td>matches INVENTORY_ITEM_ID</td></tr>
+<tr><td><code>PRODUCT_ID</code></td><td><a href="PRODUCT.html"><code>PRODUCT</code></a></td><td>matches PRODUCT_ID</td></tr>
+<tr><td><code>SHIPMENT_PACKAGE_SEQ_ID</code></td><td><a href="SHIPMENT_PACKAGE.html"><code>SHIPMENT_PACKAGE</code></a></td><td>SHIPMENT_ID, SHIPMENT_PACKAGE_SEQ_ID match together</td></tr>
+<tr><td><code>ORDER_ID</code></td><td><a href="ORDER_HEADER.html"><code>ORDER_HEADER</code></a></td><td>matches ORDER_ID</td></tr>
+<tr><td><code>ORDER_ITEM_SEQ_ID</code></td><td><a href="ORDER_ITEM.html"><code>ORDER_ITEM</code></a></td><td>ORDER_ID, ORDER_ITEM_SEQ_ID match together</td></tr>
+<tr><td><code>REJECTION_ID</code></td><td><a href="REJECTION_REASON.html"><code>REJECTION_REASON</code></a></td><td>matches REJECTION_ID</td></tr>
+<tr><td><code>RECEIVED_BY_USER_LOGIN_ID</code></td><td><a href="USER_LOGIN.html"><code>USER_LOGIN</code></a></td><td>matches USER_LOGIN_ID</td></tr>
+<tr><td><code>SHIPMENT_ID</code></td><td><a href="SHIPMENT.html"><code>SHIPMENT</code></a></td><td>matches SHIPMENT_ID</td></tr>
+<tr><td><code>SHIPMENT_ITEM_SEQ_ID</code></td><td><a href="SHIPMENT_ITEM.html"><code>SHIPMENT_ITEM</code></a></td><td>SHIPMENT_ID, SHIPMENT_ITEM_SEQ_ID match together</td></tr>
+<tr><td><code>RETURN_ITEM_SEQ_ID</code></td><td><a href="RETURN_ITEM.html"><code>RETURN_ITEM</code></a></td><td>RETURN_ID, RETURN_ITEM_SEQ_ID match together</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="INVENTORY_ITEM_DETAIL.html"><code>INVENTORY_ITEM_DETAIL</code></a>, <a href="ORDER_ITEM_BILLING.html"><code>ORDER_ITEM_BILLING</code></a>, <a href="RETURN_ITEM_BILLING.html"><code>RETURN_ITEM_BILLING</code></a>, <a href="SHIPMENT_RECEIPT_ROLE.html"><code>SHIPMENT_RECEIPT_ROLE</code></a>, <a href="ACCTG_TRANS.html"><code>ACCTG_TRANS</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/en/modules/13-sevkiyat.md#shipment_receipt">Open on GitHub</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the Apache OFBiz source code (December 2026). Tables vary by version and installed plugins. Not official OFBiz documentation. Apache OFBiz is a trademark of the Apache Software Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/SHIPMENT_RECEIPT.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

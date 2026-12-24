@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>STATUS_ITEM tablosu: Durum kodları | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz STATUS_ITEM tablosu: Durum kodları. 5 alanın Türkçe açıklaması ve tipi: STATUS_ID, STATUS_TYPE_ID, STATUS_CODE, SEQUENCE_ID, DESCRIPTION.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/STATUS_ITEM.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/STATUS_ITEM.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/STATUS_ITEM.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Tablo Rehberi", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "STATUS_ITEM", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/STATUS_ITEM.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Tablo Rehberi</a> / <a href="../tablolar.html#m22">Ortak Tanımlar</a></nav>
+<h1><code>STATUS_ITEM</code> tablosu</h1>
+<p>Durum kodları. Apache OFBiz veritabanında, Ortak Tanımlar modülünde yer alır.</p>
+<p>Birincil anahtar: <code>STATUS_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>STATUS_ID</code></td><td>Kaydın kodu (birincil anahtar)</td><td>varchar (20)</td></tr>
+<tr><td><code>STATUS_TYPE_ID</code></td><td>Durum türü</td><td>varchar (20)</td></tr>
+<tr><td><code>STATUS_CODE</code></td><td>Durumun kısa kodu</td><td>varchar (60)</td></tr>
+<tr><td><code>SEQUENCE_ID</code></td><td>Sıra numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>DESCRIPTION</code></td><td>Açıklama</td><td>varchar (255)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>STATUS_TYPE_ID</code></td><td><a href="STATUS_TYPE.html"><code>STATUS_TYPE</code></a></td><td>STATUS_TYPE_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="PARTY.html"><code>PARTY</code></a>, <a href="PARTY_RELATIONSHIP.html"><code>PARTY_RELATIONSHIP</code></a>, <a href="PARTY_STATUS.html"><code>PARTY_STATUS</code></a>, <a href="PARTY_INVITATION.html"><code>PARTY_INVITATION</code></a>, <a href="COMMUNICATION_EVENT.html"><code>COMMUNICATION_EVENT</code></a>, <a href="COMMUNICATION_EVENT_ROLE.html"><code>COMMUNICATION_EVENT_ROLE</code></a>, <a href="AGREEMENT_STATUS.html"><code>AGREEMENT_STATUS</code></a>, <a href="PRODUCT_KEYWORD_NEW.html"><code>PRODUCT_KEYWORD_NEW</code></a>, <a href="PRODUCT_REVIEW.html"><code>PRODUCT_REVIEW</code></a>, <a href="PRODUCT_GROUP_ORDER.html"><code>PRODUCT_GROUP_ORDER</code></a>, <a href="INVENTORY_ITEM.html"><code>INVENTORY_ITEM</code></a>, <a href="INVENTORY_ITEM_STATUS.html"><code>INVENTORY_ITEM_STATUS</code></a>, <a href="INVENTORY_TRANSFER.html"><code>INVENTORY_TRANSFER</code></a>, <a href="REQUIREMENT.html"><code>REQUIREMENT</code></a>, <a href="REQUIREMENT_STATUS.html"><code>REQUIREMENT_STATUS</code></a>, <a href="ORDER_HEADER.html"><code>ORDER_HEADER</code></a>, <a href="ORDER_ITEM.html"><code>ORDER_ITEM</code></a>, <a href="ORDER_STATUS.html"><code>ORDER_STATUS</code></a>, <a href="ORDER_PAYMENT_PREFERENCE.html"><code>ORDER_PAYMENT_PREFERENCE</code></a>, <a href="ORDER_DELIVERY_SCHEDULE.html"><code>ORDER_DELIVERY_SCHEDULE</code></a>, <a href="ALLOCATION_PLAN_HEADER.html"><code>ALLOCATION_PLAN_HEADER</code></a>, <a href="ALLOCATION_PLAN_ITEM.html"><code>ALLOCATION_PLAN_ITEM</code></a>, <a href="QUOTE.html"><code>QUOTE</code></a>, <a href="CUST_REQUEST.html"><code>CUST_REQUEST</code></a>, <a href="CUST_REQUEST_STATUS.html"><code>CUST_REQUEST_STATUS</code></a>, <a href="CUST_REQUEST_ITEM.html"><code>CUST_REQUEST_ITEM</code></a>, <a href="RETURN_HEADER.html"><code>RETURN_HEADER</code></a>, <a href="RETURN_ITEM.html"><code>RETURN_ITEM</code></a>, <a href="RETURN_STATUS.html"><code>RETURN_STATUS</code></a>, <a href="SHIPMENT.html"><code>SHIPMENT</code></a>, <a href="SHIPMENT_STATUS.html"><code>SHIPMENT_STATUS</code></a>, <a href="SHIPMENT_ROUTE_SEGMENT.html"><code>SHIPMENT_ROUTE_SEGMENT</code></a>, <a href="PICKLIST.html"><code>PICKLIST</code></a>, <a href="PICKLIST_STATUS.html"><code>PICKLIST_STATUS</code></a>, <a href="PICKLIST_ITEM.html"><code>PICKLIST_ITEM</code></a>, <a href="INVOICE.html"><code>INVOICE</code></a>, <a href="INVOICE_STATUS.html"><code>INVOICE_STATUS</code></a>, <a href="PAYMENT.html"><code>PAYMENT</code></a>, <a href="FIN_ACCOUNT_STATUS.html"><code>FIN_ACCOUNT_STATUS</code></a>, <a href="FIN_ACCOUNT_TRANS.html"><code>FIN_ACCOUNT_TRANS</code></a>, <a href="ACCTG_TRANS.html"><code>ACCTG_TRANS</code></a>, <a href="ACCTG_TRANS_ENTRY.html"><code>ACCTG_TRANS_ENTRY</code></a>, <a href="GL_RECONCILIATION.html"><code>GL_RECONCILIATION</code></a>, <a href="BUDGET_STATUS.html"><code>BUDGET_STATUS</code></a>, <a href="FIXED_ASSET_MAINT.html"><code>FIXED_ASSET_MAINT</code></a>, <a href="PARTY_FIXED_ASSET_ASSIGNMENT.html"><code>PARTY_FIXED_ASSET_ASSIGNMENT</code></a>, <a href="MRP_RUN_LOG.html"><code>MRP_RUN_LOG</code></a>, <a href="WORK_EFFORT.html"><code>WORK_EFFORT</code></a>, <a href="WORK_EFFORT_STATUS.html"><code>WORK_EFFORT_STATUS</code></a>, <a href="WORK_EFFORT_FIXED_ASSET_ASSIGN.html"><code>WORK_EFFORT_FIXED_ASSET_ASSIGN</code></a>, <a href="WORK_EFFORT_GOOD_STANDARD.html"><code>WORK_EFFORT_GOOD_STANDARD</code></a>, <a href="WORK_EFFORT_INVENTORY_ASSIGN.html"><code>WORK_EFFORT_INVENTORY_ASSIGN</code></a>, <a href="WORK_EFFORT_PARTY_ASSIGNMENT.html"><code>WORK_EFFORT_PARTY_ASSIGNMENT</code></a>, <a href="WORK_EFFORT_REVIEW.html"><code>WORK_EFFORT_REVIEW</code></a>, <a href="TIMESHEET.html"><code>TIMESHEET</code></a>, <a href="EMPLOYMENT_APP.html"><code>EMPLOYMENT_APP</code></a>, <a href="EMPL_LEAVE.html"><code>EMPL_LEAVE</code></a>, <a href="EMPL_POSITION.html"><code>EMPL_POSITION</code></a>, <a href="UNEMPLOYMENT_CLAIM.html"><code>UNEMPLOYMENT_CLAIM</code></a>, <a href="PARTY_QUAL.html"><code>PARTY_QUAL</code></a>, <a href="MARKETING_CAMPAIGN.html"><code>MARKETING_CAMPAIGN</code></a>, <a href="CONTACT_LIST_PARTY.html"><code>CONTACT_LIST_PARTY</code></a>, <a href="CONTACT_LIST_COMM_STATUS.html"><code>CONTACT_LIST_COMM_STATUS</code></a>, <a href="CONTENT.html"><code>CONTENT</code></a>, <a href="CONTENT_APPROVAL.html"><code>CONTENT_APPROVAL</code></a>, <a href="CONTENT_PURPOSE_OPERATION.html"><code>CONTENT_PURPOSE_OPERATION</code></a>, <a href="DATA_RESOURCE.html"><code>DATA_RESOURCE</code></a>, <a href="SURVEY_RESPONSE.html"><code>SURVEY_RESPONSE</code></a>, <a href="STATUS_VALID_CHANGE.html"><code>STATUS_VALID_CHANGE</code></a>, <a href="JOB_SANDBOX.html"><code>JOB_SANDBOX</code></a>, <a href="JOB_TRACKER.html"><code>JOB_TRACKER</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/moduller/23-ortak.md#status_item">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Apache OFBiz kaynak koduna göre hazırlandı (Aralık 2026). Tablolar sürüme ve yüklü eklentilere göre değişir. Resmî OFBiz dokümanı değildir. Apache OFBiz, Apache Software Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/STATUS_ITEM.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>INVENTORY_ITEM table: Stock records: product, facility, lot and quantity on hand | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz table INVENTORY_ITEM: Stock records: product, facility, lot and quantity on hand. Descriptions and types of its 23 fields: INVENTORY_ITEM_ID, INVENTORY_ITEM_TYPE_ID, PRODUCT_ID, PARTY_ID, OWNER_PARTY_ID, STATUS_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/INVENTORY_ITEM.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/INVENTORY_ITEM.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/INVENTORY_ITEM.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Table Guide", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "INVENTORY_ITEM", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/INVENTORY_ITEM.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Table Guide</a> / <a href="../tablolar.html#m7">Stock and Facilities</a></nav>
+<h1><code>INVENTORY_ITEM</code> table</h1>
+<p>Stock records: product, facility, lot and quantity on hand. Part of the Stock and Facilities module in the Apache OFBiz database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>INVENTORY_ITEM_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>INVENTORY_ITEM_ID</code></td><td>Record ID (primary key)</td><td>varchar (20)</td></tr>
+<tr><td><code>INVENTORY_ITEM_TYPE_ID</code></td><td>Inventory item type</td><td>varchar (20)</td></tr>
+<tr><td><code>PRODUCT_ID</code></td><td>Product</td><td>varchar (20)</td></tr>
+<tr><td><code>PARTY_ID</code></td><td>Party</td><td>varchar (20)</td></tr>
+<tr><td><code>OWNER_PARTY_ID</code></td><td>Owner</td><td>varchar (20)</td></tr>
+<tr><td><code>STATUS_ID</code></td><td>Status code</td><td>varchar (20)</td></tr>
+<tr><td><code>DATETIME_RECEIVED</code></td><td>Date and time received</td><td>timestamptz</td></tr>
+<tr><td><code>DATETIME_MANUFACTURED</code></td><td>Date and time manufactured</td><td>timestamptz</td></tr>
+<tr><td><code>EXPIRE_DATE</code></td><td>Expiry date</td><td>timestamptz</td></tr>
+<tr><td><code>FACILITY_ID</code></td><td>Facility</td><td>varchar (20)</td></tr>
+<tr><td><code>CONTAINER_ID</code></td><td>Container</td><td>varchar (20)</td></tr>
+<tr><td><code>LOT_ID</code></td><td>Lot</td><td>varchar (20)</td></tr>
+<tr><td><code>UOM_ID</code></td><td>Unit of measure</td><td>varchar (20)</td></tr>
+<tr><td><code>BIN_NUMBER</code></td><td>Bin number</td><td>varchar (20)</td></tr>
+<tr><td><code>LOCATION_SEQ_ID</code></td><td>Location number</td><td>varchar (20)</td></tr>
+<tr><td><code>COMMENTS</code></td><td>Comments</td><td>varchar (255)</td></tr>
+<tr><td><code>QUANTITY_ON_HAND_TOTAL</code></td><td>Quantity on hand</td><td>numeric (18,6)</td></tr>
+<tr><td><code>AVAILABLE_TO_PROMISE_TOTAL</code></td><td>Quantity available to promise</td><td>numeric (18,6)</td></tr>
+<tr><td><code>ACCOUNTING_QUANTITY_TOTAL</code></td><td>Accounting quantity</td><td>numeric (18,6)</td></tr>
+<tr><td><code>SERIAL_NUMBER</code></td><td>Serial number</td><td>varchar (255)</td></tr>
+<tr><td><code>UNIT_COST</code></td><td>Unit cost</td><td>numeric (18,6)</td></tr>
+<tr><td><code>CURRENCY_UOM_ID</code></td><td>Currency</td><td>varchar (20)</td></tr>
+<tr><td><code>FIXED_ASSET_ID</code></td><td>Fixed asset</td><td>varchar (20)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>INVENTORY_ITEM_TYPE_ID</code></td><td><a href="INVENTORY_ITEM_TYPE.html"><code>INVENTORY_ITEM_TYPE</code></a></td><td>matches INVENTORY_ITEM_TYPE_ID</td></tr>
+<tr><td><code>PRODUCT_ID</code></td><td><a href="PRODUCT.html"><code>PRODUCT</code></a></td><td>matches PRODUCT_ID</td></tr>
+<tr><td><code>PARTY_ID</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>matches PARTY_ID</td></tr>
+<tr><td><code>OWNER_PARTY_ID</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>matches PARTY_ID</td></tr>
+<tr><td><code>STATUS_ID</code></td><td><a href="STATUS_ITEM.html"><code>STATUS_ITEM</code></a></td><td>matches STATUS_ID</td></tr>
+<tr><td><code>FACILITY_ID</code></td><td><a href="FACILITY.html"><code>FACILITY</code></a></td><td>matches FACILITY_ID</td></tr>
+<tr><td><code>CONTAINER_ID</code></td><td><a href="CONTAINER.html"><code>CONTAINER</code></a></td><td>matches CONTAINER_ID</td></tr>
+<tr><td><code>LOT_ID</code></td><td><a href="LOT.html"><code>LOT</code></a></td><td>matches LOT_ID</td></tr>
+<tr><td><code>FACILITY_ID</code></td><td><a href="PRODUCT_FACILITY.html"><code>PRODUCT_FACILITY</code></a></td><td>PRODUCT_ID, FACILITY_ID match together</td></tr>
+<tr><td><code>LOCATION_SEQ_ID</code></td><td><a href="FACILITY_LOCATION.html"><code>FACILITY_LOCATION</code></a></td><td>FACILITY_ID, LOCATION_SEQ_ID match together</td></tr>
+<tr><td><code>LOCATION_SEQ_ID</code></td><td><a href="PRODUCT_FACILITY_LOCATION.html"><code>PRODUCT_FACILITY_LOCATION</code></a></td><td>PRODUCT_ID, FACILITY_ID, LOCATION_SEQ_ID match together</td></tr>
+<tr><td><code>UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>matches UOM_ID</td></tr>
+<tr><td><code>CURRENCY_UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>matches UOM_ID</td></tr>
+<tr><td><code>FIXED_ASSET_ID</code></td><td><a href="FIXED_ASSET.html"><code>FIXED_ASSET</code></a></td><td>matches FIXED_ASSET_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="SUBSCRIPTION.html"><code>SUBSCRIPTION</code></a>, <a href="INVENTORY_ITEM_ATTRIBUTE.html"><code>INVENTORY_ITEM_ATTRIBUTE</code></a>, <a href="INVENTORY_ITEM_DETAIL.html"><code>INVENTORY_ITEM_DETAIL</code></a>, <a href="INVENTORY_ITEM_STATUS.html"><code>INVENTORY_ITEM_STATUS</code></a>, <a href="INVENTORY_ITEM_VARIANCE.html"><code>INVENTORY_ITEM_VARIANCE</code></a>, <a href="INVENTORY_ITEM_LABEL_APPL.html"><code>INVENTORY_ITEM_LABEL_APPL</code></a>, <a href="INVENTORY_TRANSFER.html"><code>INVENTORY_TRANSFER</code></a>, <a href="ORDER_ITEM.html"><code>ORDER_ITEM</code></a>, <a href="ORDER_ITEM_SHIP_GRP_INV_RES.html"><code>ORDER_ITEM_SHIP_GRP_INV_RES</code></a>, <a href="SHIPMENT_RECEIPT.html"><code>SHIPMENT_RECEIPT</code></a>, <a href="ITEM_ISSUANCE.html"><code>ITEM_ISSUANCE</code></a>, <a href="PICKLIST_ITEM.html"><code>PICKLIST_ITEM</code></a>, <a href="INVOICE_ITEM.html"><code>INVOICE_ITEM</code></a>, <a href="ACCTG_TRANS.html"><code>ACCTG_TRANS</code></a>, <a href="ACCTG_TRANS_ENTRY.html"><code>ACCTG_TRANS_ENTRY</code></a>, <a href="WORK_EFFORT_INV_RES.html"><code>WORK_EFFORT_INV_RES</code></a>, <a href="WORK_EFFORT_INVENTORY_ASSIGN.html"><code>WORK_EFFORT_INVENTORY_ASSIGN</code></a>, <a href="WORK_EFFORT_INVENTORY_PRODUCED.html"><code>WORK_EFFORT_INVENTORY_PRODUCED</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/en/modules/08-stok.md#inventory_item">Open on GitHub</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the Apache OFBiz source code (December 2026). Tables vary by version and installed plugins. Not official OFBiz documentation. Apache OFBiz is a trademark of the Apache Software Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/INVENTORY_ITEM.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

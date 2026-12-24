@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SHOPPING_LIST_ITEM tablosu: Alışveriş listesi satırları | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz SHOPPING_LIST_ITEM tablosu: Alışveriş listesi satırları. 10 alanın Türkçe açıklaması ve tipi: SHOPPING_LIST_ID, SHOPPING_LIST_ITEM_SEQ_ID, PRODUCT_ID, QUANTITY, MODIFIED_PRICE, RESERV_START.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/SHOPPING_LIST_ITEM.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/SHOPPING_LIST_ITEM.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/SHOPPING_LIST_ITEM.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Tablo Rehberi", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "SHOPPING_LIST_ITEM", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/SHOPPING_LIST_ITEM.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Tablo Rehberi</a> / <a href="../tablolar.html#m9">Siparişler</a></nav>
+<h1><code>SHOPPING_LIST_ITEM</code> tablosu</h1>
+<p>Alışveriş listesi satırları. Apache OFBiz veritabanında, Siparişler modülünde yer alır.</p>
+<p>Birincil anahtar: <code>SHOPPING_LIST_ID + SHOPPING_LIST_ITEM_SEQ_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>SHOPPING_LIST_ID</code></td><td>Alışveriş listesi</td><td>varchar (20)</td></tr>
+<tr><td><code>SHOPPING_LIST_ITEM_SEQ_ID</code></td><td>Liste satır numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>PRODUCT_ID</code></td><td>Ürün</td><td>varchar (20)</td></tr>
+<tr><td><code>QUANTITY</code></td><td>Miktar</td><td>numeric (18,6)</td></tr>
+<tr><td><code>MODIFIED_PRICE</code></td><td>Değiştirilen fiyat</td><td>numeric (18,3)</td></tr>
+<tr><td><code>RESERV_START</code></td><td>Rezervasyon başlangıcı</td><td>timestamptz</td></tr>
+<tr><td><code>RESERV_LENGTH</code></td><td>Rezervasyon süresi</td><td>numeric (18,6)</td></tr>
+<tr><td><code>RESERV_PERSONS</code></td><td>Rezervasyondaki kişi sayısı</td><td>numeric (18,6)</td></tr>
+<tr><td><code>QUANTITY_PURCHASED</code></td><td>Satın alınan miktar</td><td>numeric (18,6)</td></tr>
+<tr><td><code>CONFIG_ID</code></td><td>Yapılandırma kodu</td><td>varchar (20)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>SHOPPING_LIST_ID</code></td><td><a href="SHOPPING_LIST.html"><code>SHOPPING_LIST</code></a></td><td>SHOPPING_LIST_ID ile eşleşir</td></tr>
+<tr><td><code>PRODUCT_ID</code></td><td><a href="PRODUCT.html"><code>PRODUCT</code></a></td><td>PRODUCT_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="ORDER_ITEM.html"><code>ORDER_ITEM</code></a>, <a href="SHOPPING_LIST_ITEM_SURVEY.html"><code>SHOPPING_LIST_ITEM_SURVEY</code></a>, <a href="SHOPPING_LIST_ITEM_ATTRIBUTE.html"><code>SHOPPING_LIST_ITEM_ATTRIBUTE</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/moduller/10-siparis.md#shopping_list_item">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Apache OFBiz kaynak koduna göre hazırlandı (Aralık 2026). Tablolar sürüme ve yüklü eklentilere göre değişir. Resmî OFBiz dokümanı değildir. Apache OFBiz, Apache Software Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/SHOPPING_LIST_ITEM.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

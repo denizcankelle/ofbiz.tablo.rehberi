@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PRODUCT_FEATURE tablosu: Renk ve beden gibi ürün özellikleri | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz PRODUCT_FEATURE tablosu: Renk ve beden gibi ürün özellikleri. 9 alanın Türkçe açıklaması ve tipi: PRODUCT_FEATURE_ID, PRODUCT_FEATURE_TYPE_ID, PRODUCT_FEATURE_CATEGORY_ID, DESCRIPTION, UOM_ID, NUMBER_SPECIFIED.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/PRODUCT_FEATURE.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/PRODUCT_FEATURE.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/PRODUCT_FEATURE.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Tablo Rehberi", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PRODUCT_FEATURE", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/PRODUCT_FEATURE.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Tablo Rehberi</a> / <a href="../tablolar.html#m4">Kategori, Katalog ve Özellik</a></nav>
+<h1><code>PRODUCT_FEATURE</code> tablosu</h1>
+<p>Renk ve beden gibi ürün özellikleri. Apache OFBiz veritabanında, Kategori, Katalog ve Özellik modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>PRODUCT_FEATURE_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>PRODUCT_FEATURE_ID</code></td><td>Kaydın kodu (birincil anahtar)</td><td>varchar (20)</td></tr>
+<tr><td><code>PRODUCT_FEATURE_TYPE_ID</code></td><td>Ürün özelliği türü</td><td>varchar (20)</td></tr>
+<tr><td><code>PRODUCT_FEATURE_CATEGORY_ID</code></td><td>Özellik kategorisi</td><td>varchar (20)</td></tr>
+<tr><td><code>DESCRIPTION</code></td><td>Açıklama</td><td>varchar (255)</td></tr>
+<tr><td><code>UOM_ID</code></td><td>Ölçü birimi</td><td>varchar (20)</td></tr>
+<tr><td><code>NUMBER_SPECIFIED</code></td><td>Belirtilen sayı</td><td>numeric (18,6)</td></tr>
+<tr><td><code>DEFAULT_AMOUNT</code></td><td>Varsayılan tutar</td><td>numeric (18,2)</td></tr>
+<tr><td><code>ABBREV</code></td><td>Kısaltma</td><td>varchar (20)</td></tr>
+<tr><td><code>ID_CODE</code></td><td>Kısa kod</td><td>varchar (60)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>PRODUCT_FEATURE_CATEGORY_ID</code></td><td><a href="PRODUCT_FEATURE_CATEGORY.html"><code>PRODUCT_FEATURE_CATEGORY</code></a></td><td>PRODUCT_FEATURE_CATEGORY_ID ile eşleşir</td></tr>
+<tr><td><code>PRODUCT_FEATURE_TYPE_ID</code></td><td><a href="PRODUCT_FEATURE_TYPE.html"><code>PRODUCT_FEATURE_TYPE</code></a></td><td>PRODUCT_FEATURE_TYPE_ID ile eşleşir</td></tr>
+<tr><td><code>UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>UOM_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="PRODUCT_FEATURE_APPL.html"><code>PRODUCT_FEATURE_APPL</code></a>, <a href="PRODUCT_FEATURE_DATA_RESOURCE.html"><code>PRODUCT_FEATURE_DATA_RESOURCE</code></a>, <a href="PRODUCT_FEATURE_GROUP_APPL.html"><code>PRODUCT_FEATURE_GROUP_APPL</code></a>, <a href="PRODUCT_FEATURE_IACTN.html"><code>PRODUCT_FEATURE_IACTN</code></a>, <a href="PRODUCT_FEATURE_APPL_ATTR.html"><code>PRODUCT_FEATURE_APPL_ATTR</code></a>, <a href="SUPPLIER_PRODUCT_FEATURE.html"><code>SUPPLIER_PRODUCT_FEATURE</code></a>, <a href="DESIRED_FEATURE.html"><code>DESIRED_FEATURE</code></a>, <a href="QUOTE_ITEM.html"><code>QUOTE_ITEM</code></a>, <a href="SHIPMENT_ITEM_FEATURE.html"><code>SHIPMENT_ITEM_FEATURE</code></a>, <a href="INVOICE_ITEM.html"><code>INVOICE_ITEM</code></a>, <a href="COST_COMPONENT.html"><code>COST_COMPONENT</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/moduller/05-kategori.md#product_feature">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Apache OFBiz kaynak koduna göre hazırlandı (Aralık 2026). Tablolar sürüme ve yüklü eklentilere göre değişir. Resmî OFBiz dokümanı değildir. Apache OFBiz, Apache Software Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/PRODUCT_FEATURE.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

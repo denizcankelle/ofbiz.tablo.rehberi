@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>COMMUNICATION_EVENT table: Records of calls, e-mails and messages | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz table COMMUNICATION_EVENT: Records of calls, e-mails and messages. Descriptions and types of its 27 fields: COMMUNICATION_EVENT_ID, COMMUNICATION_EVENT_TYPE_ID, ORIG_COMM_EVENT_ID, PARENT_COMM_EVENT_ID, STATUS_ID, CONTACT_MECH_TYPE_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/COMMUNICATION_EVENT.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/COMMUNICATION_EVENT.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/COMMUNICATION_EVENT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Table Guide", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "COMMUNICATION_EVENT", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/COMMUNICATION_EVENT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Table Guide</a> / <a href="../tablolar.html#m1">Addresses and Communication</a></nav>
+<h1><code>COMMUNICATION_EVENT</code> table</h1>
+<p>Records of calls, e-mails and messages. Part of the Addresses and Communication module in the Apache OFBiz database.</p>
+<p>Primary key: <code>COMMUNICATION_EVENT_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>COMMUNICATION_EVENT_ID</code></td><td>Record ID (primary key)</td><td>varchar (20)</td></tr>
+<tr><td><code>COMMUNICATION_EVENT_TYPE_ID</code></td><td>Communication event type</td><td>varchar (20)</td></tr>
+<tr><td><code>ORIG_COMM_EVENT_ID</code></td><td>Original communication</td><td>varchar (20)</td></tr>
+<tr><td><code>PARENT_COMM_EVENT_ID</code></td><td>Parent communication</td><td>varchar (20)</td></tr>
+<tr><td><code>STATUS_ID</code></td><td>Status code</td><td>varchar (20)</td></tr>
+<tr><td><code>CONTACT_MECH_TYPE_ID</code></td><td>Contact detail type</td><td>varchar (20)</td></tr>
+<tr><td><code>CONTACT_MECH_ID_FROM</code></td><td>Contact detail of the sender</td><td>varchar (20)</td></tr>
+<tr><td><code>CONTACT_MECH_ID_TO</code></td><td>Contact detail of the recipient</td><td>varchar (20)</td></tr>
+<tr><td><code>ROLE_TYPE_ID_FROM</code></td><td>Role of the first party</td><td>varchar (20)</td></tr>
+<tr><td><code>ROLE_TYPE_ID_TO</code></td><td>Role of the second party</td><td>varchar (20)</td></tr>
+<tr><td><code>PARTY_ID_FROM</code></td><td>First party of the relationship</td><td>varchar (20)</td></tr>
+<tr><td><code>PARTY_ID_TO</code></td><td>Second party of the relationship</td><td>varchar (20)</td></tr>
+<tr><td><code>ENTRY_DATE</code></td><td>Entry date</td><td>timestamptz</td></tr>
+<tr><td><code>DATETIME_STARTED</code></td><td>Start date and time</td><td>timestamptz</td></tr>
+<tr><td><code>DATETIME_ENDED</code></td><td>End date and time</td><td>timestamptz</td></tr>
+<tr><td><code>SUBJECT</code></td><td>Subject</td><td>varchar (255)</td></tr>
+<tr><td><code>CONTENT_MIME_TYPE_ID</code></td><td>MIME type of the content</td><td>varchar (255)</td></tr>
+<tr><td><code>CONTENT</code></td><td>Content text</td><td>text</td></tr>
+<tr><td><code>NOTE</code></td><td>Note data</td><td>varchar (255)</td></tr>
+<tr><td><code>REASON_ENUM_ID</code></td><td>Reason</td><td>varchar (20)</td></tr>
+<tr><td><code>CONTACT_LIST_ID</code></td><td>Contact list</td><td>varchar (20)</td></tr>
+<tr><td><code>HEADER_STRING</code></td><td>E-mail headers</td><td>text</td></tr>
+<tr><td><code>FROM_STRING</code></td><td>From</td><td>text</td></tr>
+<tr><td><code>TO_STRING</code></td><td>To</td><td>text</td></tr>
+<tr><td><code>CC_STRING</code></td><td>CC</td><td>text</td></tr>
+<tr><td><code>BCC_STRING</code></td><td>BCC</td><td>text</td></tr>
+<tr><td><code>MESSAGE_ID</code></td><td>Message ID</td><td>varchar (255)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>COMMUNICATION_EVENT_TYPE_ID</code></td><td><a href="COMMUNICATION_EVENT_TYPE.html"><code>COMMUNICATION_EVENT_TYPE</code></a></td><td>matches COMMUNICATION_EVENT_TYPE_ID</td></tr>
+<tr><td><code>PARTY_ID_TO</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>matches PARTY_ID</td></tr>
+<tr><td><code>ROLE_TYPE_ID_TO</code></td><td><a href="ROLE_TYPE.html"><code>ROLE_TYPE</code></a></td><td>matches ROLE_TYPE_ID</td></tr>
+<tr><td><code>ROLE_TYPE_ID_TO</code></td><td><a href="PARTY_ROLE.html"><code>PARTY_ROLE</code></a></td><td>PARTY_ID_TO, ROLE_TYPE_ID_TO match together</td></tr>
+<tr><td><code>PARTY_ID_FROM</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>matches PARTY_ID</td></tr>
+<tr><td><code>ROLE_TYPE_ID_FROM</code></td><td><a href="ROLE_TYPE.html"><code>ROLE_TYPE</code></a></td><td>matches ROLE_TYPE_ID</td></tr>
+<tr><td><code>ROLE_TYPE_ID_FROM</code></td><td><a href="PARTY_ROLE.html"><code>PARTY_ROLE</code></a></td><td>PARTY_ID_FROM, ROLE_TYPE_ID_FROM match together</td></tr>
+<tr><td><code>STATUS_ID</code></td><td><a href="STATUS_ITEM.html"><code>STATUS_ITEM</code></a></td><td>matches STATUS_ID</td></tr>
+<tr><td><code>CONTACT_MECH_TYPE_ID</code></td><td><a href="CONTACT_MECH_TYPE.html"><code>CONTACT_MECH_TYPE</code></a></td><td>matches CONTACT_MECH_TYPE_ID</td></tr>
+<tr><td><code>CONTACT_MECH_ID_FROM</code></td><td><a href="CONTACT_MECH.html"><code>CONTACT_MECH</code></a></td><td>matches CONTACT_MECH_ID</td></tr>
+<tr><td><code>CONTACT_MECH_ID_TO</code></td><td><a href="CONTACT_MECH.html"><code>CONTACT_MECH</code></a></td><td>matches CONTACT_MECH_ID</td></tr>
+<tr><td><code>CONTACT_LIST_ID</code></td><td><a href="CONTACT_LIST.html"><code>CONTACT_LIST</code></a></td><td>matches CONTACT_LIST_ID</td></tr>
+<tr><td><code>CONTENT_MIME_TYPE_ID</code></td><td><a href="MIME_TYPE.html"><code>MIME_TYPE</code></a></td><td>matches MIME_TYPE_ID</td></tr>
+<tr><td><code>REASON_ENUM_ID</code></td><td><a href="ENUMERATION.html"><code>ENUMERATION</code></a></td><td>matches ENUM_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="PARTY_NEED.html"><code>PARTY_NEED</code></a>, <a href="COMMUNICATION_EVENT_ROLE.html"><code>COMMUNICATION_EVENT_ROLE</code></a>, <a href="COMMUNICATION_EVENT_PRODUCT.html"><code>COMMUNICATION_EVENT_PRODUCT</code></a>, <a href="COMMUNICATION_EVENT_PURPOSE.html"><code>COMMUNICATION_EVENT_PURPOSE</code></a>, <a href="COMM_EVENT_CONTENT_ASSOC.html"><code>COMM_EVENT_CONTENT_ASSOC</code></a>, <a href="SUBSCRIPTION_COMM_EVENT.html"><code>SUBSCRIPTION_COMM_EVENT</code></a>, <a href="COMMUNICATION_EVENT_ORDER.html"><code>COMMUNICATION_EVENT_ORDER</code></a>, <a href="CUST_REQUEST_COMM_EVENT.html"><code>CUST_REQUEST_COMM_EVENT</code></a>, <a href="COMMUNICATION_EVENT_RETURN.html"><code>COMMUNICATION_EVENT_RETURN</code></a>, <a href="COMMUNICATION_EVENT_WORK_EFF.html"><code>COMMUNICATION_EVENT_WORK_EFF</code></a>, <a href="CONTACT_LIST_COMM_STATUS.html"><code>CONTACT_LIST_COMM_STATUS</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/en/modules/02-iletisim.md#communication_event">Open on GitHub</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the Apache OFBiz source code (December 2026). Tables vary by version and installed plugins. Not official OFBiz documentation. Apache OFBiz is a trademark of the Apache Software Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/COMMUNICATION_EVENT.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

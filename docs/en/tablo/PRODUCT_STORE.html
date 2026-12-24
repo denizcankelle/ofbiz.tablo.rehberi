@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PRODUCT_STORE table: Stores (sales channels) and their settings | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz table PRODUCT_STORE: Stores (sales channels) and their settings. Descriptions and types of its 27 fields: PRODUCT_STORE_ID, STORE_NAME, COMPANY_NAME, TITLE, SUBTITLE, PAY_TO_PARTY_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/PRODUCT_STORE.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/PRODUCT_STORE.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/PRODUCT_STORE.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Table Guide", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PRODUCT_STORE", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/PRODUCT_STORE.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Table Guide</a> / <a href="../tablolar.html#m6">Stores and Subscriptions</a></nav>
+<h1><code>PRODUCT_STORE</code> table</h1>
+<p>Stores (sales channels) and their settings. Part of the Stores and Subscriptions module in the Apache OFBiz database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>PRODUCT_STORE_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>PRODUCT_STORE_ID</code></td><td>Record ID (primary key)</td><td>varchar (20)</td></tr>
+<tr><td><code>STORE_NAME</code></td><td>Store name</td><td>varchar (100)</td></tr>
+<tr><td><code>COMPANY_NAME</code></td><td>Company name</td><td>varchar (100)</td></tr>
+<tr><td><code>TITLE</code></td><td>Title</td><td>varchar (100)</td></tr>
+<tr><td><code>SUBTITLE</code></td><td>Subtitle</td><td>varchar (255)</td></tr>
+<tr><td><code>PAY_TO_PARTY_ID</code></td><td>Company receiving the payment</td><td>varchar (20)</td></tr>
+<tr><td><code>DAYS_TO_CANCEL_NON_PAY</code></td><td>Days before cancelling unpaid orders</td><td>numeric (20,0)</td></tr>
+<tr><td><code>IS_DEMO_STORE</code></td><td>Demo store? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>IS_IMMEDIATELY_FULFILLED</code></td><td>Fulfilled immediately? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>INVENTORY_FACILITY_ID</code></td><td>Facility the stock comes from</td><td>varchar (20)</td></tr>
+<tr><td><code>ONE_INVENTORY_FACILITY</code></td><td>Stock from one facility only? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>CHECK_INVENTORY</code></td><td>Stock checked? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>RESERVE_INVENTORY</code></td><td>Stock reserved? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>RESERVE_ORDER_ENUM_ID</code></td><td>Stock reservation order</td><td>varchar (20)</td></tr>
+<tr><td><code>REQUIRE_INVENTORY</code></td><td>Stock required? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>REQUIREMENT_METHOD_ENUM_ID</code></td><td>Requirement method</td><td>varchar (20)</td></tr>
+<tr><td><code>ORDER_NUMBER_PREFIX</code></td><td>Order number prefix</td><td>varchar (60)</td></tr>
+<tr><td><code>DEFAULT_LOCALE_STRING</code></td><td>Default locale</td><td>varchar (10)</td></tr>
+<tr><td><code>DEFAULT_CURRENCY_UOM_ID</code></td><td>Default currency</td><td>varchar (20)</td></tr>
+<tr><td><code>DEFAULT_TIME_ZONE_STRING</code></td><td>Default time zone</td><td>varchar (60)</td></tr>
+<tr><td><code>DEFAULT_SALES_CHANNEL_ENUM_ID</code></td><td>Default sales channel</td><td>varchar (20)</td></tr>
+<tr><td><code>VISUAL_THEME_ID</code></td><td>Visual theme</td><td>varchar (20)</td></tr>
+<tr><td><code>SHOW_PRICES_WITH_VAT_TAX</code></td><td>Prices shown with VAT? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>STORE_CREDIT_VALID_DAYS</code></td><td>Validity of store credit in days</td><td>numeric (20,0)</td></tr>
+<tr><td><code>AUTO_APPROVE_INVOICE</code></td><td>Invoices approved automatically? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>AUTO_APPROVE_ORDER</code></td><td>Orders approved automatically? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>ORDER_DECIMAL_QUANTITY</code></td><td>Decimal quantities allowed? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>INVENTORY_FACILITY_ID</code></td><td><a href="FACILITY.html"><code>FACILITY</code></a></td><td>matches FACILITY_ID</td></tr>
+<tr><td><code>RESERVE_ORDER_ENUM_ID</code></td><td><a href="ENUMERATION.html"><code>ENUMERATION</code></a></td><td>matches ENUM_ID</td></tr>
+<tr><td><code>REQUIREMENT_METHOD_ENUM_ID</code></td><td><a href="ENUMERATION.html"><code>ENUMERATION</code></a></td><td>matches ENUM_ID</td></tr>
+<tr><td><code>PAY_TO_PARTY_ID</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>matches PARTY_ID</td></tr>
+<tr><td><code>DEFAULT_CURRENCY_UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>matches UOM_ID</td></tr>
+<tr><td><code>DEFAULT_SALES_CHANNEL_ENUM_ID</code></td><td><a href="ENUMERATION.html"><code>ENUMERATION</code></a></td><td>matches ENUM_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="PARTY_PROFILE_DEFAULT.html"><code>PARTY_PROFILE_DEFAULT</code></a>, <a href="PRODUCT_REVIEW.html"><code>PRODUCT_REVIEW</code></a>, <a href="PRODUCT_STORE_ROLE.html"><code>PRODUCT_STORE_ROLE</code></a>, <a href="PRODUCT_STORE_CATALOG.html"><code>PRODUCT_STORE_CATALOG</code></a>, <a href="PRODUCT_STORE_EMAIL_SETTING.html"><code>PRODUCT_STORE_EMAIL_SETTING</code></a>, <a href="PRODUCT_STORE_FIN_ACT_SETTING.html"><code>PRODUCT_STORE_FIN_ACT_SETTING</code></a>, <a href="PRODUCT_STORE_FACILITY.html"><code>PRODUCT_STORE_FACILITY</code></a>, <a href="PRODUCT_STORE_GROUP_MEMBER.html"><code>PRODUCT_STORE_GROUP_MEMBER</code></a>, <a href="PRODUCT_STORE_KEYWORD_OVRD.html"><code>PRODUCT_STORE_KEYWORD_OVRD</code></a>, <a href="PRODUCT_STORE_PAYMENT_SETTING.html"><code>PRODUCT_STORE_PAYMENT_SETTING</code></a>, <a href="PRODUCT_STORE_PROMO_APPL.html"><code>PRODUCT_STORE_PROMO_APPL</code></a>, <a href="PRODUCT_STORE_SURVEY_APPL.html"><code>PRODUCT_STORE_SURVEY_APPL</code></a>, <a href="PRODUCT_STORE_VENDOR_PAYMENT.html"><code>PRODUCT_STORE_VENDOR_PAYMENT</code></a>, <a href="PRODUCT_STORE_VENDOR_SHIPMENT.html"><code>PRODUCT_STORE_VENDOR_SHIPMENT</code></a>, <a href="PRODUCT_STORE_TELECOM_SETTING.html"><code>PRODUCT_STORE_TELECOM_SETTING</code></a>, <a href="INVENTORY_ITEM_TEMP_RES.html"><code>INVENTORY_ITEM_TEMP_RES</code></a>, <a href="FACILITY.html"><code>FACILITY</code></a>, <a href="ORDER_HEADER.html"><code>ORDER_HEADER</code></a>, <a href="SHOPPING_LIST.html"><code>SHOPPING_LIST</code></a>, <a href="QUOTE.html"><code>QUOTE</code></a>, <a href="CUST_REQUEST.html"><code>CUST_REQUEST</code></a>, <a href="TAX_AUTHORITY_RATE_PRODUCT.html"><code>TAX_AUTHORITY_RATE_PRODUCT</code></a>, <a href="SEGMENT_GROUP.html"><code>SEGMENT_GROUP</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/en/modules/07-magaza.md#product_store">Open on GitHub</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the Apache OFBiz source code (December 2026). Tables vary by version and installed plugins. Not official OFBiz documentation. Apache OFBiz is a trademark of the Apache Software Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PRODUCT_STORE.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

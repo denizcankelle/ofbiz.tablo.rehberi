@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CUSTOM_TIME_PERIOD tablosu: Mali dönemler (yıl, çeyrek, ay) | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz CUSTOM_TIME_PERIOD tablosu: Mali dönemler (yıl, çeyrek, ay). 8 alanın Türkçe açıklaması ve tipi: CUSTOM_TIME_PERIOD_ID, PARENT_PERIOD_ID, PERIOD_TYPE_ID, PERIOD_NUM, PERIOD_NAME, FROM_DATE.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/CUSTOM_TIME_PERIOD.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/CUSTOM_TIME_PERIOD.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/CUSTOM_TIME_PERIOD.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Tablo Rehberi", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CUSTOM_TIME_PERIOD", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/CUSTOM_TIME_PERIOD.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Tablo Rehberi</a> / <a href="../tablolar.html#m22">Ortak Tanımlar</a></nav>
+<h1><code>CUSTOM_TIME_PERIOD</code> tablosu</h1>
+<p>Mali dönemler (yıl, çeyrek, ay). Apache OFBiz veritabanında, Ortak Tanımlar modülünde yer alır.</p>
+<p>Birincil anahtar: <code>CUSTOM_TIME_PERIOD_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>CUSTOM_TIME_PERIOD_ID</code></td><td>Kaydın kodu (birincil anahtar)</td><td>varchar (20)</td></tr>
+<tr><td><code>PARENT_PERIOD_ID</code></td><td>Üst dönem</td><td>varchar (20)</td></tr>
+<tr><td><code>PERIOD_TYPE_ID</code></td><td>Dönem türü</td><td>varchar (20)</td></tr>
+<tr><td><code>PERIOD_NUM</code></td><td>Dönem numarası</td><td>numeric (20,0)</td></tr>
+<tr><td><code>PERIOD_NAME</code></td><td>Dönem adı</td><td>varchar (100)</td></tr>
+<tr><td><code>FROM_DATE</code></td><td>Başlangıç tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>THRU_DATE</code></td><td>Bitiş tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>IS_CLOSED</code></td><td>Kapalı mı? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>PERIOD_TYPE_ID</code></td><td><a href="PERIOD_TYPE.html"><code>PERIOD_TYPE</code></a></td><td>PERIOD_TYPE_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="GL_ACCOUNT_HISTORY.html"><code>GL_ACCOUNT_HISTORY</code></a>, <a href="BUDGET.html"><code>BUDGET</code></a>, <a href="SALES_FORECAST.html"><code>SALES_FORECAST</code></a>, <a href="SALES_FORECAST_HISTORY.html"><code>SALES_FORECAST_HISTORY</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/moduller/23-ortak.md#custom_time_period">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Apache OFBiz kaynak koduna göre hazırlandı (Aralık 2026). Tablolar sürüme ve yüklü eklentilere göre değişir. Resmî OFBiz dokümanı değildir. Apache OFBiz, Apache Software Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/CUSTOM_TIME_PERIOD.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

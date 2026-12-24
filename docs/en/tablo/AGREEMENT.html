@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AGREEMENT table: Agreements | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz table AGREEMENT: Agreements. Descriptions and types of its 13 fields: AGREEMENT_ID, PRODUCT_ID, PARTY_ID_FROM, PARTY_ID_TO, ROLE_TYPE_ID_FROM, ROLE_TYPE_ID_TO.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/AGREEMENT.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/AGREEMENT.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/AGREEMENT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Table Guide", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "AGREEMENT", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/AGREEMENT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Table Guide</a> / <a href="../tablolar.html#m2">Agreements</a></nav>
+<h1><code>AGREEMENT</code> table</h1>
+<p>Agreements. Part of the Agreements module in the Apache OFBiz database.</p>
+<p>Primary key: <code>AGREEMENT_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>AGREEMENT_ID</code></td><td>Record ID (primary key)</td><td>varchar (20)</td></tr>
+<tr><td><code>PRODUCT_ID</code></td><td>Product</td><td>varchar (20)</td></tr>
+<tr><td><code>PARTY_ID_FROM</code></td><td>First party of the relationship</td><td>varchar (20)</td></tr>
+<tr><td><code>PARTY_ID_TO</code></td><td>Second party of the relationship</td><td>varchar (20)</td></tr>
+<tr><td><code>ROLE_TYPE_ID_FROM</code></td><td>Role of the first party</td><td>varchar (20)</td></tr>
+<tr><td><code>ROLE_TYPE_ID_TO</code></td><td>Role of the second party</td><td>varchar (20)</td></tr>
+<tr><td><code>AGREEMENT_TYPE_ID</code></td><td>Agreement type</td><td>varchar (20)</td></tr>
+<tr><td><code>AGREEMENT_DATE</code></td><td>Agreement date</td><td>timestamptz</td></tr>
+<tr><td><code>FROM_DATE</code></td><td>Start date</td><td>timestamptz</td></tr>
+<tr><td><code>THRU_DATE</code></td><td>End date</td><td>timestamptz</td></tr>
+<tr><td><code>DESCRIPTION</code></td><td>Description</td><td>varchar (255)</td></tr>
+<tr><td><code>TEXT_DATA</code></td><td>Text data</td><td>text</td></tr>
+<tr><td><code>STATUS_ID</code></td><td>Status code</td><td>varchar (20)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>PRODUCT_ID</code></td><td><a href="PRODUCT.html"><code>PRODUCT</code></a></td><td>matches PRODUCT_ID</td></tr>
+<tr><td><code>PARTY_ID_FROM</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>matches PARTY_ID</td></tr>
+<tr><td><code>ROLE_TYPE_ID_FROM</code></td><td><a href="ROLE_TYPE.html"><code>ROLE_TYPE</code></a></td><td>matches ROLE_TYPE_ID</td></tr>
+<tr><td><code>ROLE_TYPE_ID_FROM</code></td><td><a href="PARTY_ROLE.html"><code>PARTY_ROLE</code></a></td><td>PARTY_ID_FROM, ROLE_TYPE_ID_FROM match together</td></tr>
+<tr><td><code>PARTY_ID_TO</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>matches PARTY_ID</td></tr>
+<tr><td><code>ROLE_TYPE_ID_TO</code></td><td><a href="ROLE_TYPE.html"><code>ROLE_TYPE</code></a></td><td>matches ROLE_TYPE_ID</td></tr>
+<tr><td><code>ROLE_TYPE_ID_TO</code></td><td><a href="PARTY_ROLE.html"><code>PARTY_ROLE</code></a></td><td>PARTY_ID_TO, ROLE_TYPE_ID_TO match together</td></tr>
+<tr><td><code>AGREEMENT_TYPE_ID</code></td><td><a href="AGREEMENT_TYPE.html"><code>AGREEMENT_TYPE</code></a></td><td>matches AGREEMENT_TYPE_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="AGREEMENT_TERM.html"><code>AGREEMENT_TERM</code></a>, <a href="AGREEMENT_STATUS.html"><code>AGREEMENT_STATUS</code></a>, <a href="AGREEMENT_ROLE.html"><code>AGREEMENT_ROLE</code></a>, <a href="AGREEMENT_CONTENT.html"><code>AGREEMENT_CONTENT</code></a>, <a href="AGREEMENT_ATTRIBUTE.html"><code>AGREEMENT_ATTRIBUTE</code></a>, <a href="AGREEMENT_ITEM.html"><code>AGREEMENT_ITEM</code></a>, <a href="ADDENDUM.html"><code>ADDENDUM</code></a>, <a href="AGREEMENT_GEOGRAPHICAL_APPLIC.html"><code>AGREEMENT_GEOGRAPHICAL_APPLIC</code></a>, <a href="AGREEMENT_PARTY_APPLIC.html"><code>AGREEMENT_PARTY_APPLIC</code></a>, <a href="AGREEMENT_PRODUCT_APPL.html"><code>AGREEMENT_PRODUCT_APPL</code></a>, <a href="AGREEMENT_PROMO_APPL.html"><code>AGREEMENT_PROMO_APPL</code></a>, <a href="AGREEMENT_FACILITY_APPL.html"><code>AGREEMENT_FACILITY_APPL</code></a>, <a href="AGREEMENT_WORK_EFFORT_APPLIC.html"><code>AGREEMENT_WORK_EFFORT_APPLIC</code></a>, <a href="ORDER_ITEM_SHIP_GROUP.html"><code>ORDER_ITEM_SHIP_GROUP</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/en/modules/03-sozlesme.md#agreement">Open on GitHub</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the Apache OFBiz source code (December 2026). Tables vary by version and installed plugins. Not official OFBiz documentation. Apache OFBiz is a trademark of the Apache Software Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/AGREEMENT.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

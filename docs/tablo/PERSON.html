@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PERSON tablosu: Kişilerin adı, doğum tarihi ve kişisel bilgileri | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz PERSON tablosu: Kişilerin adı, doğum tarihi ve kişisel bilgileri. 24 alanın Türkçe açıklaması ve tipi: PARTY_ID, SALUTATION, FIRST_NAME, MIDDLE_NAME, LAST_NAME, PERSONAL_TITLE.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/PERSON.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/PERSON.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/PERSON.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Tablo Rehberi", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PERSON", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/PERSON.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Tablo Rehberi</a> / <a href="../tablolar.html#m0">Kişi ve Kuruluş</a></nav>
+<h1><code>PERSON</code> tablosu</h1>
+<p>Kişilerin adı, doğum tarihi ve kişisel bilgileri. Apache OFBiz veritabanında, Kişi ve Kuruluş modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>PARTY_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>PARTY_ID</code></td><td>Kişi veya kuruluş</td><td>varchar (20)</td></tr>
+<tr><td><code>SALUTATION</code></td><td>Selamlama</td><td>varchar (100)</td></tr>
+<tr><td><code>FIRST_NAME</code></td><td>Ad</td><td>varchar (100)</td></tr>
+<tr><td><code>MIDDLE_NAME</code></td><td>İkinci ad</td><td>varchar (100)</td></tr>
+<tr><td><code>LAST_NAME</code></td><td>Soyadı</td><td>varchar (100)</td></tr>
+<tr><td><code>PERSONAL_TITLE</code></td><td>Hitap</td><td>varchar (100)</td></tr>
+<tr><td><code>SUFFIX</code></td><td>Son ek</td><td>varchar (100)</td></tr>
+<tr><td><code>NICKNAME</code></td><td>Takma ad</td><td>varchar (100)</td></tr>
+<tr><td><code>FIRST_NAME_LOCAL</code></td><td>Yerel yazımla ad</td><td>varchar (100)</td></tr>
+<tr><td><code>MIDDLE_NAME_LOCAL</code></td><td>Yerel yazımla ikinci ad</td><td>varchar (100)</td></tr>
+<tr><td><code>LAST_NAME_LOCAL</code></td><td>Yerel yazımla soyadı</td><td>varchar (100)</td></tr>
+<tr><td><code>MEMBER_ID</code></td><td>Üye numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>GENDER</code></td><td>Cinsiyet</td><td>char (1)</td></tr>
+<tr><td><code>BIRTH_DATE</code></td><td>Doğum tarihi</td><td>date</td></tr>
+<tr><td><code>DECEASED_DATE</code></td><td>Vefat tarihi</td><td>date</td></tr>
+<tr><td><code>HEIGHT</code></td><td>Boy</td><td>float8</td></tr>
+<tr><td><code>WEIGHT</code></td><td>Ağırlık</td><td>float8</td></tr>
+<tr><td><code>MOTHERS_MAIDEN_NAME</code></td><td>Anne kızlık soyadı</td><td>varchar (255)</td></tr>
+<tr><td><code>MARITAL_STATUS_TYPE_ID</code></td><td>Tür kodu</td><td>varchar (20)</td></tr>
+<tr><td><code>SOCIAL_SECURITY_NUMBER</code></td><td>Sosyal güvenlik numarası</td><td>varchar (255)</td></tr>
+<tr><td><code>PASSPORT_NUMBER</code></td><td>Pasaport numarası</td><td>varchar (255)</td></tr>
+<tr><td><code>PASSPORT_EXPIRE_DATE</code></td><td>Pasaportun bitiş tarihi</td><td>date</td></tr>
+<tr><td><code>COMMENTS</code></td><td>Yorum</td><td>varchar (255)</td></tr>
+<tr><td><code>OCCUPATION</code></td><td>Meslek</td><td>varchar (100)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>PARTY_ID</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>PARTY_ID ile eşleşir</td></tr>
+<tr><td><code>MARITAL_STATUS_TYPE_ID</code></td><td><a href="MARITAL_STATUS_TYPE.html"><code>MARITAL_STATUS_TYPE</code></a></td><td>MARITAL_STATUS_TYPE_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="PARTY_CONTACT_MECH.html"><code>PARTY_CONTACT_MECH</code></a>, <a href="PARTY_CONTACT_MECH_PURPOSE.html"><code>PARTY_CONTACT_MECH_PURPOSE</code></a>, <a href="PROD_CATALOG_ROLE.html"><code>PROD_CATALOG_ROLE</code></a>, <a href="PRODUCT_STORE_ROLE.html"><code>PRODUCT_STORE_ROLE</code></a>, <a href="SHIPMENT.html"><code>SHIPMENT</code></a>, <a href="SHIPMENT_ROUTE_SEGMENT.html"><code>SHIPMENT_ROUTE_SEGMENT</code></a>, <a href="PERSON_TRAINING.html"><code>PERSON_TRAINING</code></a>, <a href="WEB_SITE_ROLE.html"><code>WEB_SITE_ROLE</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/moduller/01-kisi.md#person">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Apache OFBiz kaynak koduna göre hazırlandı (Aralık 2026). Tablolar sürüme ve yüklü eklentilere göre değişir. Resmî OFBiz dokümanı değildir. Apache OFBiz, Apache Software Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/PERSON.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EMPLOYMENT_APP table: Job applications | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz table EMPLOYMENT_APP: Job applications. Descriptions and types of its 9 fields: APPLICATION_ID, EMPL_POSITION_ID, STATUS_ID, EMPLOYMENT_APP_SOURCE_TYPE_ID, APPLYING_PARTY_ID, REFERRED_BY_PARTY_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/EMPLOYMENT_APP.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/EMPLOYMENT_APP.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/EMPLOYMENT_APP.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Table Guide", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "EMPLOYMENT_APP", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/EMPLOYMENT_APP.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Table Guide</a> / <a href="../tablolar.html#m19">Human Resources</a></nav>
+<h1><code>EMPLOYMENT_APP</code> table</h1>
+<p>Job applications. Part of the Human Resources module in the Apache OFBiz database.</p>
+<p>Primary key: <code>APPLICATION_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>APPLICATION_ID</code></td><td>Record ID (primary key)</td><td>varchar (20)</td></tr>
+<tr><td><code>EMPL_POSITION_ID</code></td><td>Position</td><td>varchar (20)</td></tr>
+<tr><td><code>STATUS_ID</code></td><td>Status code</td><td>varchar (20)</td></tr>
+<tr><td><code>EMPLOYMENT_APP_SOURCE_TYPE_ID</code></td><td>Employment app source type</td><td>varchar (20)</td></tr>
+<tr><td><code>APPLYING_PARTY_ID</code></td><td>Applicant</td><td>varchar (20)</td></tr>
+<tr><td><code>REFERRED_BY_PARTY_ID</code></td><td>Referred by</td><td>varchar (20)</td></tr>
+<tr><td><code>APPLICATION_DATE</code></td><td>Application date</td><td>timestamptz</td></tr>
+<tr><td><code>APPROVER_PARTY_ID</code></td><td>Approver</td><td>varchar (20)</td></tr>
+<tr><td><code>JOB_REQUISITION_ID</code></td><td>Job requisition</td><td>varchar (20)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>EMPL_POSITION_ID</code></td><td><a href="EMPL_POSITION.html"><code>EMPL_POSITION</code></a></td><td>matches EMPL_POSITION_ID</td></tr>
+<tr><td><code>STATUS_ID</code></td><td><a href="STATUS_ITEM.html"><code>STATUS_ITEM</code></a></td><td>matches STATUS_ID</td></tr>
+<tr><td><code>EMPLOYMENT_APP_SOURCE_TYPE_ID</code></td><td><a href="EMPLOYMENT_APP_SOURCE_TYPE.html"><code>EMPLOYMENT_APP_SOURCE_TYPE</code></a></td><td>matches EMPLOYMENT_APP_SOURCE_TYPE_ID</td></tr>
+<tr><td><code>APPLYING_PARTY_ID</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>matches PARTY_ID</td></tr>
+<tr><td><code>REFERRED_BY_PARTY_ID</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>matches PARTY_ID</td></tr>
+<tr><td><code>APPROVER_PARTY_ID</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>matches PARTY_ID</td></tr>
+<tr><td><code>JOB_REQUISITION_ID</code></td><td><a href="JOB_REQUISITION.html"><code>JOB_REQUISITION</code></a></td><td>matches JOB_REQUISITION_ID</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/en/modules/20-ik.md#employment_app">Open on GitHub</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the Apache OFBiz source code (December 2026). Tables vary by version and installed plugins. Not official OFBiz documentation. Apache OFBiz is a trademark of the Apache Software Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/EMPLOYMENT_APP.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

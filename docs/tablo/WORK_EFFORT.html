@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WORK_EFFORT tablosu: İşler: üretim emri, operasyon, proje, görev, toplantı | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz WORK_EFFORT tablosu: İşler: üretim emri, operasyon, proje, görev, toplantı. 43 alanın Türkçe açıklaması ve tipi: WORK_EFFORT_ID, WORK_EFFORT_TYPE_ID, CURRENT_STATUS_ID, LAST_STATUS_UPDATE, WORK_EFFORT_PURPOSE_TYPE_ID, WORK_EFFORT_PARENT_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/WORK_EFFORT.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/WORK_EFFORT.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/WORK_EFFORT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Tablo Rehberi", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "WORK_EFFORT", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/WORK_EFFORT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Tablo Rehberi</a> / <a href="../tablolar.html#m18">İş Emri, Proje ve Zaman</a></nav>
+<h1><code>WORK_EFFORT</code> tablosu</h1>
+<p>İşler: üretim emri, operasyon, proje, görev, toplantı. Apache OFBiz veritabanında, İş Emri, Proje ve Zaman modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>WORK_EFFORT_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>WORK_EFFORT_ID</code></td><td>Kaydın kodu (birincil anahtar)</td><td>varchar (20)</td></tr>
+<tr><td><code>WORK_EFFORT_TYPE_ID</code></td><td>İş türü</td><td>varchar (20)</td></tr>
+<tr><td><code>CURRENT_STATUS_ID</code></td><td>Güncel durum</td><td>varchar (20)</td></tr>
+<tr><td><code>LAST_STATUS_UPDATE</code></td><td>Son durum değişikliği</td><td>timestamptz</td></tr>
+<tr><td><code>WORK_EFFORT_PURPOSE_TYPE_ID</code></td><td>İş amacı</td><td>varchar (20)</td></tr>
+<tr><td><code>WORK_EFFORT_PARENT_ID</code></td><td>Üst iş (operasyonun üretim emri)</td><td>varchar (20)</td></tr>
+<tr><td><code>PRIORITY</code></td><td>Öncelik</td><td>numeric (20,0)</td></tr>
+<tr><td><code>PERCENT_COMPLETE</code></td><td>Tamamlanma yüzdesi</td><td>numeric (20,0)</td></tr>
+<tr><td><code>WORK_EFFORT_NAME</code></td><td>İşin adı</td><td>varchar (100)</td></tr>
+<tr><td><code>DESCRIPTION</code></td><td>Açıklama</td><td>varchar (255)</td></tr>
+<tr><td><code>LOCATION_DESC</code></td><td>Yer açıklaması</td><td>varchar (255)</td></tr>
+<tr><td><code>ESTIMATED_START_DATE</code></td><td>Planlanan başlangıç</td><td>timestamptz</td></tr>
+<tr><td><code>ESTIMATED_COMPLETION_DATE</code></td><td>Planlanan bitiş</td><td>timestamptz</td></tr>
+<tr><td><code>ACTUAL_START_DATE</code></td><td>Gerçekleşen başlangıç</td><td>timestamptz</td></tr>
+<tr><td><code>ACTUAL_COMPLETION_DATE</code></td><td>Gerçekleşen bitiş</td><td>timestamptz</td></tr>
+<tr><td><code>ESTIMATED_MILLI_SECONDS</code></td><td>Birim başına tahmini süre (ms)</td><td>float8</td></tr>
+<tr><td><code>ESTIMATED_SETUP_MILLIS</code></td><td>Tahmini hazırlık süresi (ms)</td><td>float8</td></tr>
+<tr><td><code>ACTUAL_MILLI_SECONDS</code></td><td>Gerçekleşen süre (ms)</td><td>float8</td></tr>
+<tr><td><code>ACTUAL_SETUP_MILLIS</code></td><td>Gerçekleşen hazırlık süresi (ms)</td><td>float8</td></tr>
+<tr><td><code>TOTAL_MONEY_ALLOWED</code></td><td>İzin verilen toplam tutar</td><td>numeric (18,2)</td></tr>
+<tr><td><code>MONEY_UOM_ID</code></td><td>Para birimi</td><td>varchar (20)</td></tr>
+<tr><td><code>UNIVERSAL_ID</code></td><td>Evrensel kimlik</td><td>varchar (60)</td></tr>
+<tr><td><code>SOURCE_REFERENCE_ID</code></td><td>Kaynak kaydın kodu</td><td>varchar (60)</td></tr>
+<tr><td><code>FIXED_ASSET_ID</code></td><td>Duran varlık</td><td>varchar (20)</td></tr>
+<tr><td><code>FACILITY_ID</code></td><td>Tesis</td><td>varchar (20)</td></tr>
+<tr><td><code>INFO_URL</code></td><td>Bilgi adresi</td><td>varchar (255)</td></tr>
+<tr><td><code>RECURRENCE_INFO_ID</code></td><td>Tekrarlama bilgisi</td><td>varchar (20)</td></tr>
+<tr><td><code>TEMP_EXPR_ID</code></td><td>Zaman ifadesi</td><td>varchar (20)</td></tr>
+<tr><td><code>RUNTIME_DATA_ID</code></td><td>Çalışma verisi kaydı</td><td>varchar (20)</td></tr>
+<tr><td><code>NOTE_ID</code></td><td>Not</td><td>varchar (20)</td></tr>
+<tr><td><code>QUANTITY_TO_PRODUCE</code></td><td>Üretilecek miktar</td><td>numeric (18,6)</td></tr>
+<tr><td><code>QUANTITY_PRODUCED</code></td><td>Üretilen miktar</td><td>numeric (18,6)</td></tr>
+<tr><td><code>QUANTITY_REJECTED</code></td><td>Reddedilen miktar</td><td>numeric (18,6)</td></tr>
+<tr><td><code>RESERV_PERSONS</code></td><td>Rezervasyondaki kişi sayısı</td><td>numeric (18,6)</td></tr>
+<tr><td><code>RESERV2ND_P_P_PERC</code></td><td>İkinci kişi için fiyat yüzdesi</td><td>numeric (18,6)</td></tr>
+<tr><td><code>RESERV_NTH_P_P_PERC</code></td><td>Sonraki kişiler için fiyat yüzdesi</td><td>numeric (18,6)</td></tr>
+<tr><td><code>ACCOMMODATION_MAP_ID</code></td><td>Konaklama planı</td><td>varchar (20)</td></tr>
+<tr><td><code>ACCOMMODATION_SPOT_ID</code></td><td>Konaklama yeri</td><td>varchar (20)</td></tr>
+<tr><td><code>REVISION_NUMBER</code></td><td>Revizyon numarası</td><td>numeric (20,0)</td></tr>
+<tr><td><code>CREATED_DATE</code></td><td>Oluşturma tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>CREATED_BY_USER_LOGIN</code></td><td>Oluşturan kullanıcı</td><td>varchar (255)</td></tr>
+<tr><td><code>LAST_MODIFIED_DATE</code></td><td>Son değişiklik tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>LAST_MODIFIED_BY_USER_LOGIN</code></td><td>Son değiştiren kullanıcı</td><td>varchar (255)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>WORK_EFFORT_TYPE_ID</code></td><td><a href="WORK_EFFORT_TYPE.html"><code>WORK_EFFORT_TYPE</code></a></td><td>WORK_EFFORT_TYPE_ID ile eşleşir</td></tr>
+<tr><td><code>WORK_EFFORT_PURPOSE_TYPE_ID</code></td><td><a href="WORK_EFFORT_PURPOSE_TYPE.html"><code>WORK_EFFORT_PURPOSE_TYPE</code></a></td><td>WORK_EFFORT_PURPOSE_TYPE_ID ile eşleşir</td></tr>
+<tr><td><code>CURRENT_STATUS_ID</code></td><td><a href="STATUS_ITEM.html"><code>STATUS_ITEM</code></a></td><td>STATUS_ID ile eşleşir</td></tr>
+<tr><td><code>FIXED_ASSET_ID</code></td><td><a href="FIXED_ASSET.html"><code>FIXED_ASSET</code></a></td><td>FIXED_ASSET_ID ile eşleşir</td></tr>
+<tr><td><code>FACILITY_ID</code></td><td><a href="FACILITY.html"><code>FACILITY</code></a></td><td>FACILITY_ID ile eşleşir</td></tr>
+<tr><td><code>MONEY_UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>UOM_ID ile eşleşir</td></tr>
+<tr><td><code>RECURRENCE_INFO_ID</code></td><td><a href="RECURRENCE_INFO.html"><code>RECURRENCE_INFO</code></a></td><td>RECURRENCE_INFO_ID ile eşleşir</td></tr>
+<tr><td><code>TEMP_EXPR_ID</code></td><td><a href="TEMPORAL_EXPRESSION.html"><code>TEMPORAL_EXPRESSION</code></a></td><td>TEMP_EXPR_ID ile eşleşir</td></tr>
+<tr><td><code>RUNTIME_DATA_ID</code></td><td><a href="RUNTIME_DATA.html"><code>RUNTIME_DATA</code></a></td><td>RUNTIME_DATA_ID ile eşleşir</td></tr>
+<tr><td><code>NOTE_ID</code></td><td><a href="NOTE_DATA.html"><code>NOTE_DATA</code></a></td><td>NOTE_ID ile eşleşir</td></tr>
+<tr><td><code>ACCOMMODATION_MAP_ID</code></td><td><a href="ACCOMMODATION_MAP.html"><code>ACCOMMODATION_MAP</code></a></td><td>ACCOMMODATION_MAP_ID ile eşleşir</td></tr>
+<tr><td><code>ACCOMMODATION_SPOT_ID</code></td><td><a href="ACCOMMODATION_SPOT.html"><code>ACCOMMODATION_SPOT</code></a></td><td>ACCOMMODATION_SPOT_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="AGREEMENT_WORK_EFFORT_APPLIC.html"><code>AGREEMENT_WORK_EFFORT_APPLIC</code></a>, <a href="PRODUCT_ASSOC.html"><code>PRODUCT_ASSOC</code></a>, <a href="INVENTORY_ITEM_DETAIL.html"><code>INVENTORY_ITEM_DETAIL</code></a>, <a href="WORK_REQUIREMENT_FULFILLMENT.html"><code>WORK_REQUIREMENT_FULFILLMENT</code></a>, <a href="ORDER_HEADER_WORK_EFFORT.html"><code>ORDER_HEADER_WORK_EFFORT</code></a>, <a href="WORK_ORDER_ITEM_FULFILLMENT.html"><code>WORK_ORDER_ITEM_FULFILLMENT</code></a>, <a href="SHOPPING_LIST_WORK_EFFORT.html"><code>SHOPPING_LIST_WORK_EFFORT</code></a>, <a href="QUOTE_ITEM.html"><code>QUOTE_ITEM</code></a>, <a href="QUOTE_WORK_EFFORT.html"><code>QUOTE_WORK_EFFORT</code></a>, <a href="CUST_REQUEST_ITEM_WORK_EFFORT.html"><code>CUST_REQUEST_ITEM_WORK_EFFORT</code></a>, <a href="CUST_REQUEST_WORK_EFFORT.html"><code>CUST_REQUEST_WORK_EFFORT</code></a>, <a href="RATE_AMOUNT.html"><code>RATE_AMOUNT</code></a>, <a href="ACCTG_TRANS.html"><code>ACCTG_TRANS</code></a>, <a href="FIXED_ASSET_MAINT.html"><code>FIXED_ASSET_MAINT</code></a>, <a href="COST_COMPONENT.html"><code>COST_COMPONENT</code></a>, <a href="WORK_EFFORT_STATUS.html"><code>WORK_EFFORT_STATUS</code></a>, <a href="WORK_EFFORT_NOTE.html"><code>WORK_EFFORT_NOTE</code></a>, <a href="WORK_EFFORT_KEYWORD.html"><code>WORK_EFFORT_KEYWORD</code></a>, <a href="WORK_EFFORT_CONTENT.html"><code>WORK_EFFORT_CONTENT</code></a>, <a href="WORK_EFFORT_ATTRIBUTE.html"><code>WORK_EFFORT_ATTRIBUTE</code></a>, <a href="WORK_EFFORT_ASSOC.html"><code>WORK_EFFORT_ASSOC</code></a>, <a href="WORK_EFFORT_BILLING.html"><code>WORK_EFFORT_BILLING</code></a>, <a href="WORK_EFFORT_CONTACT_MECH_NEW.html"><code>WORK_EFFORT_CONTACT_MECH_NEW</code></a>, <a href="WORK_EFFORT_DELIVERABLE_PROD.html"><code>WORK_EFFORT_DELIVERABLE_PROD</code></a>, <a href="WORK_EFFORT_EVENT_REMINDER.html"><code>WORK_EFFORT_EVENT_REMINDER</code></a>, <a href="WORK_EFFORT_FIXED_ASSET_ASSIGN.html"><code>WORK_EFFORT_FIXED_ASSET_ASSIGN</code></a>, <a href="WORK_EFFORT_FIXED_ASSET_STD.html"><code>WORK_EFFORT_FIXED_ASSET_STD</code></a>, <a href="WORK_EFFORT_GOOD_STANDARD.html"><code>WORK_EFFORT_GOOD_STANDARD</code></a>, <a href="WORK_EFFORT_INV_RES.html"><code>WORK_EFFORT_INV_RES</code></a>, <a href="WORK_EFFORT_INVENTORY_ASSIGN.html"><code>WORK_EFFORT_INVENTORY_ASSIGN</code></a>, <a href="WORK_EFFORT_INVENTORY_PRODUCED.html"><code>WORK_EFFORT_INVENTORY_PRODUCED</code></a>, <a href="WORK_EFFORT_COST_CALC.html"><code>WORK_EFFORT_COST_CALC</code></a>, <a href="WORK_EFFORT_PARTY_ASSIGNMENT.html"><code>WORK_EFFORT_PARTY_ASSIGNMENT</code></a>, <a href="WORK_EFFORT_REVIEW.html"><code>WORK_EFFORT_REVIEW</code></a>, <a href="WORK_EFFORT_SKILL_STANDARD.html"><code>WORK_EFFORT_SKILL_STANDARD</code></a>, <a href="WORK_EFFORT_TRANS_BOX.html"><code>WORK_EFFORT_TRANS_BOX</code></a>, <a href="WORK_EFFORT_SURVEY_APPL.html"><code>WORK_EFFORT_SURVEY_APPL</code></a>, <a href="COMMUNICATION_EVENT_WORK_EFF.html"><code>COMMUNICATION_EVENT_WORK_EFF</code></a>, <a href="TIME_ENTRY.html"><code>TIME_ENTRY</code></a>, <a href="PERSON_TRAINING.html"><code>PERSON_TRAINING</code></a>, <a href="SALES_OPPORTUNITY_WORK_EFFORT.html"><code>SALES_OPPORTUNITY_WORK_EFFORT</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/moduller/19-is.md#work_effort">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Apache OFBiz kaynak koduna göre hazırlandı (Aralık 2026). Tablolar sürüme ve yüklü eklentilere göre değişir. Resmî OFBiz dokümanı değildir. Apache OFBiz, Apache Software Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/WORK_EFFORT.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VENDOR_PRODUCT tablosu: Pazar yerindeki satıcıların ürünleri | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz VENDOR_PRODUCT tablosu: Pazar yerindeki satıcıların ürünleri. 3 alanın Türkçe açıklaması ve tipi: PRODUCT_ID, VENDOR_PARTY_ID, PRODUCT_STORE_GROUP_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/VENDOR_PRODUCT.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/VENDOR_PRODUCT.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/VENDOR_PRODUCT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Tablo Rehberi", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "VENDOR_PRODUCT", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/VENDOR_PRODUCT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Tablo Rehberi</a> / <a href="../tablolar.html#m3">Ürünler</a></nav>
+<h1><code>VENDOR_PRODUCT</code> tablosu</h1>
+<p>Pazar yerindeki satıcıların ürünleri. Apache OFBiz veritabanında, Ürünler modülünde yer alır.</p>
+<p>Birincil anahtar: <code>PRODUCT_ID + VENDOR_PARTY_ID + PRODUCT_STORE_GROUP_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>PRODUCT_ID</code></td><td>Ürün</td><td>varchar (20)</td></tr>
+<tr><td><code>VENDOR_PARTY_ID</code></td><td>Satıcı</td><td>varchar (20)</td></tr>
+<tr><td><code>PRODUCT_STORE_GROUP_ID</code></td><td>Mağaza grubu</td><td>varchar (20)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>PRODUCT_ID</code></td><td><a href="PRODUCT.html"><code>PRODUCT</code></a></td><td>PRODUCT_ID ile eşleşir</td></tr>
+<tr><td><code>VENDOR_PARTY_ID</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>PARTY_ID ile eşleşir</td></tr>
+<tr><td><code>PRODUCT_STORE_GROUP_ID</code></td><td><a href="PRODUCT_STORE_GROUP.html"><code>PRODUCT_STORE_GROUP</code></a></td><td>PRODUCT_STORE_GROUP_ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/moduller/04-urun.md#vendor_product">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Apache OFBiz kaynak koduna göre hazırlandı (Aralık 2026). Tablolar sürüme ve yüklü eklentilere göre değişir. Resmî OFBiz dokümanı değildir. Apache OFBiz, Apache Software Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/VENDOR_PRODUCT.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

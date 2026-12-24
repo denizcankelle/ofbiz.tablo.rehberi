@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SUBSCRIPTION tablosu: Abonelikler | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz SUBSCRIPTION tablosu: Abonelikler. 29 alanın Türkçe açıklaması ve tipi: SUBSCRIPTION_ID, DESCRIPTION, SUBSCRIPTION_RESOURCE_ID, COMMUNICATION_EVENT_ID, CONTACT_MECH_ID, PARTY_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/SUBSCRIPTION.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/SUBSCRIPTION.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/SUBSCRIPTION.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Tablo Rehberi", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "SUBSCRIPTION", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/SUBSCRIPTION.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Tablo Rehberi</a> / <a href="../tablolar.html#m6">Mağaza ve Abonelik</a></nav>
+<h1><code>SUBSCRIPTION</code> tablosu</h1>
+<p>Abonelikler. Apache OFBiz veritabanında, Mağaza ve Abonelik modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>SUBSCRIPTION_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>SUBSCRIPTION_ID</code></td><td>Kaydın kodu (birincil anahtar)</td><td>varchar (20)</td></tr>
+<tr><td><code>DESCRIPTION</code></td><td>Açıklama</td><td>varchar (255)</td></tr>
+<tr><td><code>SUBSCRIPTION_RESOURCE_ID</code></td><td>Abonelik kaynağı</td><td>varchar (20)</td></tr>
+<tr><td><code>COMMUNICATION_EVENT_ID</code></td><td>Görüşme</td><td>varchar (20)</td></tr>
+<tr><td><code>CONTACT_MECH_ID</code></td><td>İletişim bilgisi</td><td>varchar (20)</td></tr>
+<tr><td><code>PARTY_ID</code></td><td>Kişi veya kuruluş</td><td>varchar (20)</td></tr>
+<tr><td><code>ROLE_TYPE_ID</code></td><td>Rol türü</td><td>varchar (20)</td></tr>
+<tr><td><code>PARTY_NEED_ID</code></td><td>İhtiyaç numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>NEED_TYPE_ID</code></td><td>İhtiyaç türü</td><td>varchar (20)</td></tr>
+<tr><td><code>ORDER_ID</code></td><td>Sipariş</td><td>varchar (20)</td></tr>
+<tr><td><code>ORDER_ITEM_SEQ_ID</code></td><td>Sipariş satır numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>PRODUCT_ID</code></td><td>Ürün</td><td>varchar (20)</td></tr>
+<tr><td><code>PRODUCT_CATEGORY_ID</code></td><td>Ürün kategorisi</td><td>varchar (20)</td></tr>
+<tr><td><code>INVENTORY_ITEM_ID</code></td><td>Stok kaydı</td><td>varchar (20)</td></tr>
+<tr><td><code>SUBSCRIPTION_TYPE_ID</code></td><td>Abonelik türü</td><td>varchar (20)</td></tr>
+<tr><td><code>FROM_DATE</code></td><td>Başlangıç tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>THRU_DATE</code></td><td>Bitiş tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>PURCHASE_FROM_DATE</code></td><td>Satın alınabildiği ilk tarih</td><td>timestamptz</td></tr>
+<tr><td><code>PURCHASE_THRU_DATE</code></td><td>Satın alınabildiği son tarih</td><td>timestamptz</td></tr>
+<tr><td><code>MAX_LIFE_TIME</code></td><td>En uzun süre</td><td>numeric (20,0)</td></tr>
+<tr><td><code>MAX_LIFE_TIME_UOM_ID</code></td><td>En uzun süre (birim)</td><td>varchar (20)</td></tr>
+<tr><td><code>AVAILABLE_TIME</code></td><td>Kullanılabilir süre</td><td>numeric (20,0)</td></tr>
+<tr><td><code>AVAILABLE_TIME_UOM_ID</code></td><td>Kullanılabilir süre (birim)</td><td>varchar (20)</td></tr>
+<tr><td><code>USE_COUNT_LIMIT</code></td><td>Kullanım sayısı sınırı</td><td>numeric (20,0)</td></tr>
+<tr><td><code>USE_TIME</code></td><td>Kullanım süresi</td><td>numeric (20,0)</td></tr>
+<tr><td><code>USE_TIME_UOM_ID</code></td><td>Kullanım süresi birimi</td><td>varchar (20)</td></tr>
+<tr><td><code>AUTOMATIC_EXTEND</code></td><td>Kendiliğinden uzar mı? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>GRACE_PERIOD_ON_EXPIRY</code></td><td>Bitişten sonraki ek süre</td><td>numeric (20,0)</td></tr>
+<tr><td><code>GRACE_PERIOD_ON_EXPIRY_UOM_ID</code></td><td>Bitişten sonraki ek süre (birim)</td><td>varchar (20)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>SUBSCRIPTION_RESOURCE_ID</code></td><td><a href="SUBSCRIPTION_RESOURCE.html"><code>SUBSCRIPTION_RESOURCE</code></a></td><td>SUBSCRIPTION_RESOURCE_ID ile eşleşir</td></tr>
+<tr><td><code>CONTACT_MECH_ID</code></td><td><a href="CONTACT_MECH.html"><code>CONTACT_MECH</code></a></td><td>CONTACT_MECH_ID ile eşleşir</td></tr>
+<tr><td><code>PARTY_ID</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>PARTY_ID ile eşleşir</td></tr>
+<tr><td><code>USE_TIME_UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>UOM_ID ile eşleşir</td></tr>
+<tr><td><code>AVAILABLE_TIME_UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>UOM_ID ile eşleşir</td></tr>
+<tr><td><code>MAX_LIFE_TIME_UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>UOM_ID ile eşleşir</td></tr>
+<tr><td><code>ROLE_TYPE_ID</code></td><td><a href="ROLE_TYPE.html"><code>ROLE_TYPE</code></a></td><td>ROLE_TYPE_ID ile eşleşir</td></tr>
+<tr><td><code>ROLE_TYPE_ID</code></td><td><a href="PARTY_ROLE.html"><code>PARTY_ROLE</code></a></td><td>PARTY_ID, ROLE_TYPE_ID birlikte eşleşir</td></tr>
+<tr><td><code>ROLE_TYPE_ID</code></td><td><a href="PARTY_NEED.html"><code>PARTY_NEED</code></a></td><td>PARTY_NEED_ID, PARTY_ID, ROLE_TYPE_ID birlikte eşleşir</td></tr>
+<tr><td><code>NEED_TYPE_ID</code></td><td><a href="NEED_TYPE.html"><code>NEED_TYPE</code></a></td><td>NEED_TYPE_ID ile eşleşir</td></tr>
+<tr><td><code>ORDER_ID</code></td><td><a href="ORDER_HEADER.html"><code>ORDER_HEADER</code></a></td><td>ORDER_ID ile eşleşir</td></tr>
+<tr><td><code>ORDER_ITEM_SEQ_ID</code></td><td><a href="ORDER_ITEM.html"><code>ORDER_ITEM</code></a></td><td>ORDER_ID, ORDER_ITEM_SEQ_ID birlikte eşleşir</td></tr>
+<tr><td><code>PRODUCT_ID</code></td><td><a href="PRODUCT.html"><code>PRODUCT</code></a></td><td>PRODUCT_ID ile eşleşir</td></tr>
+<tr><td><code>PRODUCT_CATEGORY_ID</code></td><td><a href="PRODUCT_CATEGORY.html"><code>PRODUCT_CATEGORY</code></a></td><td>PRODUCT_CATEGORY_ID ile eşleşir</td></tr>
+<tr><td><code>INVENTORY_ITEM_ID</code></td><td><a href="INVENTORY_ITEM.html"><code>INVENTORY_ITEM</code></a></td><td>INVENTORY_ITEM_ID ile eşleşir</td></tr>
+<tr><td><code>SUBSCRIPTION_TYPE_ID</code></td><td><a href="SUBSCRIPTION_TYPE.html"><code>SUBSCRIPTION_TYPE</code></a></td><td>SUBSCRIPTION_TYPE_ID ile eşleşir</td></tr>
+<tr><td><code>GRACE_PERIOD_ON_EXPIRY_UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>UOM_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="SUBSCRIPTION_ATTRIBUTE.html"><code>SUBSCRIPTION_ATTRIBUTE</code></a>, <a href="SUBSCRIPTION_FULFILLMENT_PIECE.html"><code>SUBSCRIPTION_FULFILLMENT_PIECE</code></a>, <a href="SUBSCRIPTION_COMM_EVENT.html"><code>SUBSCRIPTION_COMM_EVENT</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/moduller/07-magaza.md#subscription">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Apache OFBiz kaynak koduna göre hazırlandı (Aralık 2026). Tablolar sürüme ve yüklü eklentilere göre değişir. Resmî OFBiz dokümanı değildir. Apache OFBiz, Apache Software Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/SUBSCRIPTION.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

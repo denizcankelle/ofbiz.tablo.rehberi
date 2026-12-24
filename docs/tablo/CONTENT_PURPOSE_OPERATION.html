@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CONTENT_PURPOSE_OPERATION tablosu: İçerik amacına göre izinli işlemler | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz CONTENT_PURPOSE_OPERATION tablosu: İçerik amacına göre izinli işlemler. 4 alanın Türkçe açıklaması ve tipi: CONTENT_PURPOSE_TYPE_ID, CONTENT_OPERATION_ID, ROLE_TYPE_ID, STATUS_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/CONTENT_PURPOSE_OPERATION.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/CONTENT_PURPOSE_OPERATION.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/CONTENT_PURPOSE_OPERATION.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Tablo Rehberi", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CONTENT_PURPOSE_OPERATION", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/CONTENT_PURPOSE_OPERATION.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Tablo Rehberi</a> / <a href="../tablolar.html#m21">İçerik, Web Sitesi ve Anket</a></nav>
+<h1><code>CONTENT_PURPOSE_OPERATION</code> tablosu</h1>
+<p>İçerik amacına göre izinli işlemler. Apache OFBiz veritabanında, İçerik, Web Sitesi ve Anket modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>CONTENT_PURPOSE_TYPE_ID + CONTENT_OPERATION_ID + ROLE_TYPE_ID + STATUS_ID + PRIVILEGE_ENUM_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>CONTENT_PURPOSE_TYPE_ID</code></td><td>İçerik amacı</td><td>varchar (20)</td></tr>
+<tr><td><code>CONTENT_OPERATION_ID</code></td><td>İçerik işlemi</td><td>varchar (20)</td></tr>
+<tr><td><code>ROLE_TYPE_ID</code></td><td>Rol türü</td><td>varchar (20)</td></tr>
+<tr><td><code>STATUS_ID</code></td><td>Durum kodu</td><td>varchar (20)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>CONTENT_PURPOSE_TYPE_ID</code></td><td><a href="CONTENT_PURPOSE_TYPE.html"><code>CONTENT_PURPOSE_TYPE</code></a></td><td>CONTENT_PURPOSE_TYPE_ID ile eşleşir</td></tr>
+<tr><td><code>CONTENT_OPERATION_ID</code></td><td><a href="CONTENT_OPERATION.html"><code>CONTENT_OPERATION</code></a></td><td>CONTENT_OPERATION_ID ile eşleşir</td></tr>
+<tr><td><code>ROLE_TYPE_ID</code></td><td><a href="ROLE_TYPE.html"><code>ROLE_TYPE</code></a></td><td>ROLE_TYPE_ID ile eşleşir</td></tr>
+<tr><td><code>STATUS_ID</code></td><td><a href="STATUS_ITEM.html"><code>STATUS_ITEM</code></a></td><td>STATUS_ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/moduller/22-icerik.md#content_purpose_operation">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Apache OFBiz kaynak koduna göre hazırlandı (Aralık 2026). Tablolar sürüme ve yüklü eklentilere göre değişir. Resmî OFBiz dokümanı değildir. Apache OFBiz, Apache Software Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/CONTENT_PURPOSE_OPERATION.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

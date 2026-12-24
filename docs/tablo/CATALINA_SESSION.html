@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CATALINA_SESSION tablosu: Web sunucusu oturumları | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz CATALINA_SESSION tablosu: Web sunucusu oturumları. 5 alanın Türkçe açıklaması ve tipi: SESSION_ID, SESSION_SIZE, IS_VALID, MAX_IDLE, LAST_ACCESSED.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/CATALINA_SESSION.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/CATALINA_SESSION.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/CATALINA_SESSION.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Tablo Rehberi", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CATALINA_SESSION", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/CATALINA_SESSION.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Tablo Rehberi</a> / <a href="../tablolar.html#m23">Sistem, Kullanıcı ve Yetki</a></nav>
+<h1><code>CATALINA_SESSION</code> tablosu</h1>
+<p>Web sunucusu oturumları. Apache OFBiz veritabanında, Sistem, Kullanıcı ve Yetki modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>SESSION_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>SESSION_ID</code></td><td>Kaydın kodu (birincil anahtar)</td><td>varchar (60)</td></tr>
+<tr><td><code>SESSION_SIZE</code></td><td>Oturum boyutu</td><td>numeric (20,0)</td></tr>
+<tr><td><code>IS_VALID</code></td><td>Geçerli mi? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>MAX_IDLE</code></td><td>En uzun boşta kalma süresi (sn)</td><td>numeric (20,0)</td></tr>
+<tr><td><code>LAST_ACCESSED</code></td><td>Son erişim zamanı</td><td>numeric (20,0)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/moduller/24-sistem.md#catalina_session">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Apache OFBiz kaynak koduna göre hazırlandı (Aralık 2026). Tablolar sürüme ve yüklü eklentilere göre değişir. Resmî OFBiz dokümanı değildir. Apache OFBiz, Apache Software Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/CATALINA_SESSION.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

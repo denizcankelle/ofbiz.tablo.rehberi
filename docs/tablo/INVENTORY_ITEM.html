@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>INVENTORY_ITEM tablosu: Stok kayıtları: ürün, tesis, parti ve eldeki miktar | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz INVENTORY_ITEM tablosu: Stok kayıtları: ürün, tesis, parti ve eldeki miktar. 23 alanın Türkçe açıklaması ve tipi: INVENTORY_ITEM_ID, INVENTORY_ITEM_TYPE_ID, PRODUCT_ID, PARTY_ID, OWNER_PARTY_ID, STATUS_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/INVENTORY_ITEM.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/INVENTORY_ITEM.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/INVENTORY_ITEM.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Tablo Rehberi", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "INVENTORY_ITEM", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/INVENTORY_ITEM.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Tablo Rehberi</a> / <a href="../tablolar.html#m7">Stok ve Depo</a></nav>
+<h1><code>INVENTORY_ITEM</code> tablosu</h1>
+<p>Stok kayıtları: ürün, tesis, parti ve eldeki miktar. Apache OFBiz veritabanında, Stok ve Depo modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>INVENTORY_ITEM_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>INVENTORY_ITEM_ID</code></td><td>Kaydın kodu (birincil anahtar)</td><td>varchar (20)</td></tr>
+<tr><td><code>INVENTORY_ITEM_TYPE_ID</code></td><td>Stok kaydı türü</td><td>varchar (20)</td></tr>
+<tr><td><code>PRODUCT_ID</code></td><td>Ürün</td><td>varchar (20)</td></tr>
+<tr><td><code>PARTY_ID</code></td><td>Kişi veya kuruluş</td><td>varchar (20)</td></tr>
+<tr><td><code>OWNER_PARTY_ID</code></td><td>Sahibi olan taraf</td><td>varchar (20)</td></tr>
+<tr><td><code>STATUS_ID</code></td><td>Durum kodu</td><td>varchar (20)</td></tr>
+<tr><td><code>DATETIME_RECEIVED</code></td><td>Teslim alma zamanı</td><td>timestamptz</td></tr>
+<tr><td><code>DATETIME_MANUFACTURED</code></td><td>Üretim zamanı</td><td>timestamptz</td></tr>
+<tr><td><code>EXPIRE_DATE</code></td><td>Son kullanma tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>FACILITY_ID</code></td><td>Tesis</td><td>varchar (20)</td></tr>
+<tr><td><code>CONTAINER_ID</code></td><td>Kap</td><td>varchar (20)</td></tr>
+<tr><td><code>LOT_ID</code></td><td>Parti</td><td>varchar (20)</td></tr>
+<tr><td><code>UOM_ID</code></td><td>Ölçü birimi</td><td>varchar (20)</td></tr>
+<tr><td><code>BIN_NUMBER</code></td><td>Göz numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>LOCATION_SEQ_ID</code></td><td>Raf (konum) numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>COMMENTS</code></td><td>Yorum</td><td>varchar (255)</td></tr>
+<tr><td><code>QUANTITY_ON_HAND_TOTAL</code></td><td>Eldeki miktar</td><td>numeric (18,6)</td></tr>
+<tr><td><code>AVAILABLE_TO_PROMISE_TOTAL</code></td><td>Söz verilebilir (kullanılabilir) miktar</td><td>numeric (18,6)</td></tr>
+<tr><td><code>ACCOUNTING_QUANTITY_TOTAL</code></td><td>Muhasebedeki miktar</td><td>numeric (18,6)</td></tr>
+<tr><td><code>SERIAL_NUMBER</code></td><td>Seri numarası</td><td>varchar (255)</td></tr>
+<tr><td><code>UNIT_COST</code></td><td>Birim maliyet</td><td>numeric (18,6)</td></tr>
+<tr><td><code>CURRENCY_UOM_ID</code></td><td>Para birimi</td><td>varchar (20)</td></tr>
+<tr><td><code>FIXED_ASSET_ID</code></td><td>Duran varlık</td><td>varchar (20)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>INVENTORY_ITEM_TYPE_ID</code></td><td><a href="INVENTORY_ITEM_TYPE.html"><code>INVENTORY_ITEM_TYPE</code></a></td><td>INVENTORY_ITEM_TYPE_ID ile eşleşir</td></tr>
+<tr><td><code>PRODUCT_ID</code></td><td><a href="PRODUCT.html"><code>PRODUCT</code></a></td><td>PRODUCT_ID ile eşleşir</td></tr>
+<tr><td><code>PARTY_ID</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>PARTY_ID ile eşleşir</td></tr>
+<tr><td><code>OWNER_PARTY_ID</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>PARTY_ID ile eşleşir</td></tr>
+<tr><td><code>STATUS_ID</code></td><td><a href="STATUS_ITEM.html"><code>STATUS_ITEM</code></a></td><td>STATUS_ID ile eşleşir</td></tr>
+<tr><td><code>FACILITY_ID</code></td><td><a href="FACILITY.html"><code>FACILITY</code></a></td><td>FACILITY_ID ile eşleşir</td></tr>
+<tr><td><code>CONTAINER_ID</code></td><td><a href="CONTAINER.html"><code>CONTAINER</code></a></td><td>CONTAINER_ID ile eşleşir</td></tr>
+<tr><td><code>LOT_ID</code></td><td><a href="LOT.html"><code>LOT</code></a></td><td>LOT_ID ile eşleşir</td></tr>
+<tr><td><code>FACILITY_ID</code></td><td><a href="PRODUCT_FACILITY.html"><code>PRODUCT_FACILITY</code></a></td><td>PRODUCT_ID, FACILITY_ID birlikte eşleşir</td></tr>
+<tr><td><code>LOCATION_SEQ_ID</code></td><td><a href="FACILITY_LOCATION.html"><code>FACILITY_LOCATION</code></a></td><td>FACILITY_ID, LOCATION_SEQ_ID birlikte eşleşir</td></tr>
+<tr><td><code>LOCATION_SEQ_ID</code></td><td><a href="PRODUCT_FACILITY_LOCATION.html"><code>PRODUCT_FACILITY_LOCATION</code></a></td><td>PRODUCT_ID, FACILITY_ID, LOCATION_SEQ_ID birlikte eşleşir</td></tr>
+<tr><td><code>UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>UOM_ID ile eşleşir</td></tr>
+<tr><td><code>CURRENCY_UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>UOM_ID ile eşleşir</td></tr>
+<tr><td><code>FIXED_ASSET_ID</code></td><td><a href="FIXED_ASSET.html"><code>FIXED_ASSET</code></a></td><td>FIXED_ASSET_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="SUBSCRIPTION.html"><code>SUBSCRIPTION</code></a>, <a href="INVENTORY_ITEM_ATTRIBUTE.html"><code>INVENTORY_ITEM_ATTRIBUTE</code></a>, <a href="INVENTORY_ITEM_DETAIL.html"><code>INVENTORY_ITEM_DETAIL</code></a>, <a href="INVENTORY_ITEM_STATUS.html"><code>INVENTORY_ITEM_STATUS</code></a>, <a href="INVENTORY_ITEM_VARIANCE.html"><code>INVENTORY_ITEM_VARIANCE</code></a>, <a href="INVENTORY_ITEM_LABEL_APPL.html"><code>INVENTORY_ITEM_LABEL_APPL</code></a>, <a href="INVENTORY_TRANSFER.html"><code>INVENTORY_TRANSFER</code></a>, <a href="ORDER_ITEM.html"><code>ORDER_ITEM</code></a>, <a href="ORDER_ITEM_SHIP_GRP_INV_RES.html"><code>ORDER_ITEM_SHIP_GRP_INV_RES</code></a>, <a href="SHIPMENT_RECEIPT.html"><code>SHIPMENT_RECEIPT</code></a>, <a href="ITEM_ISSUANCE.html"><code>ITEM_ISSUANCE</code></a>, <a href="PICKLIST_ITEM.html"><code>PICKLIST_ITEM</code></a>, <a href="INVOICE_ITEM.html"><code>INVOICE_ITEM</code></a>, <a href="ACCTG_TRANS.html"><code>ACCTG_TRANS</code></a>, <a href="ACCTG_TRANS_ENTRY.html"><code>ACCTG_TRANS_ENTRY</code></a>, <a href="WORK_EFFORT_INV_RES.html"><code>WORK_EFFORT_INV_RES</code></a>, <a href="WORK_EFFORT_INVENTORY_ASSIGN.html"><code>WORK_EFFORT_INVENTORY_ASSIGN</code></a>, <a href="WORK_EFFORT_INVENTORY_PRODUCED.html"><code>WORK_EFFORT_INVENTORY_PRODUCED</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/moduller/08-stok.md#inventory_item">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Apache OFBiz kaynak koduna göre hazırlandı (Aralık 2026). Tablolar sürüme ve yüklü eklentilere göre değişir. Resmî OFBiz dokümanı değildir. Apache OFBiz, Apache Software Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/INVENTORY_ITEM.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

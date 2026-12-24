@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ORDER_ITEM_PRICE_INFO table: How the line price was calculated | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz table ORDER_ITEM_PRICE_INFO: How the line price was calculated. Descriptions and types of its 8 fields: ORDER_ITEM_PRICE_INFO_ID, ORDER_ID, ORDER_ITEM_SEQ_ID, PRODUCT_PRICE_RULE_ID, PRODUCT_PRICE_ACTION_SEQ_ID, MODIFY_AMOUNT.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/ORDER_ITEM_PRICE_INFO.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/ORDER_ITEM_PRICE_INFO.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/ORDER_ITEM_PRICE_INFO.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Table Guide", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ORDER_ITEM_PRICE_INFO", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/ORDER_ITEM_PRICE_INFO.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Table Guide</a> / <a href="../tablolar.html#m9">Orders</a></nav>
+<h1><code>ORDER_ITEM_PRICE_INFO</code> table</h1>
+<p>How the line price was calculated. Part of the Orders module in the Apache OFBiz database.</p>
+<p>Primary key: <code>ORDER_ITEM_PRICE_INFO_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ORDER_ITEM_PRICE_INFO_ID</code></td><td>Record ID (primary key)</td><td>varchar (20)</td></tr>
+<tr><td><code>ORDER_ID</code></td><td>Order</td><td>varchar (20)</td></tr>
+<tr><td><code>ORDER_ITEM_SEQ_ID</code></td><td>Order line number</td><td>varchar (20)</td></tr>
+<tr><td><code>PRODUCT_PRICE_RULE_ID</code></td><td>Product price rule</td><td>varchar (20)</td></tr>
+<tr><td><code>PRODUCT_PRICE_ACTION_SEQ_ID</code></td><td>Price action number</td><td>varchar (20)</td></tr>
+<tr><td><code>MODIFY_AMOUNT</code></td><td>Modify amount</td><td>numeric (18,3)</td></tr>
+<tr><td><code>DESCRIPTION</code></td><td>Description</td><td>varchar (255)</td></tr>
+<tr><td><code>RATE_CODE</code></td><td>Rate code</td><td>varchar (60)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>ORDER_ID</code></td><td><a href="ORDER_HEADER.html"><code>ORDER_HEADER</code></a></td><td>matches ORDER_ID</td></tr>
+<tr><td><code>ORDER_ITEM_SEQ_ID</code></td><td><a href="ORDER_ITEM.html"><code>ORDER_ITEM</code></a></td><td>ORDER_ID, ORDER_ITEM_SEQ_ID match together</td></tr>
+<tr><td><code>PRODUCT_PRICE_RULE_ID</code></td><td><a href="PRODUCT_PRICE_RULE.html"><code>PRODUCT_PRICE_RULE</code></a></td><td>matches PRODUCT_PRICE_RULE_ID</td></tr>
+<tr><td><code>PRODUCT_PRICE_ACTION_SEQ_ID</code></td><td><a href="PRODUCT_PRICE_ACTION.html"><code>PRODUCT_PRICE_ACTION</code></a></td><td>PRODUCT_PRICE_RULE_ID, PRODUCT_PRICE_ACTION_SEQ_ID match together</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/en/modules/10-siparis.md#order_item_price_info">Open on GitHub</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the Apache OFBiz source code (December 2026). Tables vary by version and installed plugins. Not official OFBiz documentation. Apache OFBiz is a trademark of the Apache Software Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/ORDER_ITEM_PRICE_INFO.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CONTENT table: Content records (pages, documents, images) | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz table CONTENT: Content records (pages, documents, images). Descriptions and types of its 17 fields: CONTENT_ID, CONTENT_TYPE_ID, OWNER_CONTENT_ID, DATA_RESOURCE_ID, DATA_SOURCE_ID, STATUS_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/CONTENT.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/CONTENT.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/CONTENT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Table Guide", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CONTENT", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/CONTENT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Table Guide</a> / <a href="../tablolar.html#m21">Content, Websites and Surveys</a></nav>
+<h1><code>CONTENT</code> table</h1>
+<p>Content records (pages, documents, images). Part of the Content, Websites and Surveys module in the Apache OFBiz database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>CONTENT_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>CONTENT_ID</code></td><td>Record ID (primary key)</td><td>varchar (20)</td></tr>
+<tr><td><code>CONTENT_TYPE_ID</code></td><td>Content type</td><td>varchar (20)</td></tr>
+<tr><td><code>OWNER_CONTENT_ID</code></td><td>Owner content</td><td>varchar (20)</td></tr>
+<tr><td><code>DATA_RESOURCE_ID</code></td><td>Data resource</td><td>varchar (20)</td></tr>
+<tr><td><code>DATA_SOURCE_ID</code></td><td>Data source</td><td>varchar (20)</td></tr>
+<tr><td><code>STATUS_ID</code></td><td>Status code</td><td>varchar (20)</td></tr>
+<tr><td><code>SERVICE_NAME</code></td><td>Service name</td><td>varchar (255)</td></tr>
+<tr><td><code>CUSTOM_METHOD_ID</code></td><td>Custom method</td><td>varchar (20)</td></tr>
+<tr><td><code>CONTENT_NAME</code></td><td>Content name</td><td>varchar (255)</td></tr>
+<tr><td><code>DESCRIPTION</code></td><td>Description</td><td>varchar (255)</td></tr>
+<tr><td><code>LOCALE_STRING</code></td><td>Locale</td><td>varchar (10)</td></tr>
+<tr><td><code>MIME_TYPE_ID</code></td><td>Mime type</td><td>varchar (255)</td></tr>
+<tr><td><code>CHARACTER_SET_ID</code></td><td>Character set</td><td>varchar (60)</td></tr>
+<tr><td><code>CREATED_DATE</code></td><td>Creation date</td><td>timestamptz</td></tr>
+<tr><td><code>CREATED_BY_USER_LOGIN</code></td><td>Created by user</td><td>varchar (255)</td></tr>
+<tr><td><code>LAST_MODIFIED_DATE</code></td><td>Last modified date</td><td>timestamptz</td></tr>
+<tr><td><code>LAST_MODIFIED_BY_USER_LOGIN</code></td><td>Last modified by user</td><td>varchar (255)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>CONTENT_TYPE_ID</code></td><td><a href="CONTENT_TYPE.html"><code>CONTENT_TYPE</code></a></td><td>matches CONTENT_TYPE_ID</td></tr>
+<tr><td><code>DATA_RESOURCE_ID</code></td><td><a href="DATA_RESOURCE.html"><code>DATA_RESOURCE</code></a></td><td>matches DATA_RESOURCE_ID</td></tr>
+<tr><td><code>STATUS_ID</code></td><td><a href="STATUS_ITEM.html"><code>STATUS_ITEM</code></a></td><td>matches STATUS_ID</td></tr>
+<tr><td><code>CUSTOM_METHOD_ID</code></td><td><a href="CUSTOM_METHOD.html"><code>CUSTOM_METHOD</code></a></td><td>matches CUSTOM_METHOD_ID</td></tr>
+<tr><td><code>MIME_TYPE_ID</code></td><td><a href="MIME_TYPE.html"><code>MIME_TYPE</code></a></td><td>matches MIME_TYPE_ID</td></tr>
+<tr><td><code>CHARACTER_SET_ID</code></td><td><a href="CHARACTER_SET.html"><code>CHARACTER_SET</code></a></td><td>matches CHARACTER_SET_ID</td></tr>
+<tr><td><code>CREATED_BY_USER_LOGIN</code></td><td><a href="USER_LOGIN.html"><code>USER_LOGIN</code></a></td><td>matches USER_LOGIN_ID</td></tr>
+<tr><td><code>LAST_MODIFIED_BY_USER_LOGIN</code></td><td><a href="USER_LOGIN.html"><code>USER_LOGIN</code></a></td><td>matches USER_LOGIN_ID</td></tr>
+<tr><td><code>DATA_SOURCE_ID</code></td><td><a href="DATA_SOURCE.html"><code>DATA_SOURCE</code></a></td><td>matches DATA_SOURCE_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="PARTY_CONTENT.html"><code>PARTY_CONTENT</code></a>, <a href="COMM_EVENT_CONTENT_ASSOC.html"><code>COMM_EVENT_CONTENT_ASSOC</code></a>, <a href="AGREEMENT_CONTENT.html"><code>AGREEMENT_CONTENT</code></a>, <a href="PRODUCT_CONTENT.html"><code>PRODUCT_CONTENT</code></a>, <a href="PROD_CONF_ITEM_CONTENT.html"><code>PROD_CONF_ITEM_CONTENT</code></a>, <a href="PRODUCT_CATEGORY_CONTENT.html"><code>PRODUCT_CATEGORY_CONTENT</code></a>, <a href="PRODUCT_PROMO_CONTENT.html"><code>PRODUCT_PROMO_CONTENT</code></a>, <a href="SUBSCRIPTION_RESOURCE.html"><code>SUBSCRIPTION_RESOURCE</code></a>, <a href="FACILITY_CONTENT.html"><code>FACILITY_CONTENT</code></a>, <a href="ORDER_CONTENT.html"><code>ORDER_CONTENT</code></a>, <a href="CUST_REQUEST_CONTENT.html"><code>CUST_REQUEST_CONTENT</code></a>, <a href="INVOICE_CONTENT.html"><code>INVOICE_CONTENT</code></a>, <a href="PAYMENT_CONTENT.html"><code>PAYMENT_CONTENT</code></a>, <a href="WORK_EFFORT_CONTENT.html"><code>WORK_EFFORT_CONTENT</code></a>, <a href="PARTY_RESUME.html"><code>PARTY_RESUME</code></a>, <a href="CONTENT_KEYWORD.html"><code>CONTENT_KEYWORD</code></a>, <a href="CONTENT_ROLE.html"><code>CONTENT_ROLE</code></a>, <a href="CONTENT_ATTRIBUTE.html"><code>CONTENT_ATTRIBUTE</code></a>, <a href="CONTENT_APPROVAL.html"><code>CONTENT_APPROVAL</code></a>, <a href="CONTENT_ASSOC.html"><code>CONTENT_ASSOC</code></a>, <a href="CONTENT_META_DATA.html"><code>CONTENT_META_DATA</code></a>, <a href="CONTENT_PURPOSE.html"><code>CONTENT_PURPOSE</code></a>, <a href="CONTENT_REVISION.html"><code>CONTENT_REVISION</code></a>, <a href="SURVEY_RESPONSE_ANSWER.html"><code>SURVEY_RESPONSE_ANSWER</code></a>, <a href="WEB_SITE_CONTENT.html"><code>WEB_SITE_CONTENT</code></a>, <a href="WEB_SITE_PATH_ALIAS.html"><code>WEB_SITE_PATH_ALIAS</code></a>, <a href="WEB_SITE_PUBLISH_POINT.html"><code>WEB_SITE_PUBLISH_POINT</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/en/modules/22-icerik.md#content">Open on GitHub</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the Apache OFBiz source code (December 2026). Tables vary by version and installed plugins. Not official OFBiz documentation. Apache OFBiz is a trademark of the Apache Software Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/CONTENT.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

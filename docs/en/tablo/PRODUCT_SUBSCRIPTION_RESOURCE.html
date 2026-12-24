@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PRODUCT_SUBSCRIPTION_RESOURCE table: Subscriptions granted with a product | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz table PRODUCT_SUBSCRIPTION_RESOURCE: Subscriptions granted with a product. Descriptions and types of its 17 fields: PRODUCT_ID, SUBSCRIPTION_RESOURCE_ID, FROM_DATE, THRU_DATE, PURCHASE_FROM_DATE, PURCHASE_THRU_DATE.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/PRODUCT_SUBSCRIPTION_RESOURCE.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/PRODUCT_SUBSCRIPTION_RESOURCE.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/PRODUCT_SUBSCRIPTION_RESOURCE.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Table Guide", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PRODUCT_SUBSCRIPTION_RESOURCE", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/PRODUCT_SUBSCRIPTION_RESOURCE.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Table Guide</a> / <a href="../tablolar.html#m6">Stores and Subscriptions</a></nav>
+<h1><code>PRODUCT_SUBSCRIPTION_RESOURCE</code> table</h1>
+<p>Subscriptions granted with a product. Part of the Stores and Subscriptions module in the Apache OFBiz database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>PRODUCT_ID + SUBSCRIPTION_RESOURCE_ID + FROM_DATE</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>PRODUCT_ID</code></td><td>Product</td><td>varchar (20)</td></tr>
+<tr><td><code>SUBSCRIPTION_RESOURCE_ID</code></td><td>Subscription resource</td><td>varchar (20)</td></tr>
+<tr><td><code>FROM_DATE</code></td><td>Start date</td><td>timestamptz</td></tr>
+<tr><td><code>THRU_DATE</code></td><td>End date</td><td>timestamptz</td></tr>
+<tr><td><code>PURCHASE_FROM_DATE</code></td><td>First purchase date</td><td>timestamptz</td></tr>
+<tr><td><code>PURCHASE_THRU_DATE</code></td><td>Last purchase date</td><td>timestamptz</td></tr>
+<tr><td><code>MAX_LIFE_TIME</code></td><td>Max life time</td><td>numeric (20,0)</td></tr>
+<tr><td><code>MAX_LIFE_TIME_UOM_ID</code></td><td>Max life time unit</td><td>varchar (20)</td></tr>
+<tr><td><code>AVAILABLE_TIME</code></td><td>Available time</td><td>numeric (20,0)</td></tr>
+<tr><td><code>AVAILABLE_TIME_UOM_ID</code></td><td>Available time unit</td><td>varchar (20)</td></tr>
+<tr><td><code>USE_COUNT_LIMIT</code></td><td>Use count limit</td><td>numeric (20,0)</td></tr>
+<tr><td><code>USE_TIME</code></td><td>Use time</td><td>numeric (20,0)</td></tr>
+<tr><td><code>USE_TIME_UOM_ID</code></td><td>Unit of the use time</td><td>varchar (20)</td></tr>
+<tr><td><code>USE_ROLE_TYPE_ID</code></td><td>Role of the user</td><td>varchar (20)</td></tr>
+<tr><td><code>AUTOMATIC_EXTEND</code></td><td>Renewed automatically? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>GRACE_PERIOD_ON_EXPIRY</code></td><td>Grace period on expiry</td><td>numeric (20,0)</td></tr>
+<tr><td><code>GRACE_PERIOD_ON_EXPIRY_UOM_ID</code></td><td>Grace period on expiry unit</td><td>varchar (20)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>PRODUCT_ID</code></td><td><a href="PRODUCT.html"><code>PRODUCT</code></a></td><td>matches PRODUCT_ID</td></tr>
+<tr><td><code>SUBSCRIPTION_RESOURCE_ID</code></td><td><a href="SUBSCRIPTION_RESOURCE.html"><code>SUBSCRIPTION_RESOURCE</code></a></td><td>matches SUBSCRIPTION_RESOURCE_ID</td></tr>
+<tr><td><code>USE_ROLE_TYPE_ID</code></td><td><a href="ROLE_TYPE.html"><code>ROLE_TYPE</code></a></td><td>matches ROLE_TYPE_ID</td></tr>
+<tr><td><code>USE_TIME_UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>matches UOM_ID</td></tr>
+<tr><td><code>AVAILABLE_TIME_UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>matches UOM_ID</td></tr>
+<tr><td><code>MAX_LIFE_TIME_UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>matches UOM_ID</td></tr>
+<tr><td><code>GRACE_PERIOD_ON_EXPIRY_UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>matches UOM_ID</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/en/modules/07-magaza.md#product_subscription_resource">Open on GitHub</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the Apache OFBiz source code (December 2026). Tables vary by version and installed plugins. Not official OFBiz documentation. Apache OFBiz is a trademark of the Apache Software Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PRODUCT_SUBSCRIPTION_RESOURCE.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>
