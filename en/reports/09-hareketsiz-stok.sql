@@ -1,0 +1,12 @@
+-- Products in stock with no issue to an order for 180 days
+SELECT p.PRODUCT_ID, p.INTERNAL_NAME, s.on_hand, c.last_issue
+FROM PRODUCT p
+JOIN (SELECT PRODUCT_ID, SUM(QUANTITY_ON_HAND_TOTAL) AS on_hand FROM INVENTORY_ITEM GROUP BY PRODUCT_ID) s ON s.PRODUCT_ID = p.PRODUCT_ID
+LEFT JOIN (SELECT it.PRODUCT_ID, MAX(CAST(iss.ISSUED_DATE_TIME AS DATE)) AS last_issue
+           FROM ITEM_ISSUANCE iss
+           JOIN INVENTORY_ITEM it ON it.INVENTORY_ITEM_ID = iss.INVENTORY_ITEM_ID
+           WHERE iss.ORDER_ID IS NOT NULL
+           GROUP BY it.PRODUCT_ID) c ON c.PRODUCT_ID = p.PRODUCT_ID
+WHERE s.on_hand > 0
+  AND (c.last_issue IS NULL OR c.last_issue < DATE '2026-12-31' - 180)
+ORDER BY 3 DESC, 1;

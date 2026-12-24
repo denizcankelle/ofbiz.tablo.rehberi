@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SHIPMENT table: Shipments (outgoing, incoming, transfer) | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz table SHIPMENT: Shipments (outgoing, incoming, transfer). Descriptions and types of its 27 fields: SHIPMENT_ID, SHIPMENT_TYPE_ID, STATUS_ID, PRIMARY_ORDER_ID, PRIMARY_RETURN_ID, PRIMARY_SHIP_GROUP_SEQ_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/SHIPMENT.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/SHIPMENT.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/SHIPMENT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Table Guide", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "SHIPMENT", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/SHIPMENT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Table Guide</a> / <a href="../tablolar.html#m12">Shipping and Receiving</a></nav>
+<h1><code>SHIPMENT</code> table</h1>
+<p>Shipments (outgoing, incoming, transfer). Part of the Shipping and Receiving module in the Apache OFBiz database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>SHIPMENT_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>SHIPMENT_ID</code></td><td>Record ID (primary key)</td><td>varchar (20)</td></tr>
+<tr><td><code>SHIPMENT_TYPE_ID</code></td><td>Shipment type</td><td>varchar (20)</td></tr>
+<tr><td><code>STATUS_ID</code></td><td>Status code</td><td>varchar (20)</td></tr>
+<tr><td><code>PRIMARY_ORDER_ID</code></td><td>Primary order</td><td>varchar (20)</td></tr>
+<tr><td><code>PRIMARY_RETURN_ID</code></td><td>Primary return</td><td>varchar (20)</td></tr>
+<tr><td><code>PRIMARY_SHIP_GROUP_SEQ_ID</code></td><td>Primary ship group</td><td>varchar (20)</td></tr>
+<tr><td><code>PICKLIST_BIN_ID</code></td><td>Picklist bin</td><td>varchar (20)</td></tr>
+<tr><td><code>ESTIMATED_READY_DATE</code></td><td>Estimated ready date</td><td>timestamptz</td></tr>
+<tr><td><code>ESTIMATED_SHIP_DATE</code></td><td>Estimated ship date</td><td>timestamptz</td></tr>
+<tr><td><code>ESTIMATED_ARRIVAL_DATE</code></td><td>Estimated arrival date</td><td>timestamptz</td></tr>
+<tr><td><code>LATEST_CANCEL_DATE</code></td><td>Latest cancel date</td><td>timestamptz</td></tr>
+<tr><td><code>ESTIMATED_SHIP_COST</code></td><td>Estimated shipping cost</td><td>numeric (18,2)</td></tr>
+<tr><td><code>CURRENCY_UOM_ID</code></td><td>Currency</td><td>varchar (20)</td></tr>
+<tr><td><code>HANDLING_INSTRUCTIONS</code></td><td>Handling instructions</td><td>varchar (255)</td></tr>
+<tr><td><code>ORIGIN_FACILITY_ID</code></td><td>Origin facility</td><td>varchar (20)</td></tr>
+<tr><td><code>DESTINATION_FACILITY_ID</code></td><td>Destination facility</td><td>varchar (20)</td></tr>
+<tr><td><code>ORIGIN_CONTACT_MECH_ID</code></td><td>Origin address</td><td>varchar (20)</td></tr>
+<tr><td><code>ORIGIN_TELECOM_NUMBER_ID</code></td><td>Origin phone</td><td>varchar (20)</td></tr>
+<tr><td><code>DESTINATION_CONTACT_MECH_ID</code></td><td>Destination address</td><td>varchar (20)</td></tr>
+<tr><td><code>DESTINATION_TELECOM_NUMBER_ID</code></td><td>Destination phone</td><td>varchar (20)</td></tr>
+<tr><td><code>PARTY_ID_TO</code></td><td>Second party of the relationship</td><td>varchar (20)</td></tr>
+<tr><td><code>PARTY_ID_FROM</code></td><td>First party of the relationship</td><td>varchar (20)</td></tr>
+<tr><td><code>ADDITIONAL_SHIPPING_CHARGE</code></td><td>Additional shipping charge</td><td>numeric (18,2)</td></tr>
+<tr><td><code>CREATED_DATE</code></td><td>Creation date</td><td>timestamptz</td></tr>
+<tr><td><code>CREATED_BY_USER_LOGIN</code></td><td>Created by user</td><td>varchar (255)</td></tr>
+<tr><td><code>LAST_MODIFIED_DATE</code></td><td>Last modified date</td><td>timestamptz</td></tr>
+<tr><td><code>LAST_MODIFIED_BY_USER_LOGIN</code></td><td>Last modified by user</td><td>varchar (255)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>SHIPMENT_TYPE_ID</code></td><td><a href="SHIPMENT_TYPE.html"><code>SHIPMENT_TYPE</code></a></td><td>matches SHIPMENT_TYPE_ID</td></tr>
+<tr><td><code>STATUS_ID</code></td><td><a href="STATUS_ITEM.html"><code>STATUS_ITEM</code></a></td><td>matches STATUS_ID</td></tr>
+<tr><td><code>CURRENCY_UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>matches UOM_ID</td></tr>
+<tr><td><code>ORIGIN_FACILITY_ID</code></td><td><a href="FACILITY.html"><code>FACILITY</code></a></td><td>matches FACILITY_ID</td></tr>
+<tr><td><code>DESTINATION_FACILITY_ID</code></td><td><a href="FACILITY.html"><code>FACILITY</code></a></td><td>matches FACILITY_ID</td></tr>
+<tr><td><code>ORIGIN_CONTACT_MECH_ID</code></td><td><a href="CONTACT_MECH.html"><code>CONTACT_MECH</code></a></td><td>matches CONTACT_MECH_ID</td></tr>
+<tr><td><code>DESTINATION_CONTACT_MECH_ID</code></td><td><a href="CONTACT_MECH.html"><code>CONTACT_MECH</code></a></td><td>matches CONTACT_MECH_ID</td></tr>
+<tr><td><code>ORIGIN_CONTACT_MECH_ID</code></td><td><a href="POSTAL_ADDRESS.html"><code>POSTAL_ADDRESS</code></a></td><td>matches CONTACT_MECH_ID</td></tr>
+<tr><td><code>ORIGIN_TELECOM_NUMBER_ID</code></td><td><a href="TELECOM_NUMBER.html"><code>TELECOM_NUMBER</code></a></td><td>matches CONTACT_MECH_ID</td></tr>
+<tr><td><code>DESTINATION_CONTACT_MECH_ID</code></td><td><a href="POSTAL_ADDRESS.html"><code>POSTAL_ADDRESS</code></a></td><td>matches CONTACT_MECH_ID</td></tr>
+<tr><td><code>DESTINATION_TELECOM_NUMBER_ID</code></td><td><a href="TELECOM_NUMBER.html"><code>TELECOM_NUMBER</code></a></td><td>matches CONTACT_MECH_ID</td></tr>
+<tr><td><code>PRIMARY_ORDER_ID</code></td><td><a href="ORDER_HEADER.html"><code>ORDER_HEADER</code></a></td><td>matches ORDER_ID</td></tr>
+<tr><td><code>PRIMARY_RETURN_ID</code></td><td><a href="RETURN_HEADER.html"><code>RETURN_HEADER</code></a></td><td>matches RETURN_ID</td></tr>
+<tr><td><code>PICKLIST_BIN_ID</code></td><td><a href="PICKLIST_BIN.html"><code>PICKLIST_BIN</code></a></td><td>matches PICKLIST_BIN_ID</td></tr>
+<tr><td><code>PRIMARY_SHIP_GROUP_SEQ_ID</code></td><td><a href="ORDER_ITEM_SHIP_GROUP.html"><code>ORDER_ITEM_SHIP_GROUP</code></a></td><td>PRIMARY_ORDER_ID, PRIMARY_SHIP_GROUP_SEQ_ID match together</td></tr>
+<tr><td><code>PARTY_ID_TO</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>matches PARTY_ID</td></tr>
+<tr><td><code>PARTY_ID_TO</code></td><td><a href="PERSON.html"><code>PERSON</code></a></td><td>matches PARTY_ID</td></tr>
+<tr><td><code>PARTY_ID_TO</code></td><td><a href="PARTY_GROUP.html"><code>PARTY_GROUP</code></a></td><td>matches PARTY_ID</td></tr>
+<tr><td><code>PARTY_ID_FROM</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>matches PARTY_ID</td></tr>
+<tr><td><code>PARTY_ID_FROM</code></td><td><a href="PERSON.html"><code>PERSON</code></a></td><td>matches PARTY_ID</td></tr>
+<tr><td><code>PARTY_ID_FROM</code></td><td><a href="PARTY_GROUP.html"><code>PARTY_GROUP</code></a></td><td>matches PARTY_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="ORDER_SHIPMENT.html"><code>ORDER_SHIPMENT</code></a>, <a href="RETURN_ITEM_SHIPMENT.html"><code>RETURN_ITEM_SHIPMENT</code></a>, <a href="SHIPMENT_STATUS.html"><code>SHIPMENT_STATUS</code></a>, <a href="SHIPMENT_ATTRIBUTE.html"><code>SHIPMENT_ATTRIBUTE</code></a>, <a href="SHIPMENT_ITEM.html"><code>SHIPMENT_ITEM</code></a>, <a href="SHIPMENT_ITEM_BILLING.html"><code>SHIPMENT_ITEM_BILLING</code></a>, <a href="SHIPMENT_ITEM_FEATURE.html"><code>SHIPMENT_ITEM_FEATURE</code></a>, <a href="SHIPMENT_RECEIPT.html"><code>SHIPMENT_RECEIPT</code></a>, <a href="SHIPMENT_PACKAGE.html"><code>SHIPMENT_PACKAGE</code></a>, <a href="SHIPMENT_PACKAGE_CONTENT.html"><code>SHIPMENT_PACKAGE_CONTENT</code></a>, <a href="SHIPMENT_PACKAGE_ROUTE_SEG.html"><code>SHIPMENT_PACKAGE_ROUTE_SEG</code></a>, <a href="SHIPMENT_ROUTE_SEGMENT.html"><code>SHIPMENT_ROUTE_SEGMENT</code></a>, <a href="SHIPMENT_CONTACT_MECH.html"><code>SHIPMENT_CONTACT_MECH</code></a>, <a href="ITEM_ISSUANCE.html"><code>ITEM_ISSUANCE</code></a>, <a href="ACCTG_TRANS.html"><code>ACCTG_TRANS</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/en/modules/13-sevkiyat.md#shipment">Open on GitHub</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the Apache OFBiz source code (December 2026). Tables vary by version and installed plugins. Not official OFBiz documentation. Apache OFBiz is a trademark of the Apache Software Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/SHIPMENT.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

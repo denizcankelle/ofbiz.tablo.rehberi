@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FIXED_ASSET tablosu: Duran varlıklar, makineler, araçlar | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz FIXED_ASSET tablosu: Duran varlıklar, makineler, araçlar. 22 alanın Türkçe açıklaması ve tipi: FIXED_ASSET_ID, FIXED_ASSET_TYPE_ID, PARENT_FIXED_ASSET_ID, INSTANCE_OF_PRODUCT_ID, PARTY_ID, ROLE_TYPE_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/FIXED_ASSET.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/FIXED_ASSET.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/FIXED_ASSET.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Tablo Rehberi", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FIXED_ASSET", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/FIXED_ASSET.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Tablo Rehberi</a> / <a href="../tablolar.html#m16">Duran Varlık</a></nav>
+<h1><code>FIXED_ASSET</code> tablosu</h1>
+<p>Duran varlıklar, makineler, araçlar. Apache OFBiz veritabanında, Duran Varlık modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>FIXED_ASSET_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>FIXED_ASSET_ID</code></td><td>Kaydın kodu (birincil anahtar)</td><td>varchar (20)</td></tr>
+<tr><td><code>FIXED_ASSET_TYPE_ID</code></td><td>Duran varlık türü</td><td>varchar (20)</td></tr>
+<tr><td><code>PARENT_FIXED_ASSET_ID</code></td><td>Üst duran varlık</td><td>varchar (20)</td></tr>
+<tr><td><code>INSTANCE_OF_PRODUCT_ID</code></td><td>Ürün karşılığı</td><td>varchar (20)</td></tr>
+<tr><td><code>PARTY_ID</code></td><td>Kişi veya kuruluş</td><td>varchar (20)</td></tr>
+<tr><td><code>ROLE_TYPE_ID</code></td><td>Rol türü</td><td>varchar (20)</td></tr>
+<tr><td><code>FIXED_ASSET_NAME</code></td><td>Duran varlık adı</td><td>varchar (100)</td></tr>
+<tr><td><code>ACQUIRE_ORDER_ID</code></td><td>Satınalma siparişi</td><td>varchar (20)</td></tr>
+<tr><td><code>DATE_ACQUIRED</code></td><td>Alış tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>DATE_LAST_SERVICED</code></td><td>Son bakım tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>DATE_NEXT_SERVICE</code></td><td>Sonraki bakım tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>EXPECTED_END_OF_LIFE</code></td><td>Beklenen ömür bitişi</td><td>date</td></tr>
+<tr><td><code>ACTUAL_END_OF_LIFE</code></td><td>Gerçek ömür bitişi</td><td>date</td></tr>
+<tr><td><code>PRODUCTION_CAPACITY</code></td><td>Üretim kapasitesi</td><td>numeric (18,6)</td></tr>
+<tr><td><code>UOM_ID</code></td><td>Ölçü birimi</td><td>varchar (20)</td></tr>
+<tr><td><code>CALENDAR_ID</code></td><td>Üretim takvimi</td><td>varchar (20)</td></tr>
+<tr><td><code>SERIAL_NUMBER</code></td><td>Seri numarası</td><td>varchar (255)</td></tr>
+<tr><td><code>LOCATED_AT_FACILITY_ID</code></td><td>Bulunduğu tesis</td><td>varchar (20)</td></tr>
+<tr><td><code>SALVAGE_VALUE</code></td><td>Hurda değeri</td><td>numeric (18,2)</td></tr>
+<tr><td><code>DEPRECIATION</code></td><td>Birikmiş amortisman</td><td>numeric (18,2)</td></tr>
+<tr><td><code>PURCHASE_COST</code></td><td>Alış maliyeti</td><td>numeric (18,2)</td></tr>
+<tr><td><code>PURCHASE_COST_UOM_ID</code></td><td>Alış maliyetinin para birimi</td><td>varchar (20)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>FIXED_ASSET_TYPE_ID</code></td><td><a href="FIXED_ASSET_TYPE.html"><code>FIXED_ASSET_TYPE</code></a></td><td>FIXED_ASSET_TYPE_ID ile eşleşir</td></tr>
+<tr><td><code>INSTANCE_OF_PRODUCT_ID</code></td><td><a href="PRODUCT.html"><code>PRODUCT</code></a></td><td>PRODUCT_ID ile eşleşir</td></tr>
+<tr><td><code>PARTY_ID</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>PARTY_ID ile eşleşir</td></tr>
+<tr><td><code>ROLE_TYPE_ID</code></td><td><a href="ROLE_TYPE.html"><code>ROLE_TYPE</code></a></td><td>ROLE_TYPE_ID ile eşleşir</td></tr>
+<tr><td><code>ROLE_TYPE_ID</code></td><td><a href="PARTY_ROLE.html"><code>PARTY_ROLE</code></a></td><td>PARTY_ID, ROLE_TYPE_ID birlikte eşleşir</td></tr>
+<tr><td><code>ACQUIRE_ORDER_ID</code></td><td><a href="ORDER_HEADER.html"><code>ORDER_HEADER</code></a></td><td>ORDER_ID ile eşleşir</td></tr>
+<tr><td><code>UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>UOM_ID ile eşleşir</td></tr>
+<tr><td><code>CALENDAR_ID</code></td><td><a href="TECH_DATA_CALENDAR.html"><code>TECH_DATA_CALENDAR</code></a></td><td>CALENDAR_ID ile eşleşir</td></tr>
+<tr><td><code>LOCATED_AT_FACILITY_ID</code></td><td><a href="FACILITY.html"><code>FACILITY</code></a></td><td>FACILITY_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="INVENTORY_ITEM.html"><code>INVENTORY_ITEM</code></a>, <a href="REQUIREMENT.html"><code>REQUIREMENT</code></a>, <a href="DELIVERY.html"><code>DELIVERY</code></a>, <a href="ACCTG_TRANS.html"><code>ACCTG_TRANS</code></a>, <a href="FIXED_ASSET_ATTRIBUTE.html"><code>FIXED_ASSET_ATTRIBUTE</code></a>, <a href="FIXED_ASSET_DEP_METHOD.html"><code>FIXED_ASSET_DEP_METHOD</code></a>, <a href="FIXED_ASSET_GEO_POINT.html"><code>FIXED_ASSET_GEO_POINT</code></a>, <a href="FIXED_ASSET_IDENT.html"><code>FIXED_ASSET_IDENT</code></a>, <a href="FIXED_ASSET_MAINT.html"><code>FIXED_ASSET_MAINT</code></a>, <a href="FIXED_ASSET_MAINT_ORDER.html"><code>FIXED_ASSET_MAINT_ORDER</code></a>, <a href="FIXED_ASSET_PRODUCT.html"><code>FIXED_ASSET_PRODUCT</code></a>, <a href="FIXED_ASSET_TYPE_GL_ACCOUNT.html"><code>FIXED_ASSET_TYPE_GL_ACCOUNT</code></a>, <a href="FIXED_ASSET_REGISTRATION.html"><code>FIXED_ASSET_REGISTRATION</code></a>, <a href="FIXED_ASSET_STD_COST.html"><code>FIXED_ASSET_STD_COST</code></a>, <a href="PARTY_FIXED_ASSET_ASSIGNMENT.html"><code>PARTY_FIXED_ASSET_ASSIGNMENT</code></a>, <a href="ACCOMMODATION_MAP.html"><code>ACCOMMODATION_MAP</code></a>, <a href="ACCOMMODATION_SPOT.html"><code>ACCOMMODATION_SPOT</code></a>, <a href="COST_COMPONENT.html"><code>COST_COMPONENT</code></a>, <a href="WORK_EFFORT.html"><code>WORK_EFFORT</code></a>, <a href="WORK_EFFORT_FIXED_ASSET_ASSIGN.html"><code>WORK_EFFORT_FIXED_ASSET_ASSIGN</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/moduller/17-varlik.md#fixed_asset">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Apache OFBiz kaynak koduna göre hazırlandı (Aralık 2026). Tablolar sürüme ve yüklü eklentilere göre değişir. Resmî OFBiz dokümanı değildir. Apache OFBiz, Apache Software Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/FIXED_ASSET.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

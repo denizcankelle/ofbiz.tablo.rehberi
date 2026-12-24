@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SHIPMENT_ROUTE_SEGMENT table: Route segments of a shipment | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz table SHIPMENT_ROUTE_SEGMENT: Route segments of a shipment. Descriptions and types of its 26 fields: SHIPMENT_ID, SHIPMENT_ROUTE_SEGMENT_ID, DELIVERY_ID, ORIGIN_FACILITY_ID, DEST_FACILITY_ID, ORIGIN_CONTACT_MECH_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/SHIPMENT_ROUTE_SEGMENT.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/SHIPMENT_ROUTE_SEGMENT.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/SHIPMENT_ROUTE_SEGMENT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Table Guide", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "SHIPMENT_ROUTE_SEGMENT", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/SHIPMENT_ROUTE_SEGMENT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Table Guide</a> / <a href="../tablolar.html#m12">Shipping and Receiving</a></nav>
+<h1><code>SHIPMENT_ROUTE_SEGMENT</code> table</h1>
+<p>Route segments of a shipment. Part of the Shipping and Receiving module in the Apache OFBiz database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>SHIPMENT_ID + SHIPMENT_ROUTE_SEGMENT_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>SHIPMENT_ID</code></td><td>Shipment</td><td>varchar (20)</td></tr>
+<tr><td><code>SHIPMENT_ROUTE_SEGMENT_ID</code></td><td>Route segment number</td><td>varchar (20)</td></tr>
+<tr><td><code>DELIVERY_ID</code></td><td>Delivery</td><td>varchar (20)</td></tr>
+<tr><td><code>ORIGIN_FACILITY_ID</code></td><td>Origin facility</td><td>varchar (20)</td></tr>
+<tr><td><code>DEST_FACILITY_ID</code></td><td>Destination facility</td><td>varchar (20)</td></tr>
+<tr><td><code>ORIGIN_CONTACT_MECH_ID</code></td><td>Origin address</td><td>varchar (20)</td></tr>
+<tr><td><code>ORIGIN_TELECOM_NUMBER_ID</code></td><td>Origin phone</td><td>varchar (20)</td></tr>
+<tr><td><code>DEST_CONTACT_MECH_ID</code></td><td>Destination address</td><td>varchar (20)</td></tr>
+<tr><td><code>DEST_TELECOM_NUMBER_ID</code></td><td>Destination phone</td><td>varchar (20)</td></tr>
+<tr><td><code>CARRIER_PARTY_ID</code></td><td>Carrier</td><td>varchar (20)</td></tr>
+<tr><td><code>SHIPMENT_METHOD_TYPE_ID</code></td><td>Shipment method type</td><td>varchar (20)</td></tr>
+<tr><td><code>CARRIER_SERVICE_STATUS_ID</code></td><td>Carrier service status</td><td>varchar (20)</td></tr>
+<tr><td><code>BILLING_WEIGHT</code></td><td>Billing weight</td><td>numeric (18,6)</td></tr>
+<tr><td><code>BILLING_WEIGHT_UOM_ID</code></td><td>Billing weight unit</td><td>varchar (20)</td></tr>
+<tr><td><code>ACTUAL_TRANSPORT_COST</code></td><td>Actual transport cost</td><td>numeric (18,2)</td></tr>
+<tr><td><code>ACTUAL_SERVICE_COST</code></td><td>Actual service cost</td><td>numeric (18,2)</td></tr>
+<tr><td><code>ACTUAL_OTHER_COST</code></td><td>Actual other cost</td><td>numeric (18,2)</td></tr>
+<tr><td><code>ACTUAL_COST</code></td><td>Actual cost</td><td>numeric (18,2)</td></tr>
+<tr><td><code>CURRENCY_UOM_ID</code></td><td>Currency</td><td>varchar (20)</td></tr>
+<tr><td><code>ACTUAL_START_DATE</code></td><td>Actual start date</td><td>timestamptz</td></tr>
+<tr><td><code>ACTUAL_ARRIVAL_DATE</code></td><td>Actual arrival date</td><td>timestamptz</td></tr>
+<tr><td><code>ESTIMATED_START_DATE</code></td><td>Estimated start date</td><td>timestamptz</td></tr>
+<tr><td><code>ESTIMATED_ARRIVAL_DATE</code></td><td>Estimated arrival date</td><td>timestamptz</td></tr>
+<tr><td><code>TRACKING_ID_NUMBER</code></td><td>Tracking number</td><td>varchar (60)</td></tr>
+<tr><td><code>UPDATED_BY_USER_LOGIN_ID</code></td><td>Updated by user</td><td>varchar (255)</td></tr>
+<tr><td><code>LAST_UPDATED_DATE</code></td><td>Last updated date</td><td>timestamptz</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>SHIPMENT_ID</code></td><td><a href="SHIPMENT.html"><code>SHIPMENT</code></a></td><td>matches SHIPMENT_ID</td></tr>
+<tr><td><code>DELIVERY_ID</code></td><td><a href="DELIVERY.html"><code>DELIVERY</code></a></td><td>matches DELIVERY_ID</td></tr>
+<tr><td><code>CARRIER_PARTY_ID</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>matches PARTY_ID</td></tr>
+<tr><td><code>CARRIER_PARTY_ID</code></td><td><a href="PERSON.html"><code>PERSON</code></a></td><td>matches PARTY_ID</td></tr>
+<tr><td><code>CARRIER_PARTY_ID</code></td><td><a href="PARTY_GROUP.html"><code>PARTY_GROUP</code></a></td><td>matches PARTY_ID</td></tr>
+<tr><td><code>SHIPMENT_METHOD_TYPE_ID</code></td><td><a href="SHIPMENT_METHOD_TYPE.html"><code>SHIPMENT_METHOD_TYPE</code></a></td><td>matches SHIPMENT_METHOD_TYPE_ID</td></tr>
+<tr><td><code>ORIGIN_FACILITY_ID</code></td><td><a href="FACILITY.html"><code>FACILITY</code></a></td><td>matches FACILITY_ID</td></tr>
+<tr><td><code>DEST_FACILITY_ID</code></td><td><a href="FACILITY.html"><code>FACILITY</code></a></td><td>matches FACILITY_ID</td></tr>
+<tr><td><code>ORIGIN_CONTACT_MECH_ID</code></td><td><a href="CONTACT_MECH.html"><code>CONTACT_MECH</code></a></td><td>matches CONTACT_MECH_ID</td></tr>
+<tr><td><code>DEST_CONTACT_MECH_ID</code></td><td><a href="CONTACT_MECH.html"><code>CONTACT_MECH</code></a></td><td>matches CONTACT_MECH_ID</td></tr>
+<tr><td><code>ORIGIN_CONTACT_MECH_ID</code></td><td><a href="POSTAL_ADDRESS.html"><code>POSTAL_ADDRESS</code></a></td><td>matches CONTACT_MECH_ID</td></tr>
+<tr><td><code>ORIGIN_TELECOM_NUMBER_ID</code></td><td><a href="TELECOM_NUMBER.html"><code>TELECOM_NUMBER</code></a></td><td>matches CONTACT_MECH_ID</td></tr>
+<tr><td><code>DEST_CONTACT_MECH_ID</code></td><td><a href="POSTAL_ADDRESS.html"><code>POSTAL_ADDRESS</code></a></td><td>matches CONTACT_MECH_ID</td></tr>
+<tr><td><code>DEST_TELECOM_NUMBER_ID</code></td><td><a href="TELECOM_NUMBER.html"><code>TELECOM_NUMBER</code></a></td><td>matches CONTACT_MECH_ID</td></tr>
+<tr><td><code>CARRIER_SERVICE_STATUS_ID</code></td><td><a href="STATUS_ITEM.html"><code>STATUS_ITEM</code></a></td><td>matches STATUS_ID</td></tr>
+<tr><td><code>CURRENCY_UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>matches UOM_ID</td></tr>
+<tr><td><code>BILLING_WEIGHT_UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>matches UOM_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="SHIPMENT_PACKAGE_ROUTE_SEG.html"><code>SHIPMENT_PACKAGE_ROUTE_SEG</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/en/modules/13-sevkiyat.md#shipment_route_segment">Open on GitHub</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the Apache OFBiz source code (December 2026). Tables vary by version and installed plugins. Not official OFBiz documentation. Apache OFBiz is a trademark of the Apache Software Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/SHIPMENT_ROUTE_SEGMENT.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

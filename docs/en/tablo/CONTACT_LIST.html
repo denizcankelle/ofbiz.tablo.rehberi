@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CONTACT_LIST table: Contact lists | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz table CONTACT_LIST: Contact lists. Descriptions and types of its 11 fields: CONTACT_LIST_ID, CONTACT_LIST_TYPE_ID, CONTACT_MECH_TYPE_ID, MARKETING_CAMPAIGN_ID, CONTACT_LIST_NAME, DESCRIPTION.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/CONTACT_LIST.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/CONTACT_LIST.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/CONTACT_LIST.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Table Guide", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CONTACT_LIST", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/CONTACT_LIST.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Table Guide</a> / <a href="../tablolar.html#m20">Marketing and Sales Opportunities</a></nav>
+<h1><code>CONTACT_LIST</code> table</h1>
+<p>Contact lists. Part of the Marketing and Sales Opportunities module in the Apache OFBiz database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>CONTACT_LIST_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>CONTACT_LIST_ID</code></td><td>Record ID (primary key)</td><td>varchar (20)</td></tr>
+<tr><td><code>CONTACT_LIST_TYPE_ID</code></td><td>Contact list type</td><td>varchar (20)</td></tr>
+<tr><td><code>CONTACT_MECH_TYPE_ID</code></td><td>Contact detail type</td><td>varchar (20)</td></tr>
+<tr><td><code>MARKETING_CAMPAIGN_ID</code></td><td>Marketing campaign</td><td>varchar (20)</td></tr>
+<tr><td><code>CONTACT_LIST_NAME</code></td><td>List name</td><td>varchar (100)</td></tr>
+<tr><td><code>DESCRIPTION</code></td><td>Description</td><td>varchar (255)</td></tr>
+<tr><td><code>COMMENTS</code></td><td>Comments</td><td>varchar (255)</td></tr>
+<tr><td><code>IS_PUBLIC</code></td><td>Public? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>OWNER_PARTY_ID</code></td><td>Owner</td><td>varchar (20)</td></tr>
+<tr><td><code>CREATED_BY_USER_LOGIN</code></td><td>Created by user</td><td>varchar (255)</td></tr>
+<tr><td><code>LAST_MODIFIED_BY_USER_LOGIN</code></td><td>Last modified by user</td><td>varchar (255)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>MARKETING_CAMPAIGN_ID</code></td><td><a href="MARKETING_CAMPAIGN.html"><code>MARKETING_CAMPAIGN</code></a></td><td>matches MARKETING_CAMPAIGN_ID</td></tr>
+<tr><td><code>CONTACT_LIST_TYPE_ID</code></td><td><a href="CONTACT_LIST_TYPE.html"><code>CONTACT_LIST_TYPE</code></a></td><td>matches CONTACT_LIST_TYPE_ID</td></tr>
+<tr><td><code>CONTACT_MECH_TYPE_ID</code></td><td><a href="CONTACT_MECH_TYPE.html"><code>CONTACT_MECH_TYPE</code></a></td><td>matches CONTACT_MECH_TYPE_ID</td></tr>
+<tr><td><code>CREATED_BY_USER_LOGIN</code></td><td><a href="USER_LOGIN.html"><code>USER_LOGIN</code></a></td><td>matches USER_LOGIN_ID</td></tr>
+<tr><td><code>LAST_MODIFIED_BY_USER_LOGIN</code></td><td><a href="USER_LOGIN.html"><code>USER_LOGIN</code></a></td><td>matches USER_LOGIN_ID</td></tr>
+<tr><td><code>OWNER_PARTY_ID</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>matches PARTY_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="COMMUNICATION_EVENT.html"><code>COMMUNICATION_EVENT</code></a>, <a href="CONTACT_LIST_PARTY.html"><code>CONTACT_LIST_PARTY</code></a>, <a href="CONTACT_LIST_COMM_STATUS.html"><code>CONTACT_LIST_COMM_STATUS</code></a>, <a href="WEB_SITE_CONTACT_LIST.html"><code>WEB_SITE_CONTACT_LIST</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/en/modules/21-pazarlama.md#contact_list">Open on GitHub</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the Apache OFBiz source code (December 2026). Tables vary by version and installed plugins. Not official OFBiz documentation. Apache OFBiz is a trademark of the Apache Software Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/CONTACT_LIST.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SEGMENT_GROUP tablosu: Müşteri segmentleri | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz SEGMENT_GROUP tablosu: Müşteri segmentleri. 4 alanın Türkçe açıklaması ve tipi: SEGMENT_GROUP_ID, SEGMENT_GROUP_TYPE_ID, DESCRIPTION, PRODUCT_STORE_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/SEGMENT_GROUP.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/SEGMENT_GROUP.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/SEGMENT_GROUP.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Tablo Rehberi", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "SEGMENT_GROUP", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/SEGMENT_GROUP.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Tablo Rehberi</a> / <a href="../tablolar.html#m20">Pazarlama ve Satış Fırsatı</a></nav>
+<h1><code>SEGMENT_GROUP</code> tablosu</h1>
+<p>Müşteri segmentleri. Apache OFBiz veritabanında, Pazarlama ve Satış Fırsatı modülünde yer alır.</p>
+<p>Birincil anahtar: <code>SEGMENT_GROUP_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>SEGMENT_GROUP_ID</code></td><td>Kaydın kodu (birincil anahtar)</td><td>varchar (20)</td></tr>
+<tr><td><code>SEGMENT_GROUP_TYPE_ID</code></td><td>Müşteri segmenti türü</td><td>varchar (20)</td></tr>
+<tr><td><code>DESCRIPTION</code></td><td>Açıklama</td><td>varchar (255)</td></tr>
+<tr><td><code>PRODUCT_STORE_ID</code></td><td>Mağaza</td><td>varchar (20)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>SEGMENT_GROUP_TYPE_ID</code></td><td><a href="SEGMENT_GROUP_TYPE.html"><code>SEGMENT_GROUP_TYPE</code></a></td><td>SEGMENT_GROUP_TYPE_ID ile eşleşir</td></tr>
+<tr><td><code>PRODUCT_STORE_ID</code></td><td><a href="PRODUCT_STORE.html"><code>PRODUCT_STORE</code></a></td><td>PRODUCT_STORE_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="SEGMENT_GROUP_ROLE.html"><code>SEGMENT_GROUP_ROLE</code></a>, <a href="SEGMENT_GROUP_CLASSIFICATION.html"><code>SEGMENT_GROUP_CLASSIFICATION</code></a>, <a href="SEGMENT_GROUP_GEO.html"><code>SEGMENT_GROUP_GEO</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/moduller/21-pazarlama.md#segment_group">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Apache OFBiz kaynak koduna göre hazırlandı (Aralık 2026). Tablolar sürüme ve yüklü eklentilere göre değişir. Resmî OFBiz dokümanı değildir. Apache OFBiz, Apache Software Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/SEGMENT_GROUP.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

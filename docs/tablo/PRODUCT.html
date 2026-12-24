@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PRODUCT tablosu: Ürün ve hizmetler | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz PRODUCT tablosu: Ürün ve hizmetler. 63 alanın Türkçe açıklaması ve tipi: PRODUCT_ID, PRODUCT_TYPE_ID, PRIMARY_PRODUCT_CATEGORY_ID, FACILITY_ID, INTRODUCTION_DATE, RELEASE_DATE.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/PRODUCT.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/PRODUCT.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/PRODUCT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Tablo Rehberi", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PRODUCT", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/PRODUCT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Tablo Rehberi</a> / <a href="../tablolar.html#m3">Ürünler</a></nav>
+<h1><code>PRODUCT</code> tablosu</h1>
+<p>Ürün ve hizmetler. Apache OFBiz veritabanında, Ürünler modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>PRODUCT_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>PRODUCT_ID</code></td><td>Kaydın kodu (birincil anahtar)</td><td>varchar (20)</td></tr>
+<tr><td><code>PRODUCT_TYPE_ID</code></td><td>Ürün türü</td><td>varchar (20)</td></tr>
+<tr><td><code>PRIMARY_PRODUCT_CATEGORY_ID</code></td><td>Asıl kategori</td><td>varchar (20)</td></tr>
+<tr><td><code>FACILITY_ID</code></td><td>Tesis</td><td>varchar (20)</td></tr>
+<tr><td><code>INTRODUCTION_DATE</code></td><td>Satışa çıkış tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>RELEASE_DATE</code></td><td>Yayın tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>SUPPORT_DISCONTINUATION_DATE</code></td><td>Desteğin bitiş tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>SALES_DISCONTINUATION_DATE</code></td><td>Satıştan kalkış tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>INTERNAL_NAME</code></td><td>İç ad (ürünün yönetimde görünen adı)</td><td>varchar (255)</td></tr>
+<tr><td><code>BRAND_NAME</code></td><td>Marka</td><td>varchar (100)</td></tr>
+<tr><td><code>COMMENTS</code></td><td>Yorum</td><td>varchar (255)</td></tr>
+<tr><td><code>PRODUCT_NAME</code></td><td>Ürün adı (müşterinin gördüğü)</td><td>varchar (100)</td></tr>
+<tr><td><code>DESCRIPTION</code></td><td>Açıklama</td><td>varchar (255)</td></tr>
+<tr><td><code>LONG_DESCRIPTION</code></td><td>Uzun açıklama</td><td>text</td></tr>
+<tr><td><code>PRICE_DETAIL_TEXT</code></td><td>Fiyat açıklaması</td><td>varchar (255)</td></tr>
+<tr><td><code>SMALL_IMAGE_URL</code></td><td>Küçük görsel</td><td>varchar (2000)</td></tr>
+<tr><td><code>MEDIUM_IMAGE_URL</code></td><td>Orta boy görsel</td><td>varchar (2000)</td></tr>
+<tr><td><code>LARGE_IMAGE_URL</code></td><td>Büyük görsel</td><td>varchar (2000)</td></tr>
+<tr><td><code>DETAIL_IMAGE_URL</code></td><td>Ayrıntı görseli</td><td>varchar (2000)</td></tr>
+<tr><td><code>ORIGINAL_IMAGE_URL</code></td><td>Özgün görsel</td><td>varchar (2000)</td></tr>
+<tr><td><code>DETAIL_SCREEN</code></td><td>Ayrıntı ekranı</td><td>varchar (255)</td></tr>
+<tr><td><code>INVENTORY_MESSAGE</code></td><td>Stok mesajı</td><td>varchar (255)</td></tr>
+<tr><td><code>INVENTORY_ITEM_TYPE_ID</code></td><td>Stok kaydı türü</td><td>varchar (20)</td></tr>
+<tr><td><code>REQUIRE_INVENTORY</code></td><td>Stok zorunlu mu? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>QUANTITY_UOM_ID</code></td><td>Miktar birimi</td><td>varchar (20)</td></tr>
+<tr><td><code>QUANTITY_INCLUDED</code></td><td>İçerdiği miktar</td><td>numeric (18,6)</td></tr>
+<tr><td><code>PIECES_INCLUDED</code></td><td>İçerdiği adet</td><td>numeric (20,0)</td></tr>
+<tr><td><code>REQUIRE_AMOUNT</code></td><td>Miktar girilmesi zorunlu mu? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>FIXED_AMOUNT</code></td><td>Sabit miktar</td><td>numeric (18,2)</td></tr>
+<tr><td><code>WEIGHT_UOM_ID</code></td><td>Ağırlık birimi</td><td>varchar (20)</td></tr>
+<tr><td><code>SHIPPING_WEIGHT</code></td><td>Sevkiyat ağırlığı</td><td>numeric (18,6)</td></tr>
+<tr><td><code>PRODUCT_WEIGHT</code></td><td>Ürün ağırlığı</td><td>numeric (18,6)</td></tr>
+<tr><td><code>HEIGHT_UOM_ID</code></td><td>Yükseklik birimi</td><td>varchar (20)</td></tr>
+<tr><td><code>PRODUCT_HEIGHT</code></td><td>Ürün yüksekliği</td><td>numeric (18,6)</td></tr>
+<tr><td><code>SHIPPING_HEIGHT</code></td><td>Sevkiyat yüksekliği</td><td>numeric (18,6)</td></tr>
+<tr><td><code>WIDTH_UOM_ID</code></td><td>Genişlik birimi</td><td>varchar (20)</td></tr>
+<tr><td><code>PRODUCT_WIDTH</code></td><td>Ürün genişliği</td><td>numeric (18,6)</td></tr>
+<tr><td><code>SHIPPING_WIDTH</code></td><td>Sevkiyat genişliği</td><td>numeric (18,6)</td></tr>
+<tr><td><code>DEPTH_UOM_ID</code></td><td>Derinlik birimi</td><td>varchar (20)</td></tr>
+<tr><td><code>PRODUCT_DEPTH</code></td><td>Ürün derinliği</td><td>numeric (18,6)</td></tr>
+<tr><td><code>SHIPPING_DEPTH</code></td><td>Sevkiyat derinliği</td><td>numeric (18,6)</td></tr>
+<tr><td><code>DIAMETER_UOM_ID</code></td><td>Çap birimi</td><td>varchar (20)</td></tr>
+<tr><td><code>PRODUCT_DIAMETER</code></td><td>Ürün çapı</td><td>numeric (18,6)</td></tr>
+<tr><td><code>PRODUCT_RATING</code></td><td>Verilen puan</td><td>numeric (18,6)</td></tr>
+<tr><td><code>RETURNABLE</code></td><td>İade edilebilir mi? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>TAXABLE</code></td><td>Vergiye tabi mi? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>CHARGE_SHIPPING</code></td><td>Kargo ücreti alınır mı? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>INCLUDE_IN_PROMOTIONS</code></td><td>Kampanyalara dahil mi? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>IS_VIRTUAL</code></td><td>Varyantlı ana ürün mü? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>IS_VARIANT</code></td><td>Varyant mı? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>ORIGIN_GEO_ID</code></td><td>Menşe ülke</td><td>varchar (20)</td></tr>
+<tr><td><code>REQUIREMENT_METHOD_ENUM_ID</code></td><td>İhtiyaç yöntemi</td><td>varchar (20)</td></tr>
+<tr><td><code>BILL_OF_MATERIAL_LEVEL</code></td><td>Ürün ağacı düzeyi</td><td>numeric (20,0)</td></tr>
+<tr><td><code>RESERV_MAX_PERSONS</code></td><td>En çok kişi sayısı</td><td>numeric (18,6)</td></tr>
+<tr><td><code>RESERV2ND_P_P_PERC</code></td><td>İkinci kişi için fiyat yüzdesi</td><td>numeric (18,6)</td></tr>
+<tr><td><code>RESERV_NTH_P_P_PERC</code></td><td>Sonraki kişiler için fiyat yüzdesi</td><td>numeric (18,6)</td></tr>
+<tr><td><code>CONFIG_ID</code></td><td>Yapılandırma kodu</td><td>varchar (20)</td></tr>
+<tr><td><code>CREATED_DATE</code></td><td>Oluşturma tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>CREATED_BY_USER_LOGIN</code></td><td>Oluşturan kullanıcı</td><td>varchar (255)</td></tr>
+<tr><td><code>LAST_MODIFIED_DATE</code></td><td>Son değişiklik tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>LAST_MODIFIED_BY_USER_LOGIN</code></td><td>Son değiştiren kullanıcı</td><td>varchar (255)</td></tr>
+<tr><td><code>IN_SHIPPING_BOX</code></td><td>Kendi kutusunda mı sevk edilir? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>ORDER_DECIMAL_QUANTITY</code></td><td>Ondalıklı miktar sipariş edilebilir mi? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>PRODUCT_TYPE_ID</code></td><td><a href="PRODUCT_TYPE.html"><code>PRODUCT_TYPE</code></a></td><td>PRODUCT_TYPE_ID ile eşleşir</td></tr>
+<tr><td><code>PRIMARY_PRODUCT_CATEGORY_ID</code></td><td><a href="PRODUCT_CATEGORY.html"><code>PRODUCT_CATEGORY</code></a></td><td>PRODUCT_CATEGORY_ID ile eşleşir</td></tr>
+<tr><td><code>FACILITY_ID</code></td><td><a href="FACILITY.html"><code>FACILITY</code></a></td><td>FACILITY_ID ile eşleşir</td></tr>
+<tr><td><code>QUANTITY_UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>UOM_ID ile eşleşir</td></tr>
+<tr><td><code>WEIGHT_UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>UOM_ID ile eşleşir</td></tr>
+<tr><td><code>HEIGHT_UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>UOM_ID ile eşleşir</td></tr>
+<tr><td><code>WIDTH_UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>UOM_ID ile eşleşir</td></tr>
+<tr><td><code>DEPTH_UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>UOM_ID ile eşleşir</td></tr>
+<tr><td><code>DIAMETER_UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>UOM_ID ile eşleşir</td></tr>
+<tr><td><code>REQUIREMENT_METHOD_ENUM_ID</code></td><td><a href="ENUMERATION.html"><code>ENUMERATION</code></a></td><td>ENUM_ID ile eşleşir</td></tr>
+<tr><td><code>ORIGIN_GEO_ID</code></td><td><a href="GEO.html"><code>GEO</code></a></td><td>GEO_ID ile eşleşir</td></tr>
+<tr><td><code>CREATED_BY_USER_LOGIN</code></td><td><a href="USER_LOGIN.html"><code>USER_LOGIN</code></a></td><td>USER_LOGIN_ID ile eşleşir</td></tr>
+<tr><td><code>LAST_MODIFIED_BY_USER_LOGIN</code></td><td><a href="USER_LOGIN.html"><code>USER_LOGIN</code></a></td><td>USER_LOGIN_ID ile eşleşir</td></tr>
+<tr><td><code>INVENTORY_ITEM_TYPE_ID</code></td><td><a href="INVENTORY_ITEM_TYPE.html"><code>INVENTORY_ITEM_TYPE</code></a></td><td>INVENTORY_ITEM_TYPE_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="PARTY_NEED.html"><code>PARTY_NEED</code></a>, <a href="COMMUNICATION_EVENT_PRODUCT.html"><code>COMMUNICATION_EVENT_PRODUCT</code></a>, <a href="AGREEMENT.html"><code>AGREEMENT</code></a>, <a href="AGREEMENT_PRODUCT_APPL.html"><code>AGREEMENT_PRODUCT_APPL</code></a>, <a href="PRODUCT_KEYWORD_NEW.html"><code>PRODUCT_KEYWORD_NEW</code></a>, <a href="PRODUCT_CONTENT.html"><code>PRODUCT_CONTENT</code></a>, <a href="PRODUCT_ATTRIBUTE.html"><code>PRODUCT_ATTRIBUTE</code></a>, <a href="PRODUCT_ROLE.html"><code>PRODUCT_ROLE</code></a>, <a href="PRODUCT_ASSOC.html"><code>PRODUCT_ASSOC</code></a>, <a href="GOOD_IDENTIFICATION.html"><code>GOOD_IDENTIFICATION</code></a>, <a href="PRODUCT_CALCULATED_INFO.html"><code>PRODUCT_CALCULATED_INFO</code></a>, <a href="PRODUCT_GEO.html"><code>PRODUCT_GEO</code></a>, <a href="PRODUCT_GL_ACCOUNT.html"><code>PRODUCT_GL_ACCOUNT</code></a>, <a href="PRODUCT_METER.html"><code>PRODUCT_METER</code></a>, <a href="PRODUCT_MAINT.html"><code>PRODUCT_MAINT</code></a>, <a href="PRODUCT_REVIEW.html"><code>PRODUCT_REVIEW</code></a>, <a href="PRODUCT_GROUP_ORDER.html"><code>PRODUCT_GROUP_ORDER</code></a>, <a href="VENDOR_PRODUCT.html"><code>VENDOR_PRODUCT</code></a>, <a href="PRODUCT_CONFIG.html"><code>PRODUCT_CONFIG</code></a>, <a href="PRODUCT_CONFIG_PRODUCT.html"><code>PRODUCT_CONFIG_PRODUCT</code></a>, <a href="PRODUCT_CONFIG_STATS.html"><code>PRODUCT_CONFIG_STATS</code></a>, <a href="PRODUCT_CATEGORY_MEMBER.html"><code>PRODUCT_CATEGORY_MEMBER</code></a>, <a href="PRODUCT_FEATURE_APPL.html"><code>PRODUCT_FEATURE_APPL</code></a>, <a href="PRODUCT_FEATURE_APPL_ATTR.html"><code>PRODUCT_FEATURE_APPL_ATTR</code></a>, <a href="PRODUCT_PRICE.html"><code>PRODUCT_PRICE</code></a>, <a href="PRODUCT_PAYMENT_METHOD_TYPE.html"><code>PRODUCT_PAYMENT_METHOD_TYPE</code></a>, <a href="PRODUCT_PROMO_PRODUCT.html"><code>PRODUCT_PROMO_PRODUCT</code></a>, <a href="PRODUCT_STORE_SURVEY_APPL.html"><code>PRODUCT_STORE_SURVEY_APPL</code></a>, <a href="SUBSCRIPTION.html"><code>SUBSCRIPTION</code></a>, <a href="PRODUCT_SUBSCRIPTION_RESOURCE.html"><code>PRODUCT_SUBSCRIPTION_RESOURCE</code></a>, <a href="INVENTORY_ITEM.html"><code>INVENTORY_ITEM</code></a>, <a href="INVENTORY_ITEM_TEMP_RES.html"><code>INVENTORY_ITEM_TEMP_RES</code></a>, <a href="PRODUCT_FACILITY.html"><code>PRODUCT_FACILITY</code></a>, <a href="PRODUCT_FACILITY_ASSOC.html"><code>PRODUCT_FACILITY_ASSOC</code></a>, <a href="PRODUCT_FACILITY_LOCATION.html"><code>PRODUCT_FACILITY_LOCATION</code></a>, <a href="SUPPLIER_PRODUCT.html"><code>SUPPLIER_PRODUCT</code></a>, <a href="REORDER_GUIDELINE.html"><code>REORDER_GUIDELINE</code></a>, <a href="REQUIREMENT.html"><code>REQUIREMENT</code></a>, <a href="ORDER_ITEM.html"><code>ORDER_ITEM</code></a>, <a href="ORDER_SUMMARY_ENTRY.html"><code>ORDER_SUMMARY_ENTRY</code></a>, <a href="PRODUCT_ORDER_ITEM.html"><code>PRODUCT_ORDER_ITEM</code></a>, <a href="CART_ABANDONED_LINE.html"><code>CART_ABANDONED_LINE</code></a>, <a href="SHOPPING_LIST_ITEM.html"><code>SHOPPING_LIST_ITEM</code></a>, <a href="QUOTE_ITEM.html"><code>QUOTE_ITEM</code></a>, <a href="CUST_REQUEST_ITEM.html"><code>CUST_REQUEST_ITEM</code></a>, <a href="RETURN_ITEM.html"><code>RETURN_ITEM</code></a>, <a href="SHIPMENT_ITEM.html"><code>SHIPMENT_ITEM</code></a>, <a href="SHIPMENT_RECEIPT.html"><code>SHIPMENT_RECEIPT</code></a>, <a href="SHIPMENT_PACKAGE_CONTENT.html"><code>SHIPMENT_PACKAGE_CONTENT</code></a>, <a href="INVOICE_ITEM.html"><code>INVOICE_ITEM</code></a>, <a href="PRODUCT_AVERAGE_COST.html"><code>PRODUCT_AVERAGE_COST</code></a>, <a href="FIXED_ASSET.html"><code>FIXED_ASSET</code></a>, <a href="FIXED_ASSET_PRODUCT.html"><code>FIXED_ASSET_PRODUCT</code></a>, <a href="PRODUCT_MANUFACTURING_RULE.html"><code>PRODUCT_MANUFACTURING_RULE</code></a>, <a href="MRP_EVENT.html"><code>MRP_EVENT</code></a>, <a href="COST_COMPONENT.html"><code>COST_COMPONENT</code></a>, <a href="PRODUCT_COST_COMPONENT_CALC.html"><code>PRODUCT_COST_COMPONENT_CALC</code></a>, <a href="WORK_EFFORT_GOOD_STANDARD.html"><code>WORK_EFFORT_GOOD_STANDARD</code></a>, <a href="WORK_EFFORT_INV_RES.html"><code>WORK_EFFORT_INV_RES</code></a>, <a href="SALES_FORECAST_DETAIL.html"><code>SALES_FORECAST_DETAIL</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/moduller/04-urun.md#product">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Apache OFBiz kaynak koduna göre hazırlandı (Aralık 2026). Tablolar sürüme ve yüklü eklentilere göre değişir. Resmî OFBiz dokümanı değildir. Apache OFBiz, Apache Software Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/PRODUCT.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

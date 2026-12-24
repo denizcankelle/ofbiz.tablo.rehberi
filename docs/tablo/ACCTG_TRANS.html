@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ACCTG_TRANS tablosu: Muhasebe fişleri | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz ACCTG_TRANS tablosu: Muhasebe fişleri. 28 alanın Türkçe açıklaması ve tipi: ACCTG_TRANS_ID, ACCTG_TRANS_TYPE_ID, DESCRIPTION, TRANSACTION_DATE, IS_POSTED, POSTED_DATE.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/ACCTG_TRANS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/ACCTG_TRANS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/ACCTG_TRANS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Tablo Rehberi", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ACCTG_TRANS", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/ACCTG_TRANS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Tablo Rehberi</a> / <a href="../tablolar.html#m15">Muhasebe ve Bütçe</a></nav>
+<h1><code>ACCTG_TRANS</code> tablosu</h1>
+<p>Muhasebe fişleri. Apache OFBiz veritabanında, Muhasebe ve Bütçe modülünde yer alır.</p>
+<p>Birincil anahtar: <code>ACCTG_TRANS_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>ACCTG_TRANS_ID</code></td><td>Kaydın kodu (birincil anahtar)</td><td>varchar (20)</td></tr>
+<tr><td><code>ACCTG_TRANS_TYPE_ID</code></td><td>Muhasebe fişi türü</td><td>varchar (20)</td></tr>
+<tr><td><code>DESCRIPTION</code></td><td>Açıklama</td><td>varchar (255)</td></tr>
+<tr><td><code>TRANSACTION_DATE</code></td><td>İşlem tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>IS_POSTED</code></td><td>Deftere işlendi mi? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>POSTED_DATE</code></td><td>Deftere işlenme tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>SCHEDULED_POSTING_DATE</code></td><td>Planlanan işlenme tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>GL_JOURNAL_ID</code></td><td>Muhasebe defteri</td><td>varchar (20)</td></tr>
+<tr><td><code>GL_FISCAL_TYPE_ID</code></td><td>Mali kayıt türü</td><td>varchar (20)</td></tr>
+<tr><td><code>VOUCHER_REF</code></td><td>Belge numarası</td><td>varchar (60)</td></tr>
+<tr><td><code>VOUCHER_DATE</code></td><td>Belge tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>GROUP_STATUS_ID</code></td><td>Fiş durumu</td><td>varchar (20)</td></tr>
+<tr><td><code>FIXED_ASSET_ID</code></td><td>Duran varlık</td><td>varchar (20)</td></tr>
+<tr><td><code>INVENTORY_ITEM_ID</code></td><td>Stok kaydı</td><td>varchar (20)</td></tr>
+<tr><td><code>PHYSICAL_INVENTORY_ID</code></td><td>Stok sayımı</td><td>varchar (20)</td></tr>
+<tr><td><code>PARTY_ID</code></td><td>Kişi veya kuruluş</td><td>varchar (20)</td></tr>
+<tr><td><code>ROLE_TYPE_ID</code></td><td>Rol türü</td><td>varchar (20)</td></tr>
+<tr><td><code>INVOICE_ID</code></td><td>Fatura</td><td>varchar (20)</td></tr>
+<tr><td><code>PAYMENT_ID</code></td><td>Ödeme</td><td>varchar (20)</td></tr>
+<tr><td><code>FIN_ACCOUNT_TRANS_ID</code></td><td>Finans hesabı hareketi</td><td>varchar (20)</td></tr>
+<tr><td><code>SHIPMENT_ID</code></td><td>Sevkiyat</td><td>varchar (20)</td></tr>
+<tr><td><code>RECEIPT_ID</code></td><td>Mal kabul numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>WORK_EFFORT_ID</code></td><td>İş</td><td>varchar (20)</td></tr>
+<tr><td><code>THEIR_ACCTG_TRANS_ID</code></td><td>Karşı tarafın fiş numarası</td><td>varchar (60)</td></tr>
+<tr><td><code>CREATED_DATE</code></td><td>Oluşturma tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>CREATED_BY_USER_LOGIN</code></td><td>Oluşturan kullanıcı</td><td>varchar (255)</td></tr>
+<tr><td><code>LAST_MODIFIED_DATE</code></td><td>Son değişiklik tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>LAST_MODIFIED_BY_USER_LOGIN</code></td><td>Son değiştiren kullanıcı</td><td>varchar (255)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>ACCTG_TRANS_TYPE_ID</code></td><td><a href="ACCTG_TRANS_TYPE.html"><code>ACCTG_TRANS_TYPE</code></a></td><td>ACCTG_TRANS_TYPE_ID ile eşleşir</td></tr>
+<tr><td><code>GL_JOURNAL_ID</code></td><td><a href="GL_JOURNAL.html"><code>GL_JOURNAL</code></a></td><td>GL_JOURNAL_ID ile eşleşir</td></tr>
+<tr><td><code>GL_FISCAL_TYPE_ID</code></td><td><a href="GL_FISCAL_TYPE.html"><code>GL_FISCAL_TYPE</code></a></td><td>GL_FISCAL_TYPE_ID ile eşleşir</td></tr>
+<tr><td><code>GROUP_STATUS_ID</code></td><td><a href="STATUS_ITEM.html"><code>STATUS_ITEM</code></a></td><td>STATUS_ID ile eşleşir</td></tr>
+<tr><td><code>FIXED_ASSET_ID</code></td><td><a href="FIXED_ASSET.html"><code>FIXED_ASSET</code></a></td><td>FIXED_ASSET_ID ile eşleşir</td></tr>
+<tr><td><code>PHYSICAL_INVENTORY_ID</code></td><td><a href="PHYSICAL_INVENTORY.html"><code>PHYSICAL_INVENTORY</code></a></td><td>PHYSICAL_INVENTORY_ID ile eşleşir</td></tr>
+<tr><td><code>INVENTORY_ITEM_ID</code></td><td><a href="INVENTORY_ITEM.html"><code>INVENTORY_ITEM</code></a></td><td>INVENTORY_ITEM_ID ile eşleşir</td></tr>
+<tr><td><code>PHYSICAL_INVENTORY_ID</code></td><td><a href="INVENTORY_ITEM_VARIANCE.html"><code>INVENTORY_ITEM_VARIANCE</code></a></td><td>INVENTORY_ITEM_ID, PHYSICAL_INVENTORY_ID birlikte eşleşir</td></tr>
+<tr><td><code>PARTY_ID</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>PARTY_ID ile eşleşir</td></tr>
+<tr><td><code>ROLE_TYPE_ID</code></td><td><a href="ROLE_TYPE.html"><code>ROLE_TYPE</code></a></td><td>ROLE_TYPE_ID ile eşleşir</td></tr>
+<tr><td><code>ROLE_TYPE_ID</code></td><td><a href="PARTY_ROLE.html"><code>PARTY_ROLE</code></a></td><td>PARTY_ID, ROLE_TYPE_ID birlikte eşleşir</td></tr>
+<tr><td><code>INVOICE_ID</code></td><td><a href="INVOICE.html"><code>INVOICE</code></a></td><td>INVOICE_ID ile eşleşir</td></tr>
+<tr><td><code>PAYMENT_ID</code></td><td><a href="PAYMENT.html"><code>PAYMENT</code></a></td><td>PAYMENT_ID ile eşleşir</td></tr>
+<tr><td><code>FIN_ACCOUNT_TRANS_ID</code></td><td><a href="FIN_ACCOUNT_TRANS.html"><code>FIN_ACCOUNT_TRANS</code></a></td><td>FIN_ACCOUNT_TRANS_ID ile eşleşir</td></tr>
+<tr><td><code>SHIPMENT_ID</code></td><td><a href="SHIPMENT.html"><code>SHIPMENT</code></a></td><td>SHIPMENT_ID ile eşleşir</td></tr>
+<tr><td><code>RECEIPT_ID</code></td><td><a href="SHIPMENT_RECEIPT.html"><code>SHIPMENT_RECEIPT</code></a></td><td>RECEIPT_ID ile eşleşir</td></tr>
+<tr><td><code>WORK_EFFORT_ID</code></td><td><a href="WORK_EFFORT.html"><code>WORK_EFFORT</code></a></td><td>WORK_EFFORT_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="ACCTG_TRANS_ENTRY.html"><code>ACCTG_TRANS_ENTRY</code></a>, <a href="ACCTG_TRANS_ATTRIBUTE.html"><code>ACCTG_TRANS_ATTRIBUTE</code></a>, <a href="GL_RECONCILIATION_ENTRY.html"><code>GL_RECONCILIATION_ENTRY</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/moduller/16-muhasebe.md#acctg_trans">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Apache OFBiz kaynak koduna göre hazırlandı (Aralık 2026). Tablolar sürüme ve yüklü eklentilere göre değişir. Resmî OFBiz dokümanı değildir. Apache OFBiz, Apache Software Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/ACCTG_TRANS.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

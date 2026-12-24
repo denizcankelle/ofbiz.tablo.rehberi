@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PARTY_ACCTG_PREFERENCE tablosu: Şirketin muhasebe ayarları | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz PARTY_ACCTG_PREFERENCE tablosu: Şirketin muhasebe ayarları. 14 alanın Türkçe açıklaması ve tipi: PARTY_ID, FISCAL_YEAR_START_MONTH, FISCAL_YEAR_START_DAY, COGS_METHOD_ID, BASE_CURRENCY_UOM_ID, INVOICE_ID_PREFIX.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/PARTY_ACCTG_PREFERENCE.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/PARTY_ACCTG_PREFERENCE.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/PARTY_ACCTG_PREFERENCE.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Tablo Rehberi", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PARTY_ACCTG_PREFERENCE", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/PARTY_ACCTG_PREFERENCE.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Tablo Rehberi</a> / <a href="../tablolar.html#m15">Muhasebe ve Bütçe</a></nav>
+<h1><code>PARTY_ACCTG_PREFERENCE</code> tablosu</h1>
+<p>Şirketin muhasebe ayarları. Apache OFBiz veritabanında, Muhasebe ve Bütçe modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>PARTY_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>PARTY_ID</code></td><td>Kişi veya kuruluş</td><td>varchar (20)</td></tr>
+<tr><td><code>FISCAL_YEAR_START_MONTH</code></td><td>Mali yılın başladığı ay</td><td>numeric (20,0)</td></tr>
+<tr><td><code>FISCAL_YEAR_START_DAY</code></td><td>Mali yılın başladığı gün</td><td>numeric (20,0)</td></tr>
+<tr><td><code>COGS_METHOD_ID</code></td><td>Satılan malın maliyet yöntemi</td><td>varchar (20)</td></tr>
+<tr><td><code>BASE_CURRENCY_UOM_ID</code></td><td>Muhasebe para birimi</td><td>varchar (20)</td></tr>
+<tr><td><code>INVOICE_ID_PREFIX</code></td><td>Fatura numarası ön eki</td><td>varchar (10)</td></tr>
+<tr><td><code>LAST_INVOICE_NUMBER</code></td><td>Son fatura numarası</td><td>numeric (20,0)</td></tr>
+<tr><td><code>QUOTE_ID_PREFIX</code></td><td>Teklif numarası ön eki</td><td>varchar (10)</td></tr>
+<tr><td><code>LAST_QUOTE_NUMBER</code></td><td>Son teklif numarası</td><td>numeric (20,0)</td></tr>
+<tr><td><code>ORDER_ID_PREFIX</code></td><td>Sipariş numarası ön eki</td><td>varchar (10)</td></tr>
+<tr><td><code>LAST_ORDER_NUMBER</code></td><td>Son sipariş numarası</td><td>numeric (20,0)</td></tr>
+<tr><td><code>REFUND_PAYMENT_METHOD_ID</code></td><td>Geri ödeme yöntemi</td><td>varchar (20)</td></tr>
+<tr><td><code>ERROR_GL_JOURNAL_ID</code></td><td>Hatalı fişlerin defteri</td><td>varchar (20)</td></tr>
+<tr><td><code>ENABLE_ACCOUNTING</code></td><td>Muhasebe açık mı? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>PARTY_ID</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>PARTY_ID ile eşleşir</td></tr>
+<tr><td><code>COGS_METHOD_ID</code></td><td><a href="ENUMERATION.html"><code>ENUMERATION</code></a></td><td>ENUM_ID ile eşleşir</td></tr>
+<tr><td><code>BASE_CURRENCY_UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>UOM_ID ile eşleşir</td></tr>
+<tr><td><code>REFUND_PAYMENT_METHOD_ID</code></td><td><a href="PAYMENT_METHOD.html"><code>PAYMENT_METHOD</code></a></td><td>PAYMENT_METHOD_ID ile eşleşir</td></tr>
+<tr><td><code>ERROR_GL_JOURNAL_ID</code></td><td><a href="GL_JOURNAL.html"><code>GL_JOURNAL</code></a></td><td>GL_JOURNAL_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="PARTY_PREF_DOC_TYPE_TPL.html"><code>PARTY_PREF_DOC_TYPE_TPL</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/moduller/16-muhasebe.md#party_acctg_preference">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Apache OFBiz kaynak koduna göre hazırlandı (Aralık 2026). Tablolar sürüme ve yüklü eklentilere göre değişir. Resmî OFBiz dokümanı değildir. Apache OFBiz, Apache Software Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/PARTY_ACCTG_PREFERENCE.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

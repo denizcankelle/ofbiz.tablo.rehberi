@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CUST_REQUEST table: Customer requests | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz table CUST_REQUEST: Customer requests. Descriptions and types of its 23 fields: CUST_REQUEST_ID, CUST_REQUEST_TYPE_ID, CUST_REQUEST_CATEGORY_ID, STATUS_ID, FROM_PARTY_ID, PRIORITY.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/CUST_REQUEST.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/CUST_REQUEST.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/CUST_REQUEST.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Table Guide", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CUST_REQUEST", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/CUST_REQUEST.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Table Guide</a> / <a href="../tablolar.html#m10">Quotations and Customer Requests</a></nav>
+<h1><code>CUST_REQUEST</code> table</h1>
+<p>Customer requests. Part of the Quotations and Customer Requests module in the Apache OFBiz database.</p>
+<p>Primary key: <code>CUST_REQUEST_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>CUST_REQUEST_ID</code></td><td>Record ID (primary key)</td><td>varchar (20)</td></tr>
+<tr><td><code>CUST_REQUEST_TYPE_ID</code></td><td>Customer request type</td><td>varchar (20)</td></tr>
+<tr><td><code>CUST_REQUEST_CATEGORY_ID</code></td><td>Customer request category</td><td>varchar (20)</td></tr>
+<tr><td><code>STATUS_ID</code></td><td>Status code</td><td>varchar (20)</td></tr>
+<tr><td><code>FROM_PARTY_ID</code></td><td>From party</td><td>varchar (20)</td></tr>
+<tr><td><code>PRIORITY</code></td><td>Priority</td><td>numeric (20,0)</td></tr>
+<tr><td><code>CUST_REQUEST_DATE</code></td><td>Request date</td><td>timestamptz</td></tr>
+<tr><td><code>RESPONSE_REQUIRED_DATE</code></td><td>Response required by</td><td>timestamptz</td></tr>
+<tr><td><code>CUST_REQUEST_NAME</code></td><td>Request name</td><td>varchar (100)</td></tr>
+<tr><td><code>DESCRIPTION</code></td><td>Description</td><td>varchar (255)</td></tr>
+<tr><td><code>MAXIMUM_AMOUNT_UOM_ID</code></td><td>Maximum amount unit</td><td>varchar (20)</td></tr>
+<tr><td><code>PRODUCT_STORE_ID</code></td><td>Product store</td><td>varchar (20)</td></tr>
+<tr><td><code>SALES_CHANNEL_ENUM_ID</code></td><td>Sales channel</td><td>varchar (20)</td></tr>
+<tr><td><code>FULFILL_CONTACT_MECH_ID</code></td><td>Fulfilment address</td><td>varchar (20)</td></tr>
+<tr><td><code>CURRENCY_UOM_ID</code></td><td>Currency</td><td>varchar (20)</td></tr>
+<tr><td><code>OPEN_DATE_TIME</code></td><td>Date and time opened</td><td>timestamptz</td></tr>
+<tr><td><code>CLOSED_DATE_TIME</code></td><td>Date and time closed</td><td>timestamptz</td></tr>
+<tr><td><code>INTERNAL_COMMENT</code></td><td>Internal comment</td><td>varchar (255)</td></tr>
+<tr><td><code>REASON</code></td><td>Reason</td><td>varchar (255)</td></tr>
+<tr><td><code>CREATED_DATE</code></td><td>Creation date</td><td>timestamptz</td></tr>
+<tr><td><code>CREATED_BY_USER_LOGIN</code></td><td>Created by user</td><td>varchar (255)</td></tr>
+<tr><td><code>LAST_MODIFIED_DATE</code></td><td>Last modified date</td><td>timestamptz</td></tr>
+<tr><td><code>LAST_MODIFIED_BY_USER_LOGIN</code></td><td>Last modified by user</td><td>varchar (255)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>CUST_REQUEST_TYPE_ID</code></td><td><a href="CUST_REQUEST_TYPE.html"><code>CUST_REQUEST_TYPE</code></a></td><td>matches CUST_REQUEST_TYPE_ID</td></tr>
+<tr><td><code>CUST_REQUEST_CATEGORY_ID</code></td><td><a href="CUST_REQUEST_CATEGORY.html"><code>CUST_REQUEST_CATEGORY</code></a></td><td>matches CUST_REQUEST_CATEGORY_ID</td></tr>
+<tr><td><code>STATUS_ID</code></td><td><a href="STATUS_ITEM.html"><code>STATUS_ITEM</code></a></td><td>matches STATUS_ID</td></tr>
+<tr><td><code>FROM_PARTY_ID</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>matches PARTY_ID</td></tr>
+<tr><td><code>MAXIMUM_AMOUNT_UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>matches UOM_ID</td></tr>
+<tr><td><code>PRODUCT_STORE_ID</code></td><td><a href="PRODUCT_STORE.html"><code>PRODUCT_STORE</code></a></td><td>matches PRODUCT_STORE_ID</td></tr>
+<tr><td><code>SALES_CHANNEL_ENUM_ID</code></td><td><a href="ENUMERATION.html"><code>ENUMERATION</code></a></td><td>matches ENUM_ID</td></tr>
+<tr><td><code>FULFILL_CONTACT_MECH_ID</code></td><td><a href="CONTACT_MECH.html"><code>CONTACT_MECH</code></a></td><td>matches CONTACT_MECH_ID</td></tr>
+<tr><td><code>CURRENCY_UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>matches UOM_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="REQUIREMENT_CUST_REQUEST.html"><code>REQUIREMENT_CUST_REQUEST</code></a>, <a href="QUOTE_ITEM.html"><code>QUOTE_ITEM</code></a>, <a href="CUST_REQUEST_STATUS.html"><code>CUST_REQUEST_STATUS</code></a>, <a href="CUST_REQUEST_NOTE.html"><code>CUST_REQUEST_NOTE</code></a>, <a href="CUST_REQUEST_CONTENT.html"><code>CUST_REQUEST_CONTENT</code></a>, <a href="CUST_REQUEST_ATTRIBUTE.html"><code>CUST_REQUEST_ATTRIBUTE</code></a>, <a href="CUST_REQUEST_ITEM.html"><code>CUST_REQUEST_ITEM</code></a>, <a href="CUST_REQUEST_COMM_EVENT.html"><code>CUST_REQUEST_COMM_EVENT</code></a>, <a href="CUST_REQUEST_ITEM_WORK_EFFORT.html"><code>CUST_REQUEST_ITEM_WORK_EFFORT</code></a>, <a href="CUST_REQUEST_PARTY.html"><code>CUST_REQUEST_PARTY</code></a>, <a href="CUST_REQUEST_WORK_EFFORT.html"><code>CUST_REQUEST_WORK_EFFORT</code></a>, <a href="RESPONDING_PARTY.html"><code>RESPONDING_PARTY</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/en/modules/11-teklif.md#cust_request">Open on GitHub</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the Apache OFBiz source code (December 2026). Tables vary by version and installed plugins. Not official OFBiz documentation. Apache OFBiz is a trademark of the Apache Software Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/CUST_REQUEST.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

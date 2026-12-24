@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FIN_ACCOUNT_TRANS table: Financial account transactions | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz table FIN_ACCOUNT_TRANS: Financial account transactions. Descriptions and types of its 15 fields: FIN_ACCOUNT_TRANS_ID, FIN_ACCOUNT_TRANS_TYPE_ID, FIN_ACCOUNT_ID, PARTY_ID, GL_RECONCILIATION_ID, TRANSACTION_DATE.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/FIN_ACCOUNT_TRANS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/FIN_ACCOUNT_TRANS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/FIN_ACCOUNT_TRANS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Table Guide", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FIN_ACCOUNT_TRANS", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/FIN_ACCOUNT_TRANS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Table Guide</a> / <a href="../tablolar.html#m14">Payments and Financial Accounts</a></nav>
+<h1><code>FIN_ACCOUNT_TRANS</code> table</h1>
+<p>Financial account transactions. Part of the Payments and Financial Accounts module in the Apache OFBiz database.</p>
+<p>Primary key: <code>FIN_ACCOUNT_TRANS_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>FIN_ACCOUNT_TRANS_ID</code></td><td>Record ID (primary key)</td><td>varchar (20)</td></tr>
+<tr><td><code>FIN_ACCOUNT_TRANS_TYPE_ID</code></td><td>Financial account transaction type</td><td>varchar (20)</td></tr>
+<tr><td><code>FIN_ACCOUNT_ID</code></td><td>Financial account</td><td>varchar (20)</td></tr>
+<tr><td><code>PARTY_ID</code></td><td>Party</td><td>varchar (20)</td></tr>
+<tr><td><code>GL_RECONCILIATION_ID</code></td><td>Ledger reconciliation</td><td>varchar (20)</td></tr>
+<tr><td><code>TRANSACTION_DATE</code></td><td>Transaction date</td><td>timestamptz</td></tr>
+<tr><td><code>ENTRY_DATE</code></td><td>Entry date</td><td>timestamptz</td></tr>
+<tr><td><code>AMOUNT</code></td><td>Amount</td><td>numeric (18,2)</td></tr>
+<tr><td><code>PAYMENT_ID</code></td><td>Payment</td><td>varchar (20)</td></tr>
+<tr><td><code>ORDER_ID</code></td><td>Order</td><td>varchar (20)</td></tr>
+<tr><td><code>ORDER_ITEM_SEQ_ID</code></td><td>Order line number</td><td>varchar (20)</td></tr>
+<tr><td><code>PERFORMED_BY_PARTY_ID</code></td><td>Performed by</td><td>varchar (20)</td></tr>
+<tr><td><code>REASON_ENUM_ID</code></td><td>Reason</td><td>varchar (20)</td></tr>
+<tr><td><code>COMMENTS</code></td><td>Comments</td><td>varchar (255)</td></tr>
+<tr><td><code>STATUS_ID</code></td><td>Status code</td><td>varchar (20)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>FIN_ACCOUNT_TRANS_TYPE_ID</code></td><td><a href="FIN_ACCOUNT_TRANS_TYPE.html"><code>FIN_ACCOUNT_TRANS_TYPE</code></a></td><td>matches FIN_ACCOUNT_TRANS_TYPE_ID</td></tr>
+<tr><td><code>FIN_ACCOUNT_ID</code></td><td><a href="FIN_ACCOUNT.html"><code>FIN_ACCOUNT</code></a></td><td>matches FIN_ACCOUNT_ID</td></tr>
+<tr><td><code>PARTY_ID</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>matches PARTY_ID</td></tr>
+<tr><td><code>PAYMENT_ID</code></td><td><a href="PAYMENT.html"><code>PAYMENT</code></a></td><td>matches PAYMENT_ID</td></tr>
+<tr><td><code>ORDER_ITEM_SEQ_ID</code></td><td><a href="ORDER_ITEM.html"><code>ORDER_ITEM</code></a></td><td>ORDER_ID, ORDER_ITEM_SEQ_ID match together</td></tr>
+<tr><td><code>PERFORMED_BY_PARTY_ID</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>matches PARTY_ID</td></tr>
+<tr><td><code>REASON_ENUM_ID</code></td><td><a href="ENUMERATION.html"><code>ENUMERATION</code></a></td><td>matches ENUM_ID</td></tr>
+<tr><td><code>STATUS_ID</code></td><td><a href="STATUS_ITEM.html"><code>STATUS_ITEM</code></a></td><td>matches STATUS_ID</td></tr>
+<tr><td><code>GL_RECONCILIATION_ID</code></td><td><a href="GL_RECONCILIATION.html"><code>GL_RECONCILIATION</code></a></td><td>matches GL_RECONCILIATION_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="RETURN_ITEM_RESPONSE.html"><code>RETURN_ITEM_RESPONSE</code></a>, <a href="PAYMENT.html"><code>PAYMENT</code></a>, <a href="FIN_ACCOUNT_TRANS_ATTRIBUTE.html"><code>FIN_ACCOUNT_TRANS_ATTRIBUTE</code></a>, <a href="ACCTG_TRANS.html"><code>ACCTG_TRANS</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/en/modules/15-odeme.md#fin_account_trans">Open on GitHub</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the Apache OFBiz source code (December 2026). Tables vary by version and installed plugins. Not official OFBiz documentation. Apache OFBiz is a trademark of the Apache Software Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/FIN_ACCOUNT_TRANS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

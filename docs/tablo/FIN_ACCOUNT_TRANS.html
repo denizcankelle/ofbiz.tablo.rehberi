@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FIN_ACCOUNT_TRANS tablosu: Finans hesabı hareketleri | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz FIN_ACCOUNT_TRANS tablosu: Finans hesabı hareketleri. 15 alanın Türkçe açıklaması ve tipi: FIN_ACCOUNT_TRANS_ID, FIN_ACCOUNT_TRANS_TYPE_ID, FIN_ACCOUNT_ID, PARTY_ID, GL_RECONCILIATION_ID, TRANSACTION_DATE.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/FIN_ACCOUNT_TRANS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/FIN_ACCOUNT_TRANS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/FIN_ACCOUNT_TRANS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Tablo Rehberi", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FIN_ACCOUNT_TRANS", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/FIN_ACCOUNT_TRANS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Tablo Rehberi</a> / <a href="../tablolar.html#m14">Ödeme ve Finans Hesabı</a></nav>
+<h1><code>FIN_ACCOUNT_TRANS</code> tablosu</h1>
+<p>Finans hesabı hareketleri. Apache OFBiz veritabanında, Ödeme ve Finans Hesabı modülünde yer alır.</p>
+<p>Birincil anahtar: <code>FIN_ACCOUNT_TRANS_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>FIN_ACCOUNT_TRANS_ID</code></td><td>Kaydın kodu (birincil anahtar)</td><td>varchar (20)</td></tr>
+<tr><td><code>FIN_ACCOUNT_TRANS_TYPE_ID</code></td><td>Finans hesabı hareketi türü</td><td>varchar (20)</td></tr>
+<tr><td><code>FIN_ACCOUNT_ID</code></td><td>Finans hesabı</td><td>varchar (20)</td></tr>
+<tr><td><code>PARTY_ID</code></td><td>Kişi veya kuruluş</td><td>varchar (20)</td></tr>
+<tr><td><code>GL_RECONCILIATION_ID</code></td><td>Mutabakat</td><td>varchar (20)</td></tr>
+<tr><td><code>TRANSACTION_DATE</code></td><td>İşlem tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>ENTRY_DATE</code></td><td>Kayıt tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>AMOUNT</code></td><td>Tutar</td><td>numeric (18,2)</td></tr>
+<tr><td><code>PAYMENT_ID</code></td><td>Ödeme</td><td>varchar (20)</td></tr>
+<tr><td><code>ORDER_ID</code></td><td>Sipariş</td><td>varchar (20)</td></tr>
+<tr><td><code>ORDER_ITEM_SEQ_ID</code></td><td>Sipariş satır numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>PERFORMED_BY_PARTY_ID</code></td><td>İşlemi yapan</td><td>varchar (20)</td></tr>
+<tr><td><code>REASON_ENUM_ID</code></td><td>Neden</td><td>varchar (20)</td></tr>
+<tr><td><code>COMMENTS</code></td><td>Yorum</td><td>varchar (255)</td></tr>
+<tr><td><code>STATUS_ID</code></td><td>Durum kodu</td><td>varchar (20)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>FIN_ACCOUNT_TRANS_TYPE_ID</code></td><td><a href="FIN_ACCOUNT_TRANS_TYPE.html"><code>FIN_ACCOUNT_TRANS_TYPE</code></a></td><td>FIN_ACCOUNT_TRANS_TYPE_ID ile eşleşir</td></tr>
+<tr><td><code>FIN_ACCOUNT_ID</code></td><td><a href="FIN_ACCOUNT.html"><code>FIN_ACCOUNT</code></a></td><td>FIN_ACCOUNT_ID ile eşleşir</td></tr>
+<tr><td><code>PARTY_ID</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>PARTY_ID ile eşleşir</td></tr>
+<tr><td><code>PAYMENT_ID</code></td><td><a href="PAYMENT.html"><code>PAYMENT</code></a></td><td>PAYMENT_ID ile eşleşir</td></tr>
+<tr><td><code>ORDER_ITEM_SEQ_ID</code></td><td><a href="ORDER_ITEM.html"><code>ORDER_ITEM</code></a></td><td>ORDER_ID, ORDER_ITEM_SEQ_ID birlikte eşleşir</td></tr>
+<tr><td><code>PERFORMED_BY_PARTY_ID</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>PARTY_ID ile eşleşir</td></tr>
+<tr><td><code>REASON_ENUM_ID</code></td><td><a href="ENUMERATION.html"><code>ENUMERATION</code></a></td><td>ENUM_ID ile eşleşir</td></tr>
+<tr><td><code>STATUS_ID</code></td><td><a href="STATUS_ITEM.html"><code>STATUS_ITEM</code></a></td><td>STATUS_ID ile eşleşir</td></tr>
+<tr><td><code>GL_RECONCILIATION_ID</code></td><td><a href="GL_RECONCILIATION.html"><code>GL_RECONCILIATION</code></a></td><td>GL_RECONCILIATION_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="RETURN_ITEM_RESPONSE.html"><code>RETURN_ITEM_RESPONSE</code></a>, <a href="PAYMENT.html"><code>PAYMENT</code></a>, <a href="FIN_ACCOUNT_TRANS_ATTRIBUTE.html"><code>FIN_ACCOUNT_TRANS_ATTRIBUTE</code></a>, <a href="ACCTG_TRANS.html"><code>ACCTG_TRANS</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/moduller/15-odeme.md#fin_account_trans">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Apache OFBiz kaynak koduna göre hazırlandı (Aralık 2026). Tablolar sürüme ve yüklü eklentilere göre değişir. Resmî OFBiz dokümanı değildir. Apache OFBiz, Apache Software Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/FIN_ACCOUNT_TRANS.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

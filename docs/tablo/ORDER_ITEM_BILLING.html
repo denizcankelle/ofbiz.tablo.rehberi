@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ORDER_ITEM_BILLING tablosu: Sipariş satırı ile fatura satırı bağlantısı | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz ORDER_ITEM_BILLING tablosu: Sipariş satırı ile fatura satırı bağlantısı. 8 alanın Türkçe açıklaması ve tipi: ORDER_ID, ORDER_ITEM_SEQ_ID, INVOICE_ID, INVOICE_ITEM_SEQ_ID, ITEM_ISSUANCE_ID, SHIPMENT_RECEIPT_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/ORDER_ITEM_BILLING.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/ORDER_ITEM_BILLING.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/ORDER_ITEM_BILLING.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Tablo Rehberi", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ORDER_ITEM_BILLING", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/ORDER_ITEM_BILLING.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Tablo Rehberi</a> / <a href="../tablolar.html#m9">Siparişler</a></nav>
+<h1><code>ORDER_ITEM_BILLING</code> tablosu</h1>
+<p>Sipariş satırı ile fatura satırı bağlantısı. Apache OFBiz veritabanında, Siparişler modülünde yer alır.</p>
+<p>Birincil anahtar: <code>ORDER_ID + ORDER_ITEM_SEQ_ID + INVOICE_ID + INVOICE_ITEM_SEQ_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>ORDER_ID</code></td><td>Sipariş</td><td>varchar (20)</td></tr>
+<tr><td><code>ORDER_ITEM_SEQ_ID</code></td><td>Sipariş satır numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>INVOICE_ID</code></td><td>Fatura</td><td>varchar (20)</td></tr>
+<tr><td><code>INVOICE_ITEM_SEQ_ID</code></td><td>Fatura satır numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>ITEM_ISSUANCE_ID</code></td><td>Stok çıkışı</td><td>varchar (20)</td></tr>
+<tr><td><code>SHIPMENT_RECEIPT_ID</code></td><td>Mal kabul numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>QUANTITY</code></td><td>Miktar</td><td>numeric (18,6)</td></tr>
+<tr><td><code>AMOUNT</code></td><td>Tutar</td><td>numeric (18,2)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>ORDER_ID</code></td><td><a href="ORDER_HEADER.html"><code>ORDER_HEADER</code></a></td><td>ORDER_ID ile eşleşir</td></tr>
+<tr><td><code>ORDER_ITEM_SEQ_ID</code></td><td><a href="ORDER_ITEM.html"><code>ORDER_ITEM</code></a></td><td>ORDER_ID, ORDER_ITEM_SEQ_ID birlikte eşleşir</td></tr>
+<tr><td><code>INVOICE_ID</code></td><td><a href="INVOICE.html"><code>INVOICE</code></a></td><td>INVOICE_ID ile eşleşir</td></tr>
+<tr><td><code>INVOICE_ITEM_SEQ_ID</code></td><td><a href="INVOICE_ITEM.html"><code>INVOICE_ITEM</code></a></td><td>INVOICE_ID, INVOICE_ITEM_SEQ_ID birlikte eşleşir</td></tr>
+<tr><td><code>SHIPMENT_RECEIPT_ID</code></td><td><a href="SHIPMENT_RECEIPT.html"><code>SHIPMENT_RECEIPT</code></a></td><td>RECEIPT_ID ile eşleşir</td></tr>
+<tr><td><code>ITEM_ISSUANCE_ID</code></td><td><a href="ITEM_ISSUANCE.html"><code>ITEM_ISSUANCE</code></a></td><td>ITEM_ISSUANCE_ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/moduller/10-siparis.md#order_item_billing">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Apache OFBiz kaynak koduna göre hazırlandı (Aralık 2026). Tablolar sürüme ve yüklü eklentilere göre değişir. Resmî OFBiz dokümanı değildir. Apache OFBiz, Apache Software Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/ORDER_ITEM_BILLING.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

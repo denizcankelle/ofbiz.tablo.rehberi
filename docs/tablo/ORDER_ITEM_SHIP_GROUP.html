@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ORDER_ITEM_SHIP_GROUP tablosu: Siparişin sevkiyat grupları (adres, taşıyıcı) | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz ORDER_ITEM_SHIP_GROUP tablosu: Siparişin sevkiyat grupları (adres, taşıyıcı). 20 alanın Türkçe açıklaması ve tipi: ORDER_ID, SHIP_GROUP_SEQ_ID, SHIPMENT_METHOD_TYPE_ID, SUPPLIER_PARTY_ID, SUPPLIER_AGREEMENT_ID, VENDOR_PARTY_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/ORDER_ITEM_SHIP_GROUP.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/ORDER_ITEM_SHIP_GROUP.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/ORDER_ITEM_SHIP_GROUP.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Tablo Rehberi", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ORDER_ITEM_SHIP_GROUP", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/ORDER_ITEM_SHIP_GROUP.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Tablo Rehberi</a> / <a href="../tablolar.html#m9">Siparişler</a></nav>
+<h1><code>ORDER_ITEM_SHIP_GROUP</code> tablosu</h1>
+<p>Siparişin sevkiyat grupları (adres, taşıyıcı). Apache OFBiz veritabanında, Siparişler modülünde yer alır.</p>
+<p>Birincil anahtar: <code>ORDER_ID + SHIP_GROUP_SEQ_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>ORDER_ID</code></td><td>Sipariş</td><td>varchar (20)</td></tr>
+<tr><td><code>SHIP_GROUP_SEQ_ID</code></td><td>Sevkiyat grubu numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>SHIPMENT_METHOD_TYPE_ID</code></td><td>Sevkiyat yöntemi</td><td>varchar (20)</td></tr>
+<tr><td><code>SUPPLIER_PARTY_ID</code></td><td>Tedarikçi</td><td>varchar (20)</td></tr>
+<tr><td><code>SUPPLIER_AGREEMENT_ID</code></td><td>Tedarikçi sözleşmesi</td><td>varchar (20)</td></tr>
+<tr><td><code>VENDOR_PARTY_ID</code></td><td>Satıcı</td><td>varchar (20)</td></tr>
+<tr><td><code>CARRIER_PARTY_ID</code></td><td>Taşıyıcı</td><td>varchar (20)</td></tr>
+<tr><td><code>CARRIER_ROLE_TYPE_ID</code></td><td>Taşıyıcının rolü</td><td>varchar (20)</td></tr>
+<tr><td><code>FACILITY_ID</code></td><td>Tesis</td><td>varchar (20)</td></tr>
+<tr><td><code>CONTACT_MECH_ID</code></td><td>İletişim bilgisi</td><td>varchar (20)</td></tr>
+<tr><td><code>TELECOM_CONTACT_MECH_ID</code></td><td>Telefon</td><td>varchar (20)</td></tr>
+<tr><td><code>TRACKING_NUMBER</code></td><td>Kargo takip numarası</td><td>varchar (60)</td></tr>
+<tr><td><code>SHIPPING_INSTRUCTIONS</code></td><td>Sevkiyat talimatı</td><td>varchar (255)</td></tr>
+<tr><td><code>MAY_SPLIT</code></td><td>Bölünebilir mi? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>GIFT_MESSAGE</code></td><td>Hediye mesajı</td><td>varchar (255)</td></tr>
+<tr><td><code>IS_GIFT</code></td><td>Hediye mi? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>SHIP_AFTER_DATE</code></td><td>Bu tarihten sonra sevk et</td><td>timestamptz</td></tr>
+<tr><td><code>SHIP_BY_DATE</code></td><td>Son sevk tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>ESTIMATED_SHIP_DATE</code></td><td>Tahmini sevk tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>ESTIMATED_DELIVERY_DATE</code></td><td>Tahmini teslim tarihi</td><td>timestamptz</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>ORDER_ID</code></td><td><a href="ORDER_HEADER.html"><code>ORDER_HEADER</code></a></td><td>ORDER_ID ile eşleşir</td></tr>
+<tr><td><code>SUPPLIER_PARTY_ID</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>PARTY_ID ile eşleşir</td></tr>
+<tr><td><code>SUPPLIER_AGREEMENT_ID</code></td><td><a href="AGREEMENT.html"><code>AGREEMENT</code></a></td><td>AGREEMENT_ID ile eşleşir</td></tr>
+<tr><td><code>VENDOR_PARTY_ID</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>PARTY_ID ile eşleşir</td></tr>
+<tr><td><code>CARRIER_ROLE_TYPE_ID</code></td><td><a href="CARRIER_SHIPMENT_METHOD.html"><code>CARRIER_SHIPMENT_METHOD</code></a></td><td>SHIPMENT_METHOD_TYPE_ID, CARRIER_PARTY_ID, CARRIER_ROLE_TYPE_ID birlikte eşleşir</td></tr>
+<tr><td><code>CARRIER_PARTY_ID</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>PARTY_ID ile eşleşir</td></tr>
+<tr><td><code>CARRIER_ROLE_TYPE_ID</code></td><td><a href="PARTY_ROLE.html"><code>PARTY_ROLE</code></a></td><td>CARRIER_PARTY_ID, CARRIER_ROLE_TYPE_ID birlikte eşleşir</td></tr>
+<tr><td><code>FACILITY_ID</code></td><td><a href="FACILITY.html"><code>FACILITY</code></a></td><td>FACILITY_ID ile eşleşir</td></tr>
+<tr><td><code>SHIPMENT_METHOD_TYPE_ID</code></td><td><a href="SHIPMENT_METHOD_TYPE.html"><code>SHIPMENT_METHOD_TYPE</code></a></td><td>SHIPMENT_METHOD_TYPE_ID ile eşleşir</td></tr>
+<tr><td><code>CONTACT_MECH_ID</code></td><td><a href="CONTACT_MECH.html"><code>CONTACT_MECH</code></a></td><td>CONTACT_MECH_ID ile eşleşir</td></tr>
+<tr><td><code>CONTACT_MECH_ID</code></td><td><a href="POSTAL_ADDRESS.html"><code>POSTAL_ADDRESS</code></a></td><td>CONTACT_MECH_ID ile eşleşir</td></tr>
+<tr><td><code>TELECOM_CONTACT_MECH_ID</code></td><td><a href="CONTACT_MECH.html"><code>CONTACT_MECH</code></a></td><td>CONTACT_MECH_ID ile eşleşir</td></tr>
+<tr><td><code>TELECOM_CONTACT_MECH_ID</code></td><td><a href="TELECOM_NUMBER.html"><code>TELECOM_NUMBER</code></a></td><td>CONTACT_MECH_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="ORDER_ADJUSTMENT.html"><code>ORDER_ADJUSTMENT</code></a>, <a href="ORDER_PAYMENT_PREFERENCE.html"><code>ORDER_PAYMENT_PREFERENCE</code></a>, <a href="ORDER_ITEM_SHIP_GROUP_ASSOC.html"><code>ORDER_ITEM_SHIP_GROUP_ASSOC</code></a>, <a href="ORDER_ITEM_SHIP_GRP_INV_RES.html"><code>ORDER_ITEM_SHIP_GRP_INV_RES</code></a>, <a href="ORDER_ITEM_ASSOC.html"><code>ORDER_ITEM_ASSOC</code></a>, <a href="SHIPMENT.html"><code>SHIPMENT</code></a>, <a href="PICKLIST_BIN.html"><code>PICKLIST_BIN</code></a>, <a href="PICKLIST_ITEM.html"><code>PICKLIST_ITEM</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/moduller/10-siparis.md#order_item_ship_group">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Apache OFBiz kaynak koduna göre hazırlandı (Aralık 2026). Tablolar sürüme ve yüklü eklentilere göre değişir. Resmî OFBiz dokümanı değildir. Apache OFBiz, Apache Software Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/ORDER_ITEM_SHIP_GROUP.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

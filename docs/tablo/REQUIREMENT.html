@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>REQUIREMENT tablosu: Satınalma ve üretim ihtiyaçları | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz REQUIREMENT tablosu: Satınalma ve üretim ihtiyaçları. 19 alanın Türkçe açıklaması ve tipi: REQUIREMENT_ID, REQUIREMENT_TYPE_ID, FACILITY_ID, DELIVERABLE_ID, FIXED_ASSET_ID, PRODUCT_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/REQUIREMENT.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/REQUIREMENT.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/REQUIREMENT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Tablo Rehberi", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "REQUIREMENT", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/REQUIREMENT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Tablo Rehberi</a> / <a href="../tablolar.html#m8">Satınalma ve İhtiyaç</a></nav>
+<h1><code>REQUIREMENT</code> tablosu</h1>
+<p>Satınalma ve üretim ihtiyaçları. Apache OFBiz veritabanında, Satınalma ve İhtiyaç modülünde yer alır.</p>
+<p>Birincil anahtar: <code>REQUIREMENT_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>REQUIREMENT_ID</code></td><td>Kaydın kodu (birincil anahtar)</td><td>varchar (20)</td></tr>
+<tr><td><code>REQUIREMENT_TYPE_ID</code></td><td>İhtiyaç kaydı türü</td><td>varchar (20)</td></tr>
+<tr><td><code>FACILITY_ID</code></td><td>Tesis</td><td>varchar (20)</td></tr>
+<tr><td><code>DELIVERABLE_ID</code></td><td>İş çıktısı</td><td>varchar (20)</td></tr>
+<tr><td><code>FIXED_ASSET_ID</code></td><td>Duran varlık</td><td>varchar (20)</td></tr>
+<tr><td><code>PRODUCT_ID</code></td><td>Ürün</td><td>varchar (20)</td></tr>
+<tr><td><code>STATUS_ID</code></td><td>Durum kodu</td><td>varchar (20)</td></tr>
+<tr><td><code>DESCRIPTION</code></td><td>Açıklama</td><td>varchar (255)</td></tr>
+<tr><td><code>REQUIREMENT_START_DATE</code></td><td>İhtiyaç başlangıcı</td><td>timestamptz</td></tr>
+<tr><td><code>REQUIRED_BY_DATE</code></td><td>İstenen tarih</td><td>timestamptz</td></tr>
+<tr><td><code>ESTIMATED_BUDGET</code></td><td>Tahmini bütçe</td><td>numeric (18,2)</td></tr>
+<tr><td><code>QUANTITY</code></td><td>Miktar</td><td>numeric (18,6)</td></tr>
+<tr><td><code>USE_CASE</code></td><td>Kullanım durumu</td><td>text</td></tr>
+<tr><td><code>REASON</code></td><td>Neden</td><td>varchar (255)</td></tr>
+<tr><td><code>CREATED_DATE</code></td><td>Oluşturma tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>CREATED_BY_USER_LOGIN</code></td><td>Oluşturan kullanıcı</td><td>varchar (255)</td></tr>
+<tr><td><code>LAST_MODIFIED_DATE</code></td><td>Son değişiklik tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>LAST_MODIFIED_BY_USER_LOGIN</code></td><td>Son değiştiren kullanıcı</td><td>varchar (255)</td></tr>
+<tr><td><code>FACILITY_ID_TO</code></td><td>Hedef tesis</td><td>varchar (20)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>REQUIREMENT_TYPE_ID</code></td><td><a href="REQUIREMENT_TYPE.html"><code>REQUIREMENT_TYPE</code></a></td><td>REQUIREMENT_TYPE_ID ile eşleşir</td></tr>
+<tr><td><code>FACILITY_ID</code></td><td><a href="FACILITY.html"><code>FACILITY</code></a></td><td>FACILITY_ID ile eşleşir</td></tr>
+<tr><td><code>DELIVERABLE_ID</code></td><td><a href="DELIVERABLE.html"><code>DELIVERABLE</code></a></td><td>DELIVERABLE_ID ile eşleşir</td></tr>
+<tr><td><code>FIXED_ASSET_ID</code></td><td><a href="FIXED_ASSET.html"><code>FIXED_ASSET</code></a></td><td>FIXED_ASSET_ID ile eşleşir</td></tr>
+<tr><td><code>PRODUCT_ID</code></td><td><a href="PRODUCT.html"><code>PRODUCT</code></a></td><td>PRODUCT_ID ile eşleşir</td></tr>
+<tr><td><code>STATUS_ID</code></td><td><a href="STATUS_ITEM.html"><code>STATUS_ITEM</code></a></td><td>STATUS_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="REQUIREMENT_STATUS.html"><code>REQUIREMENT_STATUS</code></a>, <a href="REQUIREMENT_ROLE.html"><code>REQUIREMENT_ROLE</code></a>, <a href="REQUIREMENT_ATTRIBUTE.html"><code>REQUIREMENT_ATTRIBUTE</code></a>, <a href="REQUIREMENT_BUDGET_ALLOCATION.html"><code>REQUIREMENT_BUDGET_ALLOCATION</code></a>, <a href="REQUIREMENT_CUST_REQUEST.html"><code>REQUIREMENT_CUST_REQUEST</code></a>, <a href="ORDER_REQUIREMENT_COMMITMENT.html"><code>ORDER_REQUIREMENT_COMMITMENT</code></a>, <a href="DESIRED_FEATURE.html"><code>DESIRED_FEATURE</code></a>, <a href="WORK_REQUIREMENT_FULFILLMENT.html"><code>WORK_REQUIREMENT_FULFILLMENT</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/moduller/09-satinalma.md#requirement">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Apache OFBiz kaynak koduna göre hazırlandı (Aralık 2026). Tablolar sürüme ve yüklü eklentilere göre değişir. Resmî OFBiz dokümanı değildir. Apache OFBiz, Apache Software Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/REQUIREMENT.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

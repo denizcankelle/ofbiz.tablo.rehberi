@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SUPPLIER_PRODUCT table: Supplier prices and lead times of products | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz table SUPPLIER_PRODUCT: Supplier prices and lead times of products. Descriptions and types of its 20 fields: PRODUCT_ID, PARTY_ID, CURRENCY_UOM_ID, MINIMUM_ORDER_QUANTITY, AVAILABLE_FROM_DATE, AVAILABLE_THRU_DATE.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/SUPPLIER_PRODUCT.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/SUPPLIER_PRODUCT.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/SUPPLIER_PRODUCT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Table Guide", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "SUPPLIER_PRODUCT", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/SUPPLIER_PRODUCT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Table Guide</a> / <a href="../tablolar.html#m8">Purchasing and Requirements</a></nav>
+<h1><code>SUPPLIER_PRODUCT</code> table</h1>
+<p>Supplier prices and lead times of products. Part of the Purchasing and Requirements module in the Apache OFBiz database.</p>
+<p>Primary key: <code>PRODUCT_ID + PARTY_ID + CURRENCY_UOM_ID + MINIMUM_ORDER_QUANTITY + AVAILABLE_FROM_DATE</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>PRODUCT_ID</code></td><td>Product</td><td>varchar (20)</td></tr>
+<tr><td><code>PARTY_ID</code></td><td>Party</td><td>varchar (20)</td></tr>
+<tr><td><code>CURRENCY_UOM_ID</code></td><td>Currency</td><td>varchar (20)</td></tr>
+<tr><td><code>MINIMUM_ORDER_QUANTITY</code></td><td>Minimum order quantity</td><td>numeric (18,6)</td></tr>
+<tr><td><code>AVAILABLE_FROM_DATE</code></td><td>First purchase date</td><td>timestamptz</td></tr>
+<tr><td><code>AVAILABLE_THRU_DATE</code></td><td>Last purchase date</td><td>timestamptz</td></tr>
+<tr><td><code>SUPPLIER_PREF_ORDER_ID</code></td><td>Supplier pref order</td><td>varchar (20)</td></tr>
+<tr><td><code>SUPPLIER_RATING_TYPE_ID</code></td><td>Supplier rating type</td><td>varchar (20)</td></tr>
+<tr><td><code>STANDARD_LEAD_TIME_DAYS</code></td><td>Standard lead time in days</td><td>numeric (18,6)</td></tr>
+<tr><td><code>ORDER_QTY_INCREMENTS</code></td><td>Order quantity increments</td><td>numeric (18,6)</td></tr>
+<tr><td><code>UNITS_INCLUDED</code></td><td>Units included</td><td>numeric (18,6)</td></tr>
+<tr><td><code>QUANTITY_UOM_ID</code></td><td>Quantity unit</td><td>varchar (20)</td></tr>
+<tr><td><code>AGREEMENT_ID</code></td><td>Agreement</td><td>varchar (20)</td></tr>
+<tr><td><code>AGREEMENT_ITEM_SEQ_ID</code></td><td>Agreement item number</td><td>varchar (20)</td></tr>
+<tr><td><code>LAST_PRICE</code></td><td>Last price</td><td>numeric (18,3)</td></tr>
+<tr><td><code>SHIPPING_PRICE</code></td><td>Shipping price</td><td>numeric (18,3)</td></tr>
+<tr><td><code>SUPPLIER_PRODUCT_NAME</code></td><td>Product name of the supplier</td><td>varchar (100)</td></tr>
+<tr><td><code>SUPPLIER_PRODUCT_ID</code></td><td>Product ID of the supplier</td><td>varchar (60)</td></tr>
+<tr><td><code>CAN_DROP_SHIP</code></td><td>Can drop ship? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>COMMENTS</code></td><td>Comments</td><td>varchar (255)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>PRODUCT_ID</code></td><td><a href="PRODUCT.html"><code>PRODUCT</code></a></td><td>matches PRODUCT_ID</td></tr>
+<tr><td><code>PARTY_ID</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>matches PARTY_ID</td></tr>
+<tr><td><code>SUPPLIER_PREF_ORDER_ID</code></td><td><a href="SUPPLIER_PREF_ORDER.html"><code>SUPPLIER_PREF_ORDER</code></a></td><td>matches SUPPLIER_PREF_ORDER_ID</td></tr>
+<tr><td><code>SUPPLIER_RATING_TYPE_ID</code></td><td><a href="SUPPLIER_RATING_TYPE.html"><code>SUPPLIER_RATING_TYPE</code></a></td><td>matches SUPPLIER_RATING_TYPE_ID</td></tr>
+<tr><td><code>CURRENCY_UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>matches UOM_ID</td></tr>
+<tr><td><code>QUANTITY_UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>matches UOM_ID</td></tr>
+<tr><td><code>AGREEMENT_ITEM_SEQ_ID</code></td><td><a href="AGREEMENT_ITEM.html"><code>AGREEMENT_ITEM</code></a></td><td>AGREEMENT_ID, AGREEMENT_ITEM_SEQ_ID match together</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/en/modules/09-satinalma.md#supplier_product">Open on GitHub</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the Apache OFBiz source code (December 2026). Tables vary by version and installed plugins. Not official OFBiz documentation. Apache OFBiz is a trademark of the Apache Software Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/SUPPLIER_PRODUCT.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

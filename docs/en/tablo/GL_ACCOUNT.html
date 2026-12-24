@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GL_ACCOUNT table: Chart of accounts | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz table GL_ACCOUNT: Chart of accounts. Descriptions and types of its 11 fields: GL_ACCOUNT_ID, GL_ACCOUNT_TYPE_ID, GL_ACCOUNT_CLASS_ID, GL_RESOURCE_TYPE_ID, GL_XBRL_CLASS_ID, PARENT_GL_ACCOUNT_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/GL_ACCOUNT.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/GL_ACCOUNT.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/GL_ACCOUNT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Table Guide", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "GL_ACCOUNT", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/GL_ACCOUNT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Table Guide</a> / <a href="../tablolar.html#m15">Accounting and Budgets</a></nav>
+<h1><code>GL_ACCOUNT</code> table</h1>
+<p>Chart of accounts. Part of the Accounting and Budgets module in the Apache OFBiz database.</p>
+<p>Primary key: <code>GL_ACCOUNT_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>GL_ACCOUNT_ID</code></td><td>Record ID (primary key)</td><td>varchar (20)</td></tr>
+<tr><td><code>GL_ACCOUNT_TYPE_ID</code></td><td>Ledger account type</td><td>varchar (20)</td></tr>
+<tr><td><code>GL_ACCOUNT_CLASS_ID</code></td><td>Ledger account class</td><td>varchar (20)</td></tr>
+<tr><td><code>GL_RESOURCE_TYPE_ID</code></td><td>Ledger resource type</td><td>varchar (20)</td></tr>
+<tr><td><code>GL_XBRL_CLASS_ID</code></td><td>Ledger xbrl class</td><td>varchar (20)</td></tr>
+<tr><td><code>PARENT_GL_ACCOUNT_ID</code></td><td>Parent account</td><td>varchar (20)</td></tr>
+<tr><td><code>ACCOUNT_CODE</code></td><td>Account code</td><td>varchar (100)</td></tr>
+<tr><td><code>ACCOUNT_NAME</code></td><td>Account name</td><td>varchar (100)</td></tr>
+<tr><td><code>DESCRIPTION</code></td><td>Description</td><td>varchar (255)</td></tr>
+<tr><td><code>PRODUCT_ID</code></td><td>Product</td><td>varchar (20)</td></tr>
+<tr><td><code>EXTERNAL_ID</code></td><td>ID in an external system</td><td>varchar (20)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>GL_ACCOUNT_TYPE_ID</code></td><td><a href="GL_ACCOUNT_TYPE.html"><code>GL_ACCOUNT_TYPE</code></a></td><td>matches GL_ACCOUNT_TYPE_ID</td></tr>
+<tr><td><code>GL_ACCOUNT_CLASS_ID</code></td><td><a href="GL_ACCOUNT_CLASS.html"><code>GL_ACCOUNT_CLASS</code></a></td><td>matches GL_ACCOUNT_CLASS_ID</td></tr>
+<tr><td><code>GL_RESOURCE_TYPE_ID</code></td><td><a href="GL_RESOURCE_TYPE.html"><code>GL_RESOURCE_TYPE</code></a></td><td>matches GL_RESOURCE_TYPE_ID</td></tr>
+<tr><td><code>GL_XBRL_CLASS_ID</code></td><td><a href="GL_XBRL_CLASS.html"><code>GL_XBRL_CLASS</code></a></td><td>matches GL_XBRL_CLASS_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="PRODUCT_GL_ACCOUNT.html"><code>PRODUCT_GL_ACCOUNT</code></a>, <a href="PRODUCT_CATEGORY_GL_ACCOUNT.html"><code>PRODUCT_CATEGORY_GL_ACCOUNT</code></a>, <a href="ORDER_ITEM.html"><code>ORDER_ITEM</code></a>, <a href="ORDER_ADJUSTMENT.html"><code>ORDER_ADJUSTMENT</code></a>, <a href="QUOTE_ADJUSTMENT.html"><code>QUOTE_ADJUSTMENT</code></a>, <a href="RETURN_ADJUSTMENT.html"><code>RETURN_ADJUSTMENT</code></a>, <a href="INVOICE_ITEM.html"><code>INVOICE_ITEM</code></a>, <a href="INVOICE_ITEM_TYPE_GL_ACCOUNT.html"><code>INVOICE_ITEM_TYPE_GL_ACCOUNT</code></a>, <a href="TAX_AUTHORITY_GL_ACCOUNT.html"><code>TAX_AUTHORITY_GL_ACCOUNT</code></a>, <a href="INVOICE_ITEM_TYPE.html"><code>INVOICE_ITEM_TYPE</code></a>, <a href="PAYMENT.html"><code>PAYMENT</code></a>, <a href="PAYMENT_APPLICATION.html"><code>PAYMENT_APPLICATION</code></a>, <a href="PAYMENT_METHOD.html"><code>PAYMENT_METHOD</code></a>, <a href="PAYMENT_METHOD_TYPE.html"><code>PAYMENT_METHOD_TYPE</code></a>, <a href="PAYMENT_METHOD_TYPE_GL_ACCOUNT.html"><code>PAYMENT_METHOD_TYPE_GL_ACCOUNT</code></a>, <a href="FIN_ACCOUNT.html"><code>FIN_ACCOUNT</code></a>, <a href="FIN_ACCOUNT_TYPE_GL_ACCOUNT.html"><code>FIN_ACCOUNT_TYPE_GL_ACCOUNT</code></a>, <a href="ACCTG_TRANS_ENTRY.html"><code>ACCTG_TRANS_ENTRY</code></a>, <a href="GL_ACCOUNT_ROLE.html"><code>GL_ACCOUNT_ROLE</code></a>, <a href="GL_ACCOUNT_ORGANIZATION.html"><code>GL_ACCOUNT_ORGANIZATION</code></a>, <a href="GL_ACCOUNT_HISTORY.html"><code>GL_ACCOUNT_HISTORY</code></a>, <a href="GL_ACCOUNT_GROUP_MEMBER.html"><code>GL_ACCOUNT_GROUP_MEMBER</code></a>, <a href="GL_ACCOUNT_TYPE_DEFAULT.html"><code>GL_ACCOUNT_TYPE_DEFAULT</code></a>, <a href="GL_ACCOUNT_CATEGORY_MEMBER.html"><code>GL_ACCOUNT_CATEGORY_MEMBER</code></a>, <a href="GL_BUDGET_XREF.html"><code>GL_BUDGET_XREF</code></a>, <a href="GL_RECONCILIATION.html"><code>GL_RECONCILIATION</code></a>, <a href="PARTY_GL_ACCOUNT.html"><code>PARTY_GL_ACCOUNT</code></a>, <a href="VARIANCE_REASON_GL_ACCOUNT.html"><code>VARIANCE_REASON_GL_ACCOUNT</code></a>, <a href="FIXED_ASSET_TYPE_GL_ACCOUNT.html"><code>FIXED_ASSET_TYPE_GL_ACCOUNT</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/en/modules/16-muhasebe.md#gl_account">Open on GitHub</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the Apache OFBiz source code (December 2026). Tables vary by version and installed plugins. Not official OFBiz documentation. Apache OFBiz is a trademark of the Apache Software Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/GL_ACCOUNT.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

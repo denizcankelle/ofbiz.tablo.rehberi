@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SHIPMENT_TIME_ESTIMATE tablosu: Tahmini taşıma süreleri | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz SHIPMENT_TIME_ESTIMATE tablosu: Tahmini taşıma süreleri. 10 alanın Türkçe açıklaması ve tipi: SHIPMENT_METHOD_TYPE_ID, PARTY_ID, ROLE_TYPE_ID, GEO_ID_TO, GEO_ID_FROM, FROM_DATE.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/SHIPMENT_TIME_ESTIMATE.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/SHIPMENT_TIME_ESTIMATE.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/SHIPMENT_TIME_ESTIMATE.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Tablo Rehberi", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "SHIPMENT_TIME_ESTIMATE", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/SHIPMENT_TIME_ESTIMATE.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Tablo Rehberi</a> / <a href="../tablolar.html#m12">Sevkiyat ve Mal Kabul</a></nav>
+<h1><code>SHIPMENT_TIME_ESTIMATE</code> tablosu</h1>
+<p>Tahmini taşıma süreleri. Apache OFBiz veritabanında, Sevkiyat ve Mal Kabul modülünde yer alır.</p>
+<p>Birincil anahtar: <code>SHIPMENT_METHOD_TYPE_ID + PARTY_ID + ROLE_TYPE_ID + GEO_ID_TO + GEO_ID_FROM + FROM_DATE</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>SHIPMENT_METHOD_TYPE_ID</code></td><td>Sevkiyat yöntemi</td><td>varchar (20)</td></tr>
+<tr><td><code>PARTY_ID</code></td><td>Kişi veya kuruluş</td><td>varchar (20)</td></tr>
+<tr><td><code>ROLE_TYPE_ID</code></td><td>Rol türü</td><td>varchar (20)</td></tr>
+<tr><td><code>GEO_ID_TO</code></td><td>İkinci bölge</td><td>varchar (20)</td></tr>
+<tr><td><code>GEO_ID_FROM</code></td><td>Çıkış bölgesi</td><td>varchar (20)</td></tr>
+<tr><td><code>FROM_DATE</code></td><td>Başlangıç tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>THRU_DATE</code></td><td>Bitiş tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>LEAD_TIME</code></td><td>Teslim süresi</td><td>numeric (18,6)</td></tr>
+<tr><td><code>LEAD_TIME_UOM_ID</code></td><td>Teslim süresi (birim)</td><td>varchar (20)</td></tr>
+<tr><td><code>SEQUENCE_NUMBER</code></td><td>Sıra numarası</td><td>numeric (20,0)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>ROLE_TYPE_ID</code></td><td><a href="CARRIER_SHIPMENT_METHOD.html"><code>CARRIER_SHIPMENT_METHOD</code></a></td><td>SHIPMENT_METHOD_TYPE_ID, PARTY_ID, ROLE_TYPE_ID birlikte eşleşir</td></tr>
+<tr><td><code>GEO_ID_TO</code></td><td><a href="GEO.html"><code>GEO</code></a></td><td>GEO_ID ile eşleşir</td></tr>
+<tr><td><code>GEO_ID_FROM</code></td><td><a href="GEO.html"><code>GEO</code></a></td><td>GEO_ID ile eşleşir</td></tr>
+<tr><td><code>LEAD_TIME_UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>UOM_ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/moduller/13-sevkiyat.md#shipment_time_estimate">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Apache OFBiz kaynak koduna göre hazırlandı (Aralık 2026). Tablolar sürüme ve yüklü eklentilere göre değişir. Resmî OFBiz dokümanı değildir. Apache OFBiz, Apache Software Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/SHIPMENT_TIME_ESTIMATE.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

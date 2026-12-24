@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GIFT_CARD_FULFILLMENT tablosu: Hediye kartı yüklemeleri | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz GIFT_CARD_FULFILLMENT tablosu: Hediye kartı yüklemeleri. 14 alanın Türkçe açıklaması ve tipi: FULFILLMENT_ID, TYPE_ENUM_ID, MERCHANT_ID, PARTY_ID, ORDER_ID, ORDER_ITEM_SEQ_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/GIFT_CARD_FULFILLMENT.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/GIFT_CARD_FULFILLMENT.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/GIFT_CARD_FULFILLMENT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Tablo Rehberi", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "GIFT_CARD_FULFILLMENT", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/GIFT_CARD_FULFILLMENT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Tablo Rehberi</a> / <a href="../tablolar.html#m14">Ödeme ve Finans Hesabı</a></nav>
+<h1><code>GIFT_CARD_FULFILLMENT</code> tablosu</h1>
+<p>Hediye kartı yüklemeleri. Apache OFBiz veritabanında, Ödeme ve Finans Hesabı modülünde yer alır.</p>
+<p>Birincil anahtar: <code>FULFILLMENT_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>FULFILLMENT_ID</code></td><td>Kaydın kodu (birincil anahtar)</td><td>varchar (20)</td></tr>
+<tr><td><code>TYPE_ENUM_ID</code></td><td>Tür</td><td>varchar (20)</td></tr>
+<tr><td><code>MERCHANT_ID</code></td><td>İşyeri numarası</td><td>varchar (255)</td></tr>
+<tr><td><code>PARTY_ID</code></td><td>Kişi veya kuruluş</td><td>varchar (20)</td></tr>
+<tr><td><code>ORDER_ID</code></td><td>Sipariş</td><td>varchar (20)</td></tr>
+<tr><td><code>ORDER_ITEM_SEQ_ID</code></td><td>Sipariş satır numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>SURVEY_RESPONSE_ID</code></td><td>Anket yanıtı</td><td>varchar (20)</td></tr>
+<tr><td><code>CARD_NUMBER</code></td><td>Kart numarası (şifreli saklanabilir)</td><td>varchar (255)</td></tr>
+<tr><td><code>PIN_NUMBER</code></td><td>PIN (şifreli saklanır)</td><td>varchar (255)</td></tr>
+<tr><td><code>AMOUNT</code></td><td>Tutar</td><td>numeric (18,2)</td></tr>
+<tr><td><code>RESPONSE_CODE</code></td><td>Yanıt kodu</td><td>varchar (60)</td></tr>
+<tr><td><code>REFERENCE_NUM</code></td><td>Referans numarası (çek, dekont)</td><td>varchar (60)</td></tr>
+<tr><td><code>AUTH_CODE</code></td><td>Yetki kodu</td><td>varchar (60)</td></tr>
+<tr><td><code>FULFILLMENT_DATE</code></td><td>Karşılanma tarihi</td><td>timestamptz</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>TYPE_ENUM_ID</code></td><td><a href="ENUMERATION.html"><code>ENUMERATION</code></a></td><td>ENUM_ID ile eşleşir</td></tr>
+<tr><td><code>PARTY_ID</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>PARTY_ID ile eşleşir</td></tr>
+<tr><td><code>ORDER_ID</code></td><td><a href="ORDER_HEADER.html"><code>ORDER_HEADER</code></a></td><td>ORDER_ID ile eşleşir</td></tr>
+<tr><td><code>ORDER_ITEM_SEQ_ID</code></td><td><a href="ORDER_ITEM.html"><code>ORDER_ITEM</code></a></td><td>ORDER_ID, ORDER_ITEM_SEQ_ID birlikte eşleşir</td></tr>
+<tr><td><code>SURVEY_RESPONSE_ID</code></td><td><a href="SURVEY_RESPONSE.html"><code>SURVEY_RESPONSE</code></a></td><td>SURVEY_RESPONSE_ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/moduller/15-odeme.md#gift_card_fulfillment">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Apache OFBiz kaynak koduna göre hazırlandı (Aralık 2026). Tablolar sürüme ve yüklü eklentilere göre değişir. Resmî OFBiz dokümanı değildir. Apache OFBiz, Apache Software Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/GIFT_CARD_FULFILLMENT.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

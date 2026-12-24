@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TENANT tablosu: Çok kiracılı kurulumda kiracılar | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz TENANT tablosu: Çok kiracılı kurulumda kiracılar. 3 alanın Türkçe açıklaması ve tipi: TENANT_ID, TENANT_NAME, DISABLED.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/TENANT.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/TENANT.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/TENANT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Tablo Rehberi", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TENANT", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/TENANT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Tablo Rehberi</a> / <a href="../tablolar.html#m23">Sistem, Kullanıcı ve Yetki</a></nav>
+<h1><code>TENANT</code> tablosu</h1>
+<p>Çok kiracılı kurulumda kiracılar. Apache OFBiz veritabanında, Sistem, Kullanıcı ve Yetki modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>TENANT_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>TENANT_ID</code></td><td>Kaydın kodu (birincil anahtar)</td><td>varchar (20)</td></tr>
+<tr><td><code>TENANT_NAME</code></td><td>Kiracı adı</td><td>varchar (100)</td></tr>
+<tr><td><code>DISABLED</code></td><td>Kapalı mı? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="TENANT_DATA_SOURCE.html"><code>TENANT_DATA_SOURCE</code></a>, <a href="TENANT_DOMAIN_NAME.html"><code>TENANT_DOMAIN_NAME</code></a>, <a href="TENANT_COMPONENT.html"><code>TENANT_COMPONENT</code></a>, <a href="TENANT_KEY_ENCRYPTING_KEY.html"><code>TENANT_KEY_ENCRYPTING_KEY</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/moduller/24-sistem.md#tenant">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Apache OFBiz kaynak koduna göre hazırlandı (Aralık 2026). Tablolar sürüme ve yüklü eklentilere göre değişir. Resmî OFBiz dokümanı değildir. Apache OFBiz, Apache Software Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/TENANT.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

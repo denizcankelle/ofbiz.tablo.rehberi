@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PARTY_ACCTG_PREFERENCE table: Accounting preferences of an organization | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz table PARTY_ACCTG_PREFERENCE: Accounting preferences of an organization. Descriptions and types of its 14 fields: PARTY_ID, FISCAL_YEAR_START_MONTH, FISCAL_YEAR_START_DAY, COGS_METHOD_ID, BASE_CURRENCY_UOM_ID, INVOICE_ID_PREFIX.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/PARTY_ACCTG_PREFERENCE.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/PARTY_ACCTG_PREFERENCE.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/PARTY_ACCTG_PREFERENCE.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Table Guide", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PARTY_ACCTG_PREFERENCE", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/PARTY_ACCTG_PREFERENCE.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Table Guide</a> / <a href="../tablolar.html#m15">Accounting and Budgets</a></nav>
+<h1><code>PARTY_ACCTG_PREFERENCE</code> table</h1>
+<p>Accounting preferences of an organization. Part of the Accounting and Budgets module in the Apache OFBiz database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>PARTY_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>PARTY_ID</code></td><td>Party</td><td>varchar (20)</td></tr>
+<tr><td><code>FISCAL_YEAR_START_MONTH</code></td><td>Month the fiscal year starts</td><td>numeric (20,0)</td></tr>
+<tr><td><code>FISCAL_YEAR_START_DAY</code></td><td>Day the fiscal year starts</td><td>numeric (20,0)</td></tr>
+<tr><td><code>COGS_METHOD_ID</code></td><td>Cost of goods sold method</td><td>varchar (20)</td></tr>
+<tr><td><code>BASE_CURRENCY_UOM_ID</code></td><td>Base currency</td><td>varchar (20)</td></tr>
+<tr><td><code>INVOICE_ID_PREFIX</code></td><td>Invoice number prefix</td><td>varchar (10)</td></tr>
+<tr><td><code>LAST_INVOICE_NUMBER</code></td><td>Last invoice number</td><td>numeric (20,0)</td></tr>
+<tr><td><code>QUOTE_ID_PREFIX</code></td><td>Quotation number prefix</td><td>varchar (10)</td></tr>
+<tr><td><code>LAST_QUOTE_NUMBER</code></td><td>Last quotation number</td><td>numeric (20,0)</td></tr>
+<tr><td><code>ORDER_ID_PREFIX</code></td><td>Order number prefix</td><td>varchar (10)</td></tr>
+<tr><td><code>LAST_ORDER_NUMBER</code></td><td>Last order number</td><td>numeric (20,0)</td></tr>
+<tr><td><code>REFUND_PAYMENT_METHOD_ID</code></td><td>Refund payment method</td><td>varchar (20)</td></tr>
+<tr><td><code>ERROR_GL_JOURNAL_ID</code></td><td>Journal for erroneous transactions</td><td>varchar (20)</td></tr>
+<tr><td><code>ENABLE_ACCOUNTING</code></td><td>Accounting enabled? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>PARTY_ID</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>matches PARTY_ID</td></tr>
+<tr><td><code>COGS_METHOD_ID</code></td><td><a href="ENUMERATION.html"><code>ENUMERATION</code></a></td><td>matches ENUM_ID</td></tr>
+<tr><td><code>BASE_CURRENCY_UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>matches UOM_ID</td></tr>
+<tr><td><code>REFUND_PAYMENT_METHOD_ID</code></td><td><a href="PAYMENT_METHOD.html"><code>PAYMENT_METHOD</code></a></td><td>matches PAYMENT_METHOD_ID</td></tr>
+<tr><td><code>ERROR_GL_JOURNAL_ID</code></td><td><a href="GL_JOURNAL.html"><code>GL_JOURNAL</code></a></td><td>matches GL_JOURNAL_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="PARTY_PREF_DOC_TYPE_TPL.html"><code>PARTY_PREF_DOC_TYPE_TPL</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/en/modules/16-muhasebe.md#party_acctg_preference">Open on GitHub</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the Apache OFBiz source code (December 2026). Tables vary by version and installed plugins. Not official OFBiz documentation. Apache OFBiz is a trademark of the Apache Software Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PARTY_ACCTG_PREFERENCE.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

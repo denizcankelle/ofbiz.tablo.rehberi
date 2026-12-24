@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FIXED_ASSET table: Fixed assets, machines, vehicles | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz table FIXED_ASSET: Fixed assets, machines, vehicles. Descriptions and types of its 22 fields: FIXED_ASSET_ID, FIXED_ASSET_TYPE_ID, PARENT_FIXED_ASSET_ID, INSTANCE_OF_PRODUCT_ID, PARTY_ID, ROLE_TYPE_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/FIXED_ASSET.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/FIXED_ASSET.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/FIXED_ASSET.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Table Guide", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FIXED_ASSET", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/FIXED_ASSET.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Table Guide</a> / <a href="../tablolar.html#m16">Fixed Assets</a></nav>
+<h1><code>FIXED_ASSET</code> table</h1>
+<p>Fixed assets, machines, vehicles. Part of the Fixed Assets module in the Apache OFBiz database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>FIXED_ASSET_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>FIXED_ASSET_ID</code></td><td>Record ID (primary key)</td><td>varchar (20)</td></tr>
+<tr><td><code>FIXED_ASSET_TYPE_ID</code></td><td>Fixed asset type</td><td>varchar (20)</td></tr>
+<tr><td><code>PARENT_FIXED_ASSET_ID</code></td><td>Parent fixed asset</td><td>varchar (20)</td></tr>
+<tr><td><code>INSTANCE_OF_PRODUCT_ID</code></td><td>Product it is an instance of</td><td>varchar (20)</td></tr>
+<tr><td><code>PARTY_ID</code></td><td>Party</td><td>varchar (20)</td></tr>
+<tr><td><code>ROLE_TYPE_ID</code></td><td>Role type</td><td>varchar (20)</td></tr>
+<tr><td><code>FIXED_ASSET_NAME</code></td><td>Fixed asset name</td><td>varchar (100)</td></tr>
+<tr><td><code>ACQUIRE_ORDER_ID</code></td><td>Purchase order</td><td>varchar (20)</td></tr>
+<tr><td><code>DATE_ACQUIRED</code></td><td>Acquisition date</td><td>timestamptz</td></tr>
+<tr><td><code>DATE_LAST_SERVICED</code></td><td>Last service date</td><td>timestamptz</td></tr>
+<tr><td><code>DATE_NEXT_SERVICE</code></td><td>Next service date</td><td>timestamptz</td></tr>
+<tr><td><code>EXPECTED_END_OF_LIFE</code></td><td>Expected end of life</td><td>date</td></tr>
+<tr><td><code>ACTUAL_END_OF_LIFE</code></td><td>Actual end of life</td><td>date</td></tr>
+<tr><td><code>PRODUCTION_CAPACITY</code></td><td>Production capacity</td><td>numeric (18,6)</td></tr>
+<tr><td><code>UOM_ID</code></td><td>Unit of measure</td><td>varchar (20)</td></tr>
+<tr><td><code>CALENDAR_ID</code></td><td>Production calendar</td><td>varchar (20)</td></tr>
+<tr><td><code>SERIAL_NUMBER</code></td><td>Serial number</td><td>varchar (255)</td></tr>
+<tr><td><code>LOCATED_AT_FACILITY_ID</code></td><td>Facility it is located at</td><td>varchar (20)</td></tr>
+<tr><td><code>SALVAGE_VALUE</code></td><td>Salvage value</td><td>numeric (18,2)</td></tr>
+<tr><td><code>DEPRECIATION</code></td><td>Accumulated depreciation</td><td>numeric (18,2)</td></tr>
+<tr><td><code>PURCHASE_COST</code></td><td>Purchase cost</td><td>numeric (18,2)</td></tr>
+<tr><td><code>PURCHASE_COST_UOM_ID</code></td><td>Currency of the purchase cost</td><td>varchar (20)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>FIXED_ASSET_TYPE_ID</code></td><td><a href="FIXED_ASSET_TYPE.html"><code>FIXED_ASSET_TYPE</code></a></td><td>matches FIXED_ASSET_TYPE_ID</td></tr>
+<tr><td><code>INSTANCE_OF_PRODUCT_ID</code></td><td><a href="PRODUCT.html"><code>PRODUCT</code></a></td><td>matches PRODUCT_ID</td></tr>
+<tr><td><code>PARTY_ID</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>matches PARTY_ID</td></tr>
+<tr><td><code>ROLE_TYPE_ID</code></td><td><a href="ROLE_TYPE.html"><code>ROLE_TYPE</code></a></td><td>matches ROLE_TYPE_ID</td></tr>
+<tr><td><code>ROLE_TYPE_ID</code></td><td><a href="PARTY_ROLE.html"><code>PARTY_ROLE</code></a></td><td>PARTY_ID, ROLE_TYPE_ID match together</td></tr>
+<tr><td><code>ACQUIRE_ORDER_ID</code></td><td><a href="ORDER_HEADER.html"><code>ORDER_HEADER</code></a></td><td>matches ORDER_ID</td></tr>
+<tr><td><code>UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>matches UOM_ID</td></tr>
+<tr><td><code>CALENDAR_ID</code></td><td><a href="TECH_DATA_CALENDAR.html"><code>TECH_DATA_CALENDAR</code></a></td><td>matches CALENDAR_ID</td></tr>
+<tr><td><code>LOCATED_AT_FACILITY_ID</code></td><td><a href="FACILITY.html"><code>FACILITY</code></a></td><td>matches FACILITY_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="INVENTORY_ITEM.html"><code>INVENTORY_ITEM</code></a>, <a href="REQUIREMENT.html"><code>REQUIREMENT</code></a>, <a href="DELIVERY.html"><code>DELIVERY</code></a>, <a href="ACCTG_TRANS.html"><code>ACCTG_TRANS</code></a>, <a href="FIXED_ASSET_ATTRIBUTE.html"><code>FIXED_ASSET_ATTRIBUTE</code></a>, <a href="FIXED_ASSET_DEP_METHOD.html"><code>FIXED_ASSET_DEP_METHOD</code></a>, <a href="FIXED_ASSET_GEO_POINT.html"><code>FIXED_ASSET_GEO_POINT</code></a>, <a href="FIXED_ASSET_IDENT.html"><code>FIXED_ASSET_IDENT</code></a>, <a href="FIXED_ASSET_MAINT.html"><code>FIXED_ASSET_MAINT</code></a>, <a href="FIXED_ASSET_MAINT_ORDER.html"><code>FIXED_ASSET_MAINT_ORDER</code></a>, <a href="FIXED_ASSET_PRODUCT.html"><code>FIXED_ASSET_PRODUCT</code></a>, <a href="FIXED_ASSET_TYPE_GL_ACCOUNT.html"><code>FIXED_ASSET_TYPE_GL_ACCOUNT</code></a>, <a href="FIXED_ASSET_REGISTRATION.html"><code>FIXED_ASSET_REGISTRATION</code></a>, <a href="FIXED_ASSET_STD_COST.html"><code>FIXED_ASSET_STD_COST</code></a>, <a href="PARTY_FIXED_ASSET_ASSIGNMENT.html"><code>PARTY_FIXED_ASSET_ASSIGNMENT</code></a>, <a href="ACCOMMODATION_MAP.html"><code>ACCOMMODATION_MAP</code></a>, <a href="ACCOMMODATION_SPOT.html"><code>ACCOMMODATION_SPOT</code></a>, <a href="COST_COMPONENT.html"><code>COST_COMPONENT</code></a>, <a href="WORK_EFFORT.html"><code>WORK_EFFORT</code></a>, <a href="WORK_EFFORT_FIXED_ASSET_ASSIGN.html"><code>WORK_EFFORT_FIXED_ASSET_ASSIGN</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/en/modules/17-varlik.md#fixed_asset">Open on GitHub</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the Apache OFBiz source code (December 2026). Tables vary by version and installed plugins. Not official OFBiz documentation. Apache OFBiz is a trademark of the Apache Software Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/FIXED_ASSET.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GIFT_CARD tablosu: Hediye kartları | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz GIFT_CARD tablosu: Hediye kartları. 5 alanın Türkçe açıklaması ve tipi: PAYMENT_METHOD_ID, CARD_NUMBER, PIN_NUMBER, EXPIRE_DATE, CONTACT_MECH_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/GIFT_CARD.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/GIFT_CARD.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/GIFT_CARD.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Tablo Rehberi", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "GIFT_CARD", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/GIFT_CARD.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Tablo Rehberi</a> / <a href="../tablolar.html#m14">Ödeme ve Finans Hesabı</a></nav>
+<h1><code>GIFT_CARD</code> tablosu</h1>
+<p>Hediye kartları. Apache OFBiz veritabanında, Ödeme ve Finans Hesabı modülünde yer alır.</p>
+<p>Birincil anahtar: <code>PAYMENT_METHOD_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>PAYMENT_METHOD_ID</code></td><td>Ödeme yöntemi</td><td>varchar (20)</td></tr>
+<tr><td><code>CARD_NUMBER</code></td><td>Kart numarası (şifreli saklanabilir)</td><td>varchar (255)</td></tr>
+<tr><td><code>PIN_NUMBER</code></td><td>PIN (şifreli saklanır)</td><td>varchar (255)</td></tr>
+<tr><td><code>EXPIRE_DATE</code></td><td>Son kullanma tarihi</td><td>varchar (7)</td></tr>
+<tr><td><code>CONTACT_MECH_ID</code></td><td>İletişim bilgisi</td><td>varchar (20)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>PAYMENT_METHOD_ID</code></td><td><a href="PAYMENT_METHOD.html"><code>PAYMENT_METHOD</code></a></td><td>PAYMENT_METHOD_ID ile eşleşir</td></tr>
+<tr><td><code>CONTACT_MECH_ID</code></td><td><a href="CONTACT_MECH.html"><code>CONTACT_MECH</code></a></td><td>CONTACT_MECH_ID ile eşleşir</td></tr>
+<tr><td><code>CONTACT_MECH_ID</code></td><td><a href="POSTAL_ADDRESS.html"><code>POSTAL_ADDRESS</code></a></td><td>CONTACT_MECH_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="ORDER_PAYMENT_PREFERENCE.html"><code>ORDER_PAYMENT_PREFERENCE</code></a>, <a href="PAYMENT.html"><code>PAYMENT</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/moduller/15-odeme.md#gift_card">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Apache OFBiz kaynak koduna göre hazırlandı (Aralık 2026). Tablolar sürüme ve yüklü eklentilere göre değişir. Resmî OFBiz dokümanı değildir. Apache OFBiz, Apache Software Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/GIFT_CARD.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

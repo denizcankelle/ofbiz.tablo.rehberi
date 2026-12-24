@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WORK_EFFORT table: Work efforts: production runs, operations, projects, tasks, meetings | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz table WORK_EFFORT: Work efforts: production runs, operations, projects, tasks, meetings. Descriptions and types of its 43 fields: WORK_EFFORT_ID, WORK_EFFORT_TYPE_ID, CURRENT_STATUS_ID, LAST_STATUS_UPDATE, WORK_EFFORT_PURPOSE_TYPE_ID, WORK_EFFORT_PARENT_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/WORK_EFFORT.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/WORK_EFFORT.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/WORK_EFFORT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Table Guide", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "WORK_EFFORT", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/WORK_EFFORT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Table Guide</a> / <a href="../tablolar.html#m18">Work Efforts, Projects and Time</a></nav>
+<h1><code>WORK_EFFORT</code> table</h1>
+<p>Work efforts: production runs, operations, projects, tasks, meetings. Part of the Work Efforts, Projects and Time module in the Apache OFBiz database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>WORK_EFFORT_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>WORK_EFFORT_ID</code></td><td>Record ID (primary key)</td><td>varchar (20)</td></tr>
+<tr><td><code>WORK_EFFORT_TYPE_ID</code></td><td>Work effort type</td><td>varchar (20)</td></tr>
+<tr><td><code>CURRENT_STATUS_ID</code></td><td>Current status</td><td>varchar (20)</td></tr>
+<tr><td><code>LAST_STATUS_UPDATE</code></td><td>Last status change</td><td>timestamptz</td></tr>
+<tr><td><code>WORK_EFFORT_PURPOSE_TYPE_ID</code></td><td>Work effort purpose type</td><td>varchar (20)</td></tr>
+<tr><td><code>WORK_EFFORT_PARENT_ID</code></td><td>Parent work effort (production run of a task)</td><td>varchar (20)</td></tr>
+<tr><td><code>PRIORITY</code></td><td>Priority</td><td>numeric (20,0)</td></tr>
+<tr><td><code>PERCENT_COMPLETE</code></td><td>Percent complete</td><td>numeric (20,0)</td></tr>
+<tr><td><code>WORK_EFFORT_NAME</code></td><td>Name of the work effort</td><td>varchar (100)</td></tr>
+<tr><td><code>DESCRIPTION</code></td><td>Description</td><td>varchar (255)</td></tr>
+<tr><td><code>LOCATION_DESC</code></td><td>Location description</td><td>varchar (255)</td></tr>
+<tr><td><code>ESTIMATED_START_DATE</code></td><td>Estimated start date</td><td>timestamptz</td></tr>
+<tr><td><code>ESTIMATED_COMPLETION_DATE</code></td><td>Estimated completion date</td><td>timestamptz</td></tr>
+<tr><td><code>ACTUAL_START_DATE</code></td><td>Actual start date</td><td>timestamptz</td></tr>
+<tr><td><code>ACTUAL_COMPLETION_DATE</code></td><td>Actual completion date</td><td>timestamptz</td></tr>
+<tr><td><code>ESTIMATED_MILLI_SECONDS</code></td><td>Estimated time per unit in ms</td><td>float8</td></tr>
+<tr><td><code>ESTIMATED_SETUP_MILLIS</code></td><td>Estimated setup time in ms</td><td>float8</td></tr>
+<tr><td><code>ACTUAL_MILLI_SECONDS</code></td><td>Actual time in ms</td><td>float8</td></tr>
+<tr><td><code>ACTUAL_SETUP_MILLIS</code></td><td>Actual setup time in ms</td><td>float8</td></tr>
+<tr><td><code>TOTAL_MONEY_ALLOWED</code></td><td>Total amount allowed</td><td>numeric (18,2)</td></tr>
+<tr><td><code>MONEY_UOM_ID</code></td><td>Currency</td><td>varchar (20)</td></tr>
+<tr><td><code>UNIVERSAL_ID</code></td><td>Universal ID</td><td>varchar (60)</td></tr>
+<tr><td><code>SOURCE_REFERENCE_ID</code></td><td>Source reference</td><td>varchar (60)</td></tr>
+<tr><td><code>FIXED_ASSET_ID</code></td><td>Fixed asset</td><td>varchar (20)</td></tr>
+<tr><td><code>FACILITY_ID</code></td><td>Facility</td><td>varchar (20)</td></tr>
+<tr><td><code>INFO_URL</code></td><td>Information address</td><td>varchar (255)</td></tr>
+<tr><td><code>RECURRENCE_INFO_ID</code></td><td>Recurrence info</td><td>varchar (20)</td></tr>
+<tr><td><code>TEMP_EXPR_ID</code></td><td>Time expression</td><td>varchar (20)</td></tr>
+<tr><td><code>RUNTIME_DATA_ID</code></td><td>Runtime data record</td><td>varchar (20)</td></tr>
+<tr><td><code>NOTE_ID</code></td><td>Note data</td><td>varchar (20)</td></tr>
+<tr><td><code>QUANTITY_TO_PRODUCE</code></td><td>Quantity to produce</td><td>numeric (18,6)</td></tr>
+<tr><td><code>QUANTITY_PRODUCED</code></td><td>Quantity produced</td><td>numeric (18,6)</td></tr>
+<tr><td><code>QUANTITY_REJECTED</code></td><td>Quantity rejected</td><td>numeric (18,6)</td></tr>
+<tr><td><code>RESERV_PERSONS</code></td><td>Number of persons in the reservation</td><td>numeric (18,6)</td></tr>
+<tr><td><code>RESERV2ND_P_P_PERC</code></td><td>Price percentage for the second person</td><td>numeric (18,6)</td></tr>
+<tr><td><code>RESERV_NTH_P_P_PERC</code></td><td>Price percentage for further persons</td><td>numeric (18,6)</td></tr>
+<tr><td><code>ACCOMMODATION_MAP_ID</code></td><td>Accommodation map</td><td>varchar (20)</td></tr>
+<tr><td><code>ACCOMMODATION_SPOT_ID</code></td><td>Accommodation spot</td><td>varchar (20)</td></tr>
+<tr><td><code>REVISION_NUMBER</code></td><td>Revision number</td><td>numeric (20,0)</td></tr>
+<tr><td><code>CREATED_DATE</code></td><td>Creation date</td><td>timestamptz</td></tr>
+<tr><td><code>CREATED_BY_USER_LOGIN</code></td><td>Created by user</td><td>varchar (255)</td></tr>
+<tr><td><code>LAST_MODIFIED_DATE</code></td><td>Last modified date</td><td>timestamptz</td></tr>
+<tr><td><code>LAST_MODIFIED_BY_USER_LOGIN</code></td><td>Last modified by user</td><td>varchar (255)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>WORK_EFFORT_TYPE_ID</code></td><td><a href="WORK_EFFORT_TYPE.html"><code>WORK_EFFORT_TYPE</code></a></td><td>matches WORK_EFFORT_TYPE_ID</td></tr>
+<tr><td><code>WORK_EFFORT_PURPOSE_TYPE_ID</code></td><td><a href="WORK_EFFORT_PURPOSE_TYPE.html"><code>WORK_EFFORT_PURPOSE_TYPE</code></a></td><td>matches WORK_EFFORT_PURPOSE_TYPE_ID</td></tr>
+<tr><td><code>CURRENT_STATUS_ID</code></td><td><a href="STATUS_ITEM.html"><code>STATUS_ITEM</code></a></td><td>matches STATUS_ID</td></tr>
+<tr><td><code>FIXED_ASSET_ID</code></td><td><a href="FIXED_ASSET.html"><code>FIXED_ASSET</code></a></td><td>matches FIXED_ASSET_ID</td></tr>
+<tr><td><code>FACILITY_ID</code></td><td><a href="FACILITY.html"><code>FACILITY</code></a></td><td>matches FACILITY_ID</td></tr>
+<tr><td><code>MONEY_UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>matches UOM_ID</td></tr>
+<tr><td><code>RECURRENCE_INFO_ID</code></td><td><a href="RECURRENCE_INFO.html"><code>RECURRENCE_INFO</code></a></td><td>matches RECURRENCE_INFO_ID</td></tr>
+<tr><td><code>TEMP_EXPR_ID</code></td><td><a href="TEMPORAL_EXPRESSION.html"><code>TEMPORAL_EXPRESSION</code></a></td><td>matches TEMP_EXPR_ID</td></tr>
+<tr><td><code>RUNTIME_DATA_ID</code></td><td><a href="RUNTIME_DATA.html"><code>RUNTIME_DATA</code></a></td><td>matches RUNTIME_DATA_ID</td></tr>
+<tr><td><code>NOTE_ID</code></td><td><a href="NOTE_DATA.html"><code>NOTE_DATA</code></a></td><td>matches NOTE_ID</td></tr>
+<tr><td><code>ACCOMMODATION_MAP_ID</code></td><td><a href="ACCOMMODATION_MAP.html"><code>ACCOMMODATION_MAP</code></a></td><td>matches ACCOMMODATION_MAP_ID</td></tr>
+<tr><td><code>ACCOMMODATION_SPOT_ID</code></td><td><a href="ACCOMMODATION_SPOT.html"><code>ACCOMMODATION_SPOT</code></a></td><td>matches ACCOMMODATION_SPOT_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="AGREEMENT_WORK_EFFORT_APPLIC.html"><code>AGREEMENT_WORK_EFFORT_APPLIC</code></a>, <a href="PRODUCT_ASSOC.html"><code>PRODUCT_ASSOC</code></a>, <a href="INVENTORY_ITEM_DETAIL.html"><code>INVENTORY_ITEM_DETAIL</code></a>, <a href="WORK_REQUIREMENT_FULFILLMENT.html"><code>WORK_REQUIREMENT_FULFILLMENT</code></a>, <a href="ORDER_HEADER_WORK_EFFORT.html"><code>ORDER_HEADER_WORK_EFFORT</code></a>, <a href="WORK_ORDER_ITEM_FULFILLMENT.html"><code>WORK_ORDER_ITEM_FULFILLMENT</code></a>, <a href="SHOPPING_LIST_WORK_EFFORT.html"><code>SHOPPING_LIST_WORK_EFFORT</code></a>, <a href="QUOTE_ITEM.html"><code>QUOTE_ITEM</code></a>, <a href="QUOTE_WORK_EFFORT.html"><code>QUOTE_WORK_EFFORT</code></a>, <a href="CUST_REQUEST_ITEM_WORK_EFFORT.html"><code>CUST_REQUEST_ITEM_WORK_EFFORT</code></a>, <a href="CUST_REQUEST_WORK_EFFORT.html"><code>CUST_REQUEST_WORK_EFFORT</code></a>, <a href="RATE_AMOUNT.html"><code>RATE_AMOUNT</code></a>, <a href="ACCTG_TRANS.html"><code>ACCTG_TRANS</code></a>, <a href="FIXED_ASSET_MAINT.html"><code>FIXED_ASSET_MAINT</code></a>, <a href="COST_COMPONENT.html"><code>COST_COMPONENT</code></a>, <a href="WORK_EFFORT_STATUS.html"><code>WORK_EFFORT_STATUS</code></a>, <a href="WORK_EFFORT_NOTE.html"><code>WORK_EFFORT_NOTE</code></a>, <a href="WORK_EFFORT_KEYWORD.html"><code>WORK_EFFORT_KEYWORD</code></a>, <a href="WORK_EFFORT_CONTENT.html"><code>WORK_EFFORT_CONTENT</code></a>, <a href="WORK_EFFORT_ATTRIBUTE.html"><code>WORK_EFFORT_ATTRIBUTE</code></a>, <a href="WORK_EFFORT_ASSOC.html"><code>WORK_EFFORT_ASSOC</code></a>, <a href="WORK_EFFORT_BILLING.html"><code>WORK_EFFORT_BILLING</code></a>, <a href="WORK_EFFORT_CONTACT_MECH_NEW.html"><code>WORK_EFFORT_CONTACT_MECH_NEW</code></a>, <a href="WORK_EFFORT_DELIVERABLE_PROD.html"><code>WORK_EFFORT_DELIVERABLE_PROD</code></a>, <a href="WORK_EFFORT_EVENT_REMINDER.html"><code>WORK_EFFORT_EVENT_REMINDER</code></a>, <a href="WORK_EFFORT_FIXED_ASSET_ASSIGN.html"><code>WORK_EFFORT_FIXED_ASSET_ASSIGN</code></a>, <a href="WORK_EFFORT_FIXED_ASSET_STD.html"><code>WORK_EFFORT_FIXED_ASSET_STD</code></a>, <a href="WORK_EFFORT_GOOD_STANDARD.html"><code>WORK_EFFORT_GOOD_STANDARD</code></a>, <a href="WORK_EFFORT_INV_RES.html"><code>WORK_EFFORT_INV_RES</code></a>, <a href="WORK_EFFORT_INVENTORY_ASSIGN.html"><code>WORK_EFFORT_INVENTORY_ASSIGN</code></a>, <a href="WORK_EFFORT_INVENTORY_PRODUCED.html"><code>WORK_EFFORT_INVENTORY_PRODUCED</code></a>, <a href="WORK_EFFORT_COST_CALC.html"><code>WORK_EFFORT_COST_CALC</code></a>, <a href="WORK_EFFORT_PARTY_ASSIGNMENT.html"><code>WORK_EFFORT_PARTY_ASSIGNMENT</code></a>, <a href="WORK_EFFORT_REVIEW.html"><code>WORK_EFFORT_REVIEW</code></a>, <a href="WORK_EFFORT_SKILL_STANDARD.html"><code>WORK_EFFORT_SKILL_STANDARD</code></a>, <a href="WORK_EFFORT_TRANS_BOX.html"><code>WORK_EFFORT_TRANS_BOX</code></a>, <a href="WORK_EFFORT_SURVEY_APPL.html"><code>WORK_EFFORT_SURVEY_APPL</code></a>, <a href="COMMUNICATION_EVENT_WORK_EFF.html"><code>COMMUNICATION_EVENT_WORK_EFF</code></a>, <a href="TIME_ENTRY.html"><code>TIME_ENTRY</code></a>, <a href="PERSON_TRAINING.html"><code>PERSON_TRAINING</code></a>, <a href="SALES_OPPORTUNITY_WORK_EFFORT.html"><code>SALES_OPPORTUNITY_WORK_EFFORT</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/en/modules/19-is.md#work_effort">Open on GitHub</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the Apache OFBiz source code (December 2026). Tables vary by version and installed plugins. Not official OFBiz documentation. Apache OFBiz is a trademark of the Apache Software Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/WORK_EFFORT.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ORDER_HEADER tablosu: Sipariş başlıkları (satış ve satınalma) | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz ORDER_HEADER tablosu: Sipariş başlıkları (satış ve satınalma). 28 alanın Türkçe açıklaması ve tipi: ORDER_ID, ORDER_TYPE_ID, ORDER_NAME, EXTERNAL_ID, SALES_CHANNEL_ENUM_ID, ORDER_DATE.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/ORDER_HEADER.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/ORDER_HEADER.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/ORDER_HEADER.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Tablo Rehberi", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ORDER_HEADER", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/ORDER_HEADER.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Tablo Rehberi</a> / <a href="../tablolar.html#m9">Siparişler</a></nav>
+<h1><code>ORDER_HEADER</code> tablosu</h1>
+<p>Sipariş başlıkları (satış ve satınalma). Apache OFBiz veritabanında, Siparişler modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>ORDER_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>ORDER_ID</code></td><td>Kaydın kodu (birincil anahtar)</td><td>varchar (20)</td></tr>
+<tr><td><code>ORDER_TYPE_ID</code></td><td>Sipariş türü</td><td>varchar (20)</td></tr>
+<tr><td><code>ORDER_NAME</code></td><td>Sipariş adı</td><td>varchar (100)</td></tr>
+<tr><td><code>EXTERNAL_ID</code></td><td>Dış sistemdeki kod</td><td>varchar (20)</td></tr>
+<tr><td><code>SALES_CHANNEL_ENUM_ID</code></td><td>Satış kanalı</td><td>varchar (20)</td></tr>
+<tr><td><code>ORDER_DATE</code></td><td>Sipariş tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>PRIORITY</code></td><td>Öncelik</td><td>char (1)</td></tr>
+<tr><td><code>ENTRY_DATE</code></td><td>Kayıt tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>PICK_SHEET_PRINTED_DATE</code></td><td>Toplama listesinin basıldığı tarih</td><td>timestamptz</td></tr>
+<tr><td><code>VISIT_ID</code></td><td>Ziyaret</td><td>varchar (20)</td></tr>
+<tr><td><code>STATUS_ID</code></td><td>Durum kodu</td><td>varchar (20)</td></tr>
+<tr><td><code>CREATED_BY</code></td><td>Oluşturan</td><td>varchar (255)</td></tr>
+<tr><td><code>CURRENCY_UOM</code></td><td>Para birimi</td><td>varchar (20)</td></tr>
+<tr><td><code>SYNC_STATUS_ID</code></td><td>Eşitleme durumu</td><td>varchar (20)</td></tr>
+<tr><td><code>BILLING_ACCOUNT_ID</code></td><td>Açık hesap</td><td>varchar (20)</td></tr>
+<tr><td><code>ORIGIN_FACILITY_ID</code></td><td>Çıkış tesisi</td><td>varchar (20)</td></tr>
+<tr><td><code>WEB_SITE_ID</code></td><td>Web sitesi</td><td>varchar (20)</td></tr>
+<tr><td><code>PRODUCT_STORE_ID</code></td><td>Mağaza</td><td>varchar (20)</td></tr>
+<tr><td><code>AGREEMENT_ID</code></td><td>Sözleşme</td><td>varchar (20)</td></tr>
+<tr><td><code>TERMINAL_ID</code></td><td>Kasa (POS) numarası</td><td>varchar (60)</td></tr>
+<tr><td><code>TRANSACTION_ID</code></td><td>İşlem numarası</td><td>varchar (60)</td></tr>
+<tr><td><code>NEEDS_INVENTORY_ISSUANCE</code></td><td>Stok çıkışı gerekiyor mu? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>IS_RUSH_ORDER</code></td><td>Acil sipariş mi? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>INTERNAL_CODE</code></td><td>İç kod</td><td>varchar (60)</td></tr>
+<tr><td><code>REMAINING_SUB_TOTAL</code></td><td>Kalan ara toplam</td><td>numeric (18,2)</td></tr>
+<tr><td><code>GRAND_TOTAL</code></td><td>Genel toplam</td><td>numeric (18,2)</td></tr>
+<tr><td><code>IS_VIEWED</code></td><td>Görüldü mü? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>INVOICE_PER_SHIPMENT</code></td><td>Her sevkiyata ayrı fatura mı? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>ORDER_TYPE_ID</code></td><td><a href="ORDER_TYPE.html"><code>ORDER_TYPE</code></a></td><td>ORDER_TYPE_ID ile eşleşir</td></tr>
+<tr><td><code>SALES_CHANNEL_ENUM_ID</code></td><td><a href="ENUMERATION.html"><code>ENUMERATION</code></a></td><td>ENUM_ID ile eşleşir</td></tr>
+<tr><td><code>ORIGIN_FACILITY_ID</code></td><td><a href="FACILITY.html"><code>FACILITY</code></a></td><td>FACILITY_ID ile eşleşir</td></tr>
+<tr><td><code>BILLING_ACCOUNT_ID</code></td><td><a href="BILLING_ACCOUNT.html"><code>BILLING_ACCOUNT</code></a></td><td>BILLING_ACCOUNT_ID ile eşleşir</td></tr>
+<tr><td><code>PRODUCT_STORE_ID</code></td><td><a href="PRODUCT_STORE.html"><code>PRODUCT_STORE</code></a></td><td>PRODUCT_STORE_ID ile eşleşir</td></tr>
+<tr><td><code>CREATED_BY</code></td><td><a href="USER_LOGIN.html"><code>USER_LOGIN</code></a></td><td>USER_LOGIN_ID ile eşleşir</td></tr>
+<tr><td><code>STATUS_ID</code></td><td><a href="STATUS_ITEM.html"><code>STATUS_ITEM</code></a></td><td>STATUS_ID ile eşleşir</td></tr>
+<tr><td><code>SYNC_STATUS_ID</code></td><td><a href="STATUS_ITEM.html"><code>STATUS_ITEM</code></a></td><td>STATUS_ID ile eşleşir</td></tr>
+<tr><td><code>CURRENCY_UOM</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>UOM_ID ile eşleşir</td></tr>
+<tr><td><code>WEB_SITE_ID</code></td><td><a href="WEB_SITE.html"><code>WEB_SITE</code></a></td><td>WEB_SITE_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="PRODUCT_PROMO_USE.html"><code>PRODUCT_PROMO_USE</code></a>, <a href="SUBSCRIPTION.html"><code>SUBSCRIPTION</code></a>, <a href="ORDER_REQUIREMENT_COMMITMENT.html"><code>ORDER_REQUIREMENT_COMMITMENT</code></a>, <a href="ORDER_ITEM.html"><code>ORDER_ITEM</code></a>, <a href="ORDER_ADJUSTMENT.html"><code>ORDER_ADJUSTMENT</code></a>, <a href="ORDER_ROLE.html"><code>ORDER_ROLE</code></a>, <a href="ORDER_STATUS.html"><code>ORDER_STATUS</code></a>, <a href="ORDER_PAYMENT_PREFERENCE.html"><code>ORDER_PAYMENT_PREFERENCE</code></a>, <a href="ORDER_ITEM_SHIP_GROUP.html"><code>ORDER_ITEM_SHIP_GROUP</code></a>, <a href="ORDER_ITEM_SHIP_GROUP_ASSOC.html"><code>ORDER_ITEM_SHIP_GROUP_ASSOC</code></a>, <a href="ORDER_ITEM_SHIP_GRP_INV_RES.html"><code>ORDER_ITEM_SHIP_GRP_INV_RES</code></a>, <a href="ORDER_ITEM_BILLING.html"><code>ORDER_ITEM_BILLING</code></a>, <a href="ORDER_SHIPMENT.html"><code>ORDER_SHIPMENT</code></a>, <a href="ORDER_ITEM_ASSOC.html"><code>ORDER_ITEM_ASSOC</code></a>, <a href="ORDER_ITEM_CHANGE.html"><code>ORDER_ITEM_CHANGE</code></a>, <a href="ORDER_ITEM_CONTACT_MECH.html"><code>ORDER_ITEM_CONTACT_MECH</code></a>, <a href="ORDER_ITEM_GROUP.html"><code>ORDER_ITEM_GROUP</code></a>, <a href="ORDER_ITEM_PRICE_INFO.html"><code>ORDER_ITEM_PRICE_INFO</code></a>, <a href="ORDER_CONTACT_MECH.html"><code>ORDER_CONTACT_MECH</code></a>, <a href="ORDER_DELIVERY_SCHEDULE.html"><code>ORDER_DELIVERY_SCHEDULE</code></a>, <a href="ORDER_HEADER_NOTE.html"><code>ORDER_HEADER_NOTE</code></a>, <a href="ORDER_HEADER_WORK_EFFORT.html"><code>ORDER_HEADER_WORK_EFFORT</code></a>, <a href="ORDER_NOTIFICATION.html"><code>ORDER_NOTIFICATION</code></a>, <a href="ORDER_PRODUCT_PROMO_CODE.html"><code>ORDER_PRODUCT_PROMO_CODE</code></a>, <a href="COMMUNICATION_EVENT_ORDER.html"><code>COMMUNICATION_EVENT_ORDER</code></a>, <a href="PRODUCT_ORDER_ITEM.html"><code>PRODUCT_ORDER_ITEM</code></a>, <a href="WORK_ORDER_ITEM_FULFILLMENT.html"><code>WORK_ORDER_ITEM_FULFILLMENT</code></a>, <a href="ALLOCATION_PLAN_ITEM.html"><code>ALLOCATION_PLAN_ITEM</code></a>, <a href="ORDER_ATTRIBUTE.html"><code>ORDER_ATTRIBUTE</code></a>, <a href="ORDER_CONTENT.html"><code>ORDER_CONTENT</code></a>, <a href="ORDER_ITEM_ROLE.html"><code>ORDER_ITEM_ROLE</code></a>, <a href="ORDER_TERM.html"><code>ORDER_TERM</code></a>, <a href="RETURN_ITEM.html"><code>RETURN_ITEM</code></a>, <a href="RETURN_ITEM_RESPONSE.html"><code>RETURN_ITEM_RESPONSE</code></a>, <a href="SHIPMENT.html"><code>SHIPMENT</code></a>, <a href="SHIPMENT_RECEIPT.html"><code>SHIPMENT_RECEIPT</code></a>, <a href="ITEM_ISSUANCE.html"><code>ITEM_ISSUANCE</code></a>, <a href="PICKLIST_BIN.html"><code>PICKLIST_BIN</code></a>, <a href="PICKLIST_ITEM.html"><code>PICKLIST_ITEM</code></a>, <a href="GIFT_CARD_FULFILLMENT.html"><code>GIFT_CARD_FULFILLMENT</code></a>, <a href="FIXED_ASSET.html"><code>FIXED_ASSET</code></a>, <a href="FIXED_ASSET_MAINT.html"><code>FIXED_ASSET_MAINT</code></a>, <a href="FIXED_ASSET_MAINT_ORDER.html"><code>FIXED_ASSET_MAINT_ORDER</code></a>, <a href="TRACKING_CODE_ORDER.html"><code>TRACKING_CODE_ORDER</code></a>, <a href="TRACKING_CODE_ORDER_RETURN.html"><code>TRACKING_CODE_ORDER_RETURN</code></a>, <a href="SURVEY_RESPONSE.html"><code>SURVEY_RESPONSE</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/moduller/10-siparis.md#order_header">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Apache OFBiz kaynak koduna göre hazırlandı (Aralık 2026). Tablolar sürüme ve yüklü eklentilere göre değişir. Resmî OFBiz dokümanı değildir. Apache OFBiz, Apache Software Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/ORDER_HEADER.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

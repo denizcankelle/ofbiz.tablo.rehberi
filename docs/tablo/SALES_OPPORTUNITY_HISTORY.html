@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SALES_OPPORTUNITY_HISTORY tablosu: Satış fırsatı değişiklik geçmişi | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz SALES_OPPORTUNITY_HISTORY tablosu: Satış fırsatı değişiklik geçmişi. 12 alanın Türkçe açıklaması ve tipi: SALES_OPPORTUNITY_HISTORY_ID, SALES_OPPORTUNITY_ID, DESCRIPTION, NEXT_STEP, ESTIMATED_AMOUNT, ESTIMATED_PROBABILITY.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/SALES_OPPORTUNITY_HISTORY.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/SALES_OPPORTUNITY_HISTORY.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/SALES_OPPORTUNITY_HISTORY.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Tablo Rehberi", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "SALES_OPPORTUNITY_HISTORY", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/SALES_OPPORTUNITY_HISTORY.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Tablo Rehberi</a> / <a href="../tablolar.html#m20">Pazarlama ve Satış Fırsatı</a></nav>
+<h1><code>SALES_OPPORTUNITY_HISTORY</code> tablosu</h1>
+<p>Satış fırsatı değişiklik geçmişi. Apache OFBiz veritabanında, Pazarlama ve Satış Fırsatı modülünde yer alır.</p>
+<p>Birincil anahtar: <code>SALES_OPPORTUNITY_HISTORY_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>SALES_OPPORTUNITY_HISTORY_ID</code></td><td>Kaydın kodu (birincil anahtar)</td><td>varchar (20)</td></tr>
+<tr><td><code>SALES_OPPORTUNITY_ID</code></td><td>Satış fırsatı</td><td>varchar (20)</td></tr>
+<tr><td><code>DESCRIPTION</code></td><td>Açıklama</td><td>text</td></tr>
+<tr><td><code>NEXT_STEP</code></td><td>Sonraki adım</td><td>text</td></tr>
+<tr><td><code>ESTIMATED_AMOUNT</code></td><td>Tahmini tutar</td><td>numeric (18,2)</td></tr>
+<tr><td><code>ESTIMATED_PROBABILITY</code></td><td>Tahmini olasılık</td><td>numeric (18,6)</td></tr>
+<tr><td><code>CURRENCY_UOM_ID</code></td><td>Para birimi</td><td>varchar (20)</td></tr>
+<tr><td><code>ESTIMATED_CLOSE_DATE</code></td><td>Tahmini kapanış tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>OPPORTUNITY_STAGE_ID</code></td><td>Fırsat aşaması</td><td>varchar (20)</td></tr>
+<tr><td><code>CHANGE_NOTE</code></td><td>Değişiklik notu</td><td>text</td></tr>
+<tr><td><code>MODIFIED_BY_USER_LOGIN</code></td><td>Değiştiren kullanıcı</td><td>varchar (255)</td></tr>
+<tr><td><code>MODIFIED_TIMESTAMP</code></td><td>Değişiklik zamanı</td><td>timestamptz</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>CURRENCY_UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>UOM_ID ile eşleşir</td></tr>
+<tr><td><code>OPPORTUNITY_STAGE_ID</code></td><td><a href="SALES_OPPORTUNITY_STAGE.html"><code>SALES_OPPORTUNITY_STAGE</code></a></td><td>OPPORTUNITY_STAGE_ID ile eşleşir</td></tr>
+<tr><td><code>SALES_OPPORTUNITY_ID</code></td><td><a href="SALES_OPPORTUNITY.html"><code>SALES_OPPORTUNITY</code></a></td><td>SALES_OPPORTUNITY_ID ile eşleşir</td></tr>
+<tr><td><code>MODIFIED_BY_USER_LOGIN</code></td><td><a href="USER_LOGIN.html"><code>USER_LOGIN</code></a></td><td>USER_LOGIN_ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/moduller/21-pazarlama.md#sales_opportunity_history">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Apache OFBiz kaynak koduna göre hazırlandı (Aralık 2026). Tablolar sürüme ve yüklü eklentilere göre değişir. Resmî OFBiz dokümanı değildir. Apache OFBiz, Apache Software Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/SALES_OPPORTUNITY_HISTORY.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

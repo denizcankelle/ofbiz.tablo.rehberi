@@ -1,0 +1,18 @@
+Apache OFBiz Tablo Rehberi
+Copyright 2026 Denizcan Kelle
+
+Bu çalışma resmî Apache OFBiz dokümanı değildir. Apache Software Foundation ile bir
+bağlantısı yoktur ve bu kuruluş tarafından onaylanmamıştır.
+
+Tablo adları, sütun adları, tipler, kod değerleri ve ilişkiler aşağıdaki açık kaynaklı
+projelerden okundu. Açıklamalar ve sorgular bu rehber için yazıldı:
+
+- apache/ofbiz-framework, trunk (a11e1dda2e9d), Apache License 2.0
+- apache/ofbiz-applications, trunk (21cf436f2610), Apache License 2.0
+
+Apache OFBiz
+Copyright 2001-2026 The Apache Software Foundation
+This product includes software developed at
+The Apache Software Foundation (http://www.apache.org/).
+
+Apache OFBiz ve Apache, Apache Software Foundation'ın markalarıdır.

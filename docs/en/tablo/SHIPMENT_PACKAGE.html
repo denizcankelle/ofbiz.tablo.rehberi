@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SHIPMENT_PACKAGE table: Packages of a shipment | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz table SHIPMENT_PACKAGE: Packages of a shipment. Descriptions and types of its 11 fields: SHIPMENT_ID, SHIPMENT_PACKAGE_SEQ_ID, SHIPMENT_BOX_TYPE_ID, DATE_CREATED, BOX_LENGTH, BOX_HEIGHT.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/SHIPMENT_PACKAGE.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/SHIPMENT_PACKAGE.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/SHIPMENT_PACKAGE.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Table Guide", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "SHIPMENT_PACKAGE", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/SHIPMENT_PACKAGE.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Table Guide</a> / <a href="../tablolar.html#m12">Shipping and Receiving</a></nav>
+<h1><code>SHIPMENT_PACKAGE</code> table</h1>
+<p>Packages of a shipment. Part of the Shipping and Receiving module in the Apache OFBiz database.</p>
+<p>Primary key: <code>SHIPMENT_ID + SHIPMENT_PACKAGE_SEQ_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>SHIPMENT_ID</code></td><td>Shipment</td><td>varchar (20)</td></tr>
+<tr><td><code>SHIPMENT_PACKAGE_SEQ_ID</code></td><td>Package number</td><td>varchar (20)</td></tr>
+<tr><td><code>SHIPMENT_BOX_TYPE_ID</code></td><td>Shipment box type</td><td>varchar (20)</td></tr>
+<tr><td><code>DATE_CREATED</code></td><td>Creation date</td><td>timestamptz</td></tr>
+<tr><td><code>BOX_LENGTH</code></td><td>Box length</td><td>numeric (18,6)</td></tr>
+<tr><td><code>BOX_HEIGHT</code></td><td>Box height</td><td>numeric (18,6)</td></tr>
+<tr><td><code>BOX_WIDTH</code></td><td>Box width</td><td>numeric (18,6)</td></tr>
+<tr><td><code>DIMENSION_UOM_ID</code></td><td>Dimension unit</td><td>varchar (20)</td></tr>
+<tr><td><code>WEIGHT</code></td><td>Weight</td><td>numeric (18,6)</td></tr>
+<tr><td><code>WEIGHT_UOM_ID</code></td><td>Weight unit</td><td>varchar (20)</td></tr>
+<tr><td><code>INSURED_VALUE</code></td><td>Insured value</td><td>numeric (18,2)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>SHIPMENT_ID</code></td><td><a href="SHIPMENT.html"><code>SHIPMENT</code></a></td><td>matches SHIPMENT_ID</td></tr>
+<tr><td><code>SHIPMENT_BOX_TYPE_ID</code></td><td><a href="SHIPMENT_BOX_TYPE.html"><code>SHIPMENT_BOX_TYPE</code></a></td><td>matches SHIPMENT_BOX_TYPE_ID</td></tr>
+<tr><td><code>DIMENSION_UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>matches UOM_ID</td></tr>
+<tr><td><code>WEIGHT_UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>matches UOM_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="SHIPMENT_RECEIPT.html"><code>SHIPMENT_RECEIPT</code></a>, <a href="SHIPMENT_PACKAGE_CONTENT.html"><code>SHIPMENT_PACKAGE_CONTENT</code></a>, <a href="SHIPMENT_PACKAGE_ROUTE_SEG.html"><code>SHIPMENT_PACKAGE_ROUTE_SEG</code></a>, <a href="SHIPPING_DOCUMENT.html"><code>SHIPPING_DOCUMENT</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/en/modules/13-sevkiyat.md#shipment_package">Open on GitHub</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the Apache OFBiz source code (December 2026). Tables vary by version and installed plugins. Not official OFBiz documentation. Apache OFBiz is a trademark of the Apache Software Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/SHIPMENT_PACKAGE.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ACCTG_TRANS_ENTRY table: Accounting entries (debit, credit) | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz table ACCTG_TRANS_ENTRY: Accounting entries (debit, credit). Descriptions and types of its 25 fields: ACCTG_TRANS_ID, ACCTG_TRANS_ENTRY_SEQ_ID, ACCTG_TRANS_ENTRY_TYPE_ID, DESCRIPTION, VOUCHER_REF, PARTY_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/ACCTG_TRANS_ENTRY.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/ACCTG_TRANS_ENTRY.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/ACCTG_TRANS_ENTRY.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Table Guide", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ACCTG_TRANS_ENTRY", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/ACCTG_TRANS_ENTRY.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Table Guide</a> / <a href="../tablolar.html#m15">Accounting and Budgets</a></nav>
+<h1><code>ACCTG_TRANS_ENTRY</code> table</h1>
+<p>Accounting entries (debit, credit). Part of the Accounting and Budgets module in the Apache OFBiz database.</p>
+<p>Primary key: <code>ACCTG_TRANS_ID + ACCTG_TRANS_ENTRY_SEQ_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ACCTG_TRANS_ID</code></td><td>Accounting transaction</td><td>varchar (20)</td></tr>
+<tr><td><code>ACCTG_TRANS_ENTRY_SEQ_ID</code></td><td>Entry line number</td><td>varchar (20)</td></tr>
+<tr><td><code>ACCTG_TRANS_ENTRY_TYPE_ID</code></td><td>Accounting transaction entry type</td><td>varchar (20)</td></tr>
+<tr><td><code>DESCRIPTION</code></td><td>Description</td><td>varchar (255)</td></tr>
+<tr><td><code>VOUCHER_REF</code></td><td>Voucher reference</td><td>varchar (60)</td></tr>
+<tr><td><code>PARTY_ID</code></td><td>Party</td><td>varchar (20)</td></tr>
+<tr><td><code>ROLE_TYPE_ID</code></td><td>Role type</td><td>varchar (20)</td></tr>
+<tr><td><code>THEIR_PARTY_ID</code></td><td>ID used by the other party</td><td>varchar (20)</td></tr>
+<tr><td><code>PRODUCT_ID</code></td><td>Product</td><td>varchar (20)</td></tr>
+<tr><td><code>THEIR_PRODUCT_ID</code></td><td>Product ID of the other party</td><td>varchar (20)</td></tr>
+<tr><td><code>INVENTORY_ITEM_ID</code></td><td>Inventory item</td><td>varchar (20)</td></tr>
+<tr><td><code>GL_ACCOUNT_TYPE_ID</code></td><td>Ledger account type</td><td>varchar (20)</td></tr>
+<tr><td><code>GL_ACCOUNT_ID</code></td><td>Ledger account</td><td>varchar (20)</td></tr>
+<tr><td><code>ORGANIZATION_PARTY_ID</code></td><td>Organization (company whose books are kept)</td><td>varchar (20)</td></tr>
+<tr><td><code>AMOUNT</code></td><td>Amount (accounting currency)</td><td>numeric (18,2)</td></tr>
+<tr><td><code>CURRENCY_UOM_ID</code></td><td>Currency</td><td>varchar (20)</td></tr>
+<tr><td><code>ORIG_AMOUNT</code></td><td>Amount in the original currency</td><td>numeric (18,2)</td></tr>
+<tr><td><code>ORIG_CURRENCY_UOM_ID</code></td><td>Original currency</td><td>varchar (20)</td></tr>
+<tr><td><code>DEBIT_CREDIT_FLAG</code></td><td>Debit or credit (<code>D</code> debit, <code>C</code> credit)</td><td>char (1)</td></tr>
+<tr><td><code>DUE_DATE</code></td><td>Due date</td><td>date</td></tr>
+<tr><td><code>GROUP_ID</code></td><td>Group ID</td><td>varchar (20)</td></tr>
+<tr><td><code>TAX_ID</code></td><td>Tax ID</td><td>varchar (20)</td></tr>
+<tr><td><code>RECONCILE_STATUS_ID</code></td><td>Reconciliation status</td><td>varchar (20)</td></tr>
+<tr><td><code>SETTLEMENT_TERM_ID</code></td><td>Settlement term</td><td>varchar (20)</td></tr>
+<tr><td><code>IS_SUMMARY</code></td><td>Summary entry? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>ACCTG_TRANS_ENTRY_TYPE_ID</code></td><td><a href="ACCTG_TRANS_ENTRY_TYPE.html"><code>ACCTG_TRANS_ENTRY_TYPE</code></a></td><td>matches ACCTG_TRANS_ENTRY_TYPE_ID</td></tr>
+<tr><td><code>CURRENCY_UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>matches UOM_ID</td></tr>
+<tr><td><code>ORIG_CURRENCY_UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>matches UOM_ID</td></tr>
+<tr><td><code>ACCTG_TRANS_ID</code></td><td><a href="ACCTG_TRANS.html"><code>ACCTG_TRANS</code></a></td><td>matches ACCTG_TRANS_ID</td></tr>
+<tr><td><code>INVENTORY_ITEM_ID</code></td><td><a href="INVENTORY_ITEM.html"><code>INVENTORY_ITEM</code></a></td><td>matches INVENTORY_ITEM_ID</td></tr>
+<tr><td><code>PARTY_ID</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>matches PARTY_ID</td></tr>
+<tr><td><code>ROLE_TYPE_ID</code></td><td><a href="ROLE_TYPE.html"><code>ROLE_TYPE</code></a></td><td>matches ROLE_TYPE_ID</td></tr>
+<tr><td><code>ROLE_TYPE_ID</code></td><td><a href="PARTY_ROLE.html"><code>PARTY_ROLE</code></a></td><td>PARTY_ID, ROLE_TYPE_ID match together</td></tr>
+<tr><td><code>GL_ACCOUNT_TYPE_ID</code></td><td><a href="GL_ACCOUNT_TYPE.html"><code>GL_ACCOUNT_TYPE</code></a></td><td>matches GL_ACCOUNT_TYPE_ID</td></tr>
+<tr><td><code>GL_ACCOUNT_ID</code></td><td><a href="GL_ACCOUNT.html"><code>GL_ACCOUNT</code></a></td><td>matches GL_ACCOUNT_ID</td></tr>
+<tr><td><code>ORGANIZATION_PARTY_ID</code></td><td><a href="GL_ACCOUNT_ORGANIZATION.html"><code>GL_ACCOUNT_ORGANIZATION</code></a></td><td>GL_ACCOUNT_ID, ORGANIZATION_PARTY_ID match together</td></tr>
+<tr><td><code>RECONCILE_STATUS_ID</code></td><td><a href="STATUS_ITEM.html"><code>STATUS_ITEM</code></a></td><td>matches STATUS_ID</td></tr>
+<tr><td><code>SETTLEMENT_TERM_ID</code></td><td><a href="SETTLEMENT_TERM.html"><code>SETTLEMENT_TERM</code></a></td><td>matches SETTLEMENT_TERM_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="GL_RECONCILIATION_ENTRY.html"><code>GL_RECONCILIATION_ENTRY</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/en/modules/16-muhasebe.md#acctg_trans_entry">Open on GitHub</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the Apache OFBiz source code (December 2026). Tables vary by version and installed plugins. Not official OFBiz documentation. Apache OFBiz is a trademark of the Apache Software Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/ACCTG_TRANS_ENTRY.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

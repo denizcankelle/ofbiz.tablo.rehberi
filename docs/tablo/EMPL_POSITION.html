@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EMPL_POSITION tablosu: Kadrolar (pozisyonlar) | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz EMPL_POSITION tablosu: Kadrolar (pozisyonlar). 14 alanın Türkçe açıklaması ve tipi: EMPL_POSITION_ID, STATUS_ID, PARTY_ID, BUDGET_ID, BUDGET_ITEM_SEQ_ID, EMPL_POSITION_TYPE_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/EMPL_POSITION.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/EMPL_POSITION.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/EMPL_POSITION.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Tablo Rehberi", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "EMPL_POSITION", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/EMPL_POSITION.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Tablo Rehberi</a> / <a href="../tablolar.html#m19">İnsan Kaynakları</a></nav>
+<h1><code>EMPL_POSITION</code> tablosu</h1>
+<p>Kadrolar (pozisyonlar). Apache OFBiz veritabanında, İnsan Kaynakları modülünde yer alır.</p>
+<p>Birincil anahtar: <code>EMPL_POSITION_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>EMPL_POSITION_ID</code></td><td>Kaydın kodu (birincil anahtar)</td><td>varchar (20)</td></tr>
+<tr><td><code>STATUS_ID</code></td><td>Durum kodu</td><td>varchar (20)</td></tr>
+<tr><td><code>PARTY_ID</code></td><td>Kişi veya kuruluş</td><td>varchar (20)</td></tr>
+<tr><td><code>BUDGET_ID</code></td><td>Bütçe</td><td>varchar (20)</td></tr>
+<tr><td><code>BUDGET_ITEM_SEQ_ID</code></td><td>Bütçe kalemi numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>EMPL_POSITION_TYPE_ID</code></td><td>Kadro türü</td><td>varchar (20)</td></tr>
+<tr><td><code>ESTIMATED_FROM_DATE</code></td><td>Tahmini başlangıç tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>ESTIMATED_THRU_DATE</code></td><td>Tahmini bitiş tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>SALARY_FLAG</code></td><td>Aylıkla mı çalışır? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>EXEMPT_FLAG</code></td><td>Fazla mesaiden muaf mı? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>FULLTIME_FLAG</code></td><td>Tam zamanlı mı? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>TEMPORARY_FLAG</code></td><td>Geçici mi? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>ACTUAL_FROM_DATE</code></td><td>Gerçek başlangıç tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>ACTUAL_THRU_DATE</code></td><td>Gerçek bitiş tarihi</td><td>timestamptz</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>STATUS_ID</code></td><td><a href="STATUS_ITEM.html"><code>STATUS_ITEM</code></a></td><td>STATUS_ID ile eşleşir</td></tr>
+<tr><td><code>PARTY_ID</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>PARTY_ID ile eşleşir</td></tr>
+<tr><td><code>BUDGET_ITEM_SEQ_ID</code></td><td><a href="BUDGET_ITEM.html"><code>BUDGET_ITEM</code></a></td><td>BUDGET_ID, BUDGET_ITEM_SEQ_ID birlikte eşleşir</td></tr>
+<tr><td><code>EMPL_POSITION_TYPE_ID</code></td><td><a href="EMPL_POSITION_TYPE.html"><code>EMPL_POSITION_TYPE</code></a></td><td>EMPL_POSITION_TYPE_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="EMPLOYMENT_APP.html"><code>EMPLOYMENT_APP</code></a>, <a href="EMPL_POSITION_FULFILLMENT.html"><code>EMPL_POSITION_FULFILLMENT</code></a>, <a href="EMPL_POSITION_REPORTING_STRUCT.html"><code>EMPL_POSITION_REPORTING_STRUCT</code></a>, <a href="EMPL_POSITION_RESPONSIBILITY.html"><code>EMPL_POSITION_RESPONSIBILITY</code></a>, <a href="PERF_REVIEW.html"><code>PERF_REVIEW</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/moduller/20-ik.md#empl_position">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Apache OFBiz kaynak koduna göre hazırlandı (Aralık 2026). Tablolar sürüme ve yüklü eklentilere göre değişir. Resmî OFBiz dokümanı değildir. Apache OFBiz, Apache Software Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/EMPL_POSITION.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

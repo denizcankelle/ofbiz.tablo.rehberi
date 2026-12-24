@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CONTENT tablosu: İçerik kayıtları (sayfa, belge, görsel) | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz CONTENT tablosu: İçerik kayıtları (sayfa, belge, görsel). 17 alanın Türkçe açıklaması ve tipi: CONTENT_ID, CONTENT_TYPE_ID, OWNER_CONTENT_ID, DATA_RESOURCE_ID, DATA_SOURCE_ID, STATUS_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/CONTENT.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/CONTENT.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/CONTENT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Tablo Rehberi", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CONTENT", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/CONTENT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Tablo Rehberi</a> / <a href="../tablolar.html#m21">İçerik, Web Sitesi ve Anket</a></nav>
+<h1><code>CONTENT</code> tablosu</h1>
+<p>İçerik kayıtları (sayfa, belge, görsel). Apache OFBiz veritabanında, İçerik, Web Sitesi ve Anket modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>CONTENT_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>CONTENT_ID</code></td><td>Kaydın kodu (birincil anahtar)</td><td>varchar (20)</td></tr>
+<tr><td><code>CONTENT_TYPE_ID</code></td><td>İçerik türü</td><td>varchar (20)</td></tr>
+<tr><td><code>OWNER_CONTENT_ID</code></td><td>Bağlı olduğu içerik</td><td>varchar (20)</td></tr>
+<tr><td><code>DATA_RESOURCE_ID</code></td><td>Veri kaynağı</td><td>varchar (20)</td></tr>
+<tr><td><code>DATA_SOURCE_ID</code></td><td>Veri kaynağı tanımı</td><td>varchar (20)</td></tr>
+<tr><td><code>STATUS_ID</code></td><td>Durum kodu</td><td>varchar (20)</td></tr>
+<tr><td><code>SERVICE_NAME</code></td><td>Çalıştırılan servis</td><td>varchar (255)</td></tr>
+<tr><td><code>CUSTOM_METHOD_ID</code></td><td>Hesaplama yöntemi</td><td>varchar (20)</td></tr>
+<tr><td><code>CONTENT_NAME</code></td><td>İçerik adı</td><td>varchar (255)</td></tr>
+<tr><td><code>DESCRIPTION</code></td><td>Açıklama</td><td>varchar (255)</td></tr>
+<tr><td><code>LOCALE_STRING</code></td><td>Dil kodu</td><td>varchar (10)</td></tr>
+<tr><td><code>MIME_TYPE_ID</code></td><td>Dosya (MIME) türü</td><td>varchar (255)</td></tr>
+<tr><td><code>CHARACTER_SET_ID</code></td><td>Karakter kümesi</td><td>varchar (60)</td></tr>
+<tr><td><code>CREATED_DATE</code></td><td>Oluşturma tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>CREATED_BY_USER_LOGIN</code></td><td>Oluşturan kullanıcı</td><td>varchar (255)</td></tr>
+<tr><td><code>LAST_MODIFIED_DATE</code></td><td>Son değişiklik tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>LAST_MODIFIED_BY_USER_LOGIN</code></td><td>Son değiştiren kullanıcı</td><td>varchar (255)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>CONTENT_TYPE_ID</code></td><td><a href="CONTENT_TYPE.html"><code>CONTENT_TYPE</code></a></td><td>CONTENT_TYPE_ID ile eşleşir</td></tr>
+<tr><td><code>DATA_RESOURCE_ID</code></td><td><a href="DATA_RESOURCE.html"><code>DATA_RESOURCE</code></a></td><td>DATA_RESOURCE_ID ile eşleşir</td></tr>
+<tr><td><code>STATUS_ID</code></td><td><a href="STATUS_ITEM.html"><code>STATUS_ITEM</code></a></td><td>STATUS_ID ile eşleşir</td></tr>
+<tr><td><code>CUSTOM_METHOD_ID</code></td><td><a href="CUSTOM_METHOD.html"><code>CUSTOM_METHOD</code></a></td><td>CUSTOM_METHOD_ID ile eşleşir</td></tr>
+<tr><td><code>MIME_TYPE_ID</code></td><td><a href="MIME_TYPE.html"><code>MIME_TYPE</code></a></td><td>MIME_TYPE_ID ile eşleşir</td></tr>
+<tr><td><code>CHARACTER_SET_ID</code></td><td><a href="CHARACTER_SET.html"><code>CHARACTER_SET</code></a></td><td>CHARACTER_SET_ID ile eşleşir</td></tr>
+<tr><td><code>CREATED_BY_USER_LOGIN</code></td><td><a href="USER_LOGIN.html"><code>USER_LOGIN</code></a></td><td>USER_LOGIN_ID ile eşleşir</td></tr>
+<tr><td><code>LAST_MODIFIED_BY_USER_LOGIN</code></td><td><a href="USER_LOGIN.html"><code>USER_LOGIN</code></a></td><td>USER_LOGIN_ID ile eşleşir</td></tr>
+<tr><td><code>DATA_SOURCE_ID</code></td><td><a href="DATA_SOURCE.html"><code>DATA_SOURCE</code></a></td><td>DATA_SOURCE_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="PARTY_CONTENT.html"><code>PARTY_CONTENT</code></a>, <a href="COMM_EVENT_CONTENT_ASSOC.html"><code>COMM_EVENT_CONTENT_ASSOC</code></a>, <a href="AGREEMENT_CONTENT.html"><code>AGREEMENT_CONTENT</code></a>, <a href="PRODUCT_CONTENT.html"><code>PRODUCT_CONTENT</code></a>, <a href="PROD_CONF_ITEM_CONTENT.html"><code>PROD_CONF_ITEM_CONTENT</code></a>, <a href="PRODUCT_CATEGORY_CONTENT.html"><code>PRODUCT_CATEGORY_CONTENT</code></a>, <a href="PRODUCT_PROMO_CONTENT.html"><code>PRODUCT_PROMO_CONTENT</code></a>, <a href="SUBSCRIPTION_RESOURCE.html"><code>SUBSCRIPTION_RESOURCE</code></a>, <a href="FACILITY_CONTENT.html"><code>FACILITY_CONTENT</code></a>, <a href="ORDER_CONTENT.html"><code>ORDER_CONTENT</code></a>, <a href="CUST_REQUEST_CONTENT.html"><code>CUST_REQUEST_CONTENT</code></a>, <a href="INVOICE_CONTENT.html"><code>INVOICE_CONTENT</code></a>, <a href="PAYMENT_CONTENT.html"><code>PAYMENT_CONTENT</code></a>, <a href="WORK_EFFORT_CONTENT.html"><code>WORK_EFFORT_CONTENT</code></a>, <a href="PARTY_RESUME.html"><code>PARTY_RESUME</code></a>, <a href="CONTENT_KEYWORD.html"><code>CONTENT_KEYWORD</code></a>, <a href="CONTENT_ROLE.html"><code>CONTENT_ROLE</code></a>, <a href="CONTENT_ATTRIBUTE.html"><code>CONTENT_ATTRIBUTE</code></a>, <a href="CONTENT_APPROVAL.html"><code>CONTENT_APPROVAL</code></a>, <a href="CONTENT_ASSOC.html"><code>CONTENT_ASSOC</code></a>, <a href="CONTENT_META_DATA.html"><code>CONTENT_META_DATA</code></a>, <a href="CONTENT_PURPOSE.html"><code>CONTENT_PURPOSE</code></a>, <a href="CONTENT_REVISION.html"><code>CONTENT_REVISION</code></a>, <a href="SURVEY_RESPONSE_ANSWER.html"><code>SURVEY_RESPONSE_ANSWER</code></a>, <a href="WEB_SITE_CONTENT.html"><code>WEB_SITE_CONTENT</code></a>, <a href="WEB_SITE_PATH_ALIAS.html"><code>WEB_SITE_PATH_ALIAS</code></a>, <a href="WEB_SITE_PUBLISH_POINT.html"><code>WEB_SITE_PUBLISH_POINT</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/moduller/22-icerik.md#content">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Apache OFBiz kaynak koduna göre hazırlandı (Aralık 2026). Tablolar sürüme ve yüklü eklentilere göre değişir. Resmî OFBiz dokümanı değildir. Apache OFBiz, Apache Software Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/CONTENT.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

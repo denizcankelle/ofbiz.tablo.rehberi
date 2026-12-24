@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PARTY_DATA_SOURCE tablosu: Kaydın geldiği veri kaynakları | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz PARTY_DATA_SOURCE tablosu: Kaydın geldiği veri kaynakları. 5 alanın Türkçe açıklaması ve tipi: PARTY_ID, DATA_SOURCE_ID, FROM_DATE, VISIT_ID, COMMENTS.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/PARTY_DATA_SOURCE.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/PARTY_DATA_SOURCE.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/PARTY_DATA_SOURCE.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Tablo Rehberi", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PARTY_DATA_SOURCE", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/PARTY_DATA_SOURCE.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Tablo Rehberi</a> / <a href="../tablolar.html#m0">Kişi ve Kuruluş</a></nav>
+<h1><code>PARTY_DATA_SOURCE</code> tablosu</h1>
+<p>Kaydın geldiği veri kaynakları. Apache OFBiz veritabanında, Kişi ve Kuruluş modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>PARTY_ID + DATA_SOURCE_ID + FROM_DATE</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>PARTY_ID</code></td><td>Kişi veya kuruluş</td><td>varchar (20)</td></tr>
+<tr><td><code>DATA_SOURCE_ID</code></td><td>Veri kaynağı tanımı</td><td>varchar (20)</td></tr>
+<tr><td><code>FROM_DATE</code></td><td>Başlangıç tarihi</td><td>timestamptz</td></tr>
+<tr><td><code>VISIT_ID</code></td><td>Ziyaret</td><td>varchar (20)</td></tr>
+<tr><td><code>COMMENTS</code></td><td>Yorum</td><td>varchar (255)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>PARTY_ID</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>PARTY_ID ile eşleşir</td></tr>
+<tr><td><code>DATA_SOURCE_ID</code></td><td><a href="DATA_SOURCE.html"><code>DATA_SOURCE</code></a></td><td>DATA_SOURCE_ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/moduller/01-kisi.md#party_data_source">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Apache OFBiz kaynak koduna göre hazırlandı (Aralık 2026). Tablolar sürüme ve yüklü eklentilere göre değişir. Resmî OFBiz dokümanı değildir. Apache OFBiz, Apache Software Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/PARTY_DATA_SOURCE.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

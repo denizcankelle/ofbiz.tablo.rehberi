@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MRP_EVENT table: Material requirements planning (MRP) results | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz table MRP_EVENT: Material requirements planning (MRP) results. Descriptions and types of its 9 fields: MRP_ID, PRODUCT_ID, EVENT_DATE, MRP_EVENT_TYPE_ID, FACILITY_ID, QUANTITY.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/MRP_EVENT.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/MRP_EVENT.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/MRP_EVENT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Table Guide", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "MRP_EVENT", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/MRP_EVENT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Table Guide</a> / <a href="../tablolar.html#m17">Manufacturing and Costs</a></nav>
+<h1><code>MRP_EVENT</code> table</h1>
+<p>Material requirements planning (MRP) results. Part of the Manufacturing and Costs module in the Apache OFBiz database.</p>
+<p>Primary key: <code>MRP_ID + PRODUCT_ID + EVENT_DATE + MRP_EVENT_TYPE_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MRP_ID</code></td><td>MRP run number</td><td>varchar (20)</td></tr>
+<tr><td><code>PRODUCT_ID</code></td><td>Product</td><td>varchar (20)</td></tr>
+<tr><td><code>EVENT_DATE</code></td><td>Event date</td><td>timestamptz</td></tr>
+<tr><td><code>MRP_EVENT_TYPE_ID</code></td><td>Mrp event type</td><td>varchar (20)</td></tr>
+<tr><td><code>FACILITY_ID</code></td><td>Facility</td><td>varchar (20)</td></tr>
+<tr><td><code>QUANTITY</code></td><td>Quantity</td><td>float8</td></tr>
+<tr><td><code>EVENT_NAME</code></td><td>Event name</td><td>text</td></tr>
+<tr><td><code>IS_LATE</code></td><td>Late? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>FACILITY_ID_TO</code></td><td>Target facility</td><td>varchar (20)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>PRODUCT_ID</code></td><td><a href="PRODUCT.html"><code>PRODUCT</code></a></td><td>matches PRODUCT_ID</td></tr>
+<tr><td><code>MRP_EVENT_TYPE_ID</code></td><td><a href="MRP_EVENT_TYPE.html"><code>MRP_EVENT_TYPE</code></a></td><td>matches MRP_EVENT_TYPE_ID</td></tr>
+<tr><td><code>FACILITY_ID</code></td><td><a href="FACILITY.html"><code>FACILITY</code></a></td><td>matches FACILITY_ID</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/en/modules/18-uretim.md#mrp_event">Open on GitHub</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the Apache OFBiz source code (December 2026). Tables vary by version and installed plugins. Not official OFBiz documentation. Apache OFBiz is a trademark of the Apache Software Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/MRP_EVENT.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

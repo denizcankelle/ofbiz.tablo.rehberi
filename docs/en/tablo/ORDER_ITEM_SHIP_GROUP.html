@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ORDER_ITEM_SHIP_GROUP table: Ship groups of an order (address, carrier) | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz table ORDER_ITEM_SHIP_GROUP: Ship groups of an order (address, carrier). Descriptions and types of its 20 fields: ORDER_ID, SHIP_GROUP_SEQ_ID, SHIPMENT_METHOD_TYPE_ID, SUPPLIER_PARTY_ID, SUPPLIER_AGREEMENT_ID, VENDOR_PARTY_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/ORDER_ITEM_SHIP_GROUP.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/ORDER_ITEM_SHIP_GROUP.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/ORDER_ITEM_SHIP_GROUP.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Table Guide", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ORDER_ITEM_SHIP_GROUP", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/ORDER_ITEM_SHIP_GROUP.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Table Guide</a> / <a href="../tablolar.html#m9">Orders</a></nav>
+<h1><code>ORDER_ITEM_SHIP_GROUP</code> table</h1>
+<p>Ship groups of an order (address, carrier). Part of the Orders module in the Apache OFBiz database.</p>
+<p>Primary key: <code>ORDER_ID + SHIP_GROUP_SEQ_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ORDER_ID</code></td><td>Order</td><td>varchar (20)</td></tr>
+<tr><td><code>SHIP_GROUP_SEQ_ID</code></td><td>Ship group number</td><td>varchar (20)</td></tr>
+<tr><td><code>SHIPMENT_METHOD_TYPE_ID</code></td><td>Shipment method type</td><td>varchar (20)</td></tr>
+<tr><td><code>SUPPLIER_PARTY_ID</code></td><td>Supplier</td><td>varchar (20)</td></tr>
+<tr><td><code>SUPPLIER_AGREEMENT_ID</code></td><td>Supplier agreement</td><td>varchar (20)</td></tr>
+<tr><td><code>VENDOR_PARTY_ID</code></td><td>Vendor</td><td>varchar (20)</td></tr>
+<tr><td><code>CARRIER_PARTY_ID</code></td><td>Carrier</td><td>varchar (20)</td></tr>
+<tr><td><code>CARRIER_ROLE_TYPE_ID</code></td><td>Role of the carrier</td><td>varchar (20)</td></tr>
+<tr><td><code>FACILITY_ID</code></td><td>Facility</td><td>varchar (20)</td></tr>
+<tr><td><code>CONTACT_MECH_ID</code></td><td>Contact detail</td><td>varchar (20)</td></tr>
+<tr><td><code>TELECOM_CONTACT_MECH_ID</code></td><td>Phone</td><td>varchar (20)</td></tr>
+<tr><td><code>TRACKING_NUMBER</code></td><td>Tracking number</td><td>varchar (60)</td></tr>
+<tr><td><code>SHIPPING_INSTRUCTIONS</code></td><td>Shipping instructions</td><td>varchar (255)</td></tr>
+<tr><td><code>MAY_SPLIT</code></td><td>May be split? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>GIFT_MESSAGE</code></td><td>Gift message</td><td>varchar (255)</td></tr>
+<tr><td><code>IS_GIFT</code></td><td>Gift? (<code>Y</code>, <code>N</code>)</td><td>char (1)</td></tr>
+<tr><td><code>SHIP_AFTER_DATE</code></td><td>Ship after</td><td>timestamptz</td></tr>
+<tr><td><code>SHIP_BY_DATE</code></td><td>Ship by date</td><td>timestamptz</td></tr>
+<tr><td><code>ESTIMATED_SHIP_DATE</code></td><td>Estimated ship date</td><td>timestamptz</td></tr>
+<tr><td><code>ESTIMATED_DELIVERY_DATE</code></td><td>Estimated delivery date</td><td>timestamptz</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>ORDER_ID</code></td><td><a href="ORDER_HEADER.html"><code>ORDER_HEADER</code></a></td><td>matches ORDER_ID</td></tr>
+<tr><td><code>SUPPLIER_PARTY_ID</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>matches PARTY_ID</td></tr>
+<tr><td><code>SUPPLIER_AGREEMENT_ID</code></td><td><a href="AGREEMENT.html"><code>AGREEMENT</code></a></td><td>matches AGREEMENT_ID</td></tr>
+<tr><td><code>VENDOR_PARTY_ID</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>matches PARTY_ID</td></tr>
+<tr><td><code>CARRIER_ROLE_TYPE_ID</code></td><td><a href="CARRIER_SHIPMENT_METHOD.html"><code>CARRIER_SHIPMENT_METHOD</code></a></td><td>SHIPMENT_METHOD_TYPE_ID, CARRIER_PARTY_ID, CARRIER_ROLE_TYPE_ID match together</td></tr>
+<tr><td><code>CARRIER_PARTY_ID</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>matches PARTY_ID</td></tr>
+<tr><td><code>CARRIER_ROLE_TYPE_ID</code></td><td><a href="PARTY_ROLE.html"><code>PARTY_ROLE</code></a></td><td>CARRIER_PARTY_ID, CARRIER_ROLE_TYPE_ID match together</td></tr>
+<tr><td><code>FACILITY_ID</code></td><td><a href="FACILITY.html"><code>FACILITY</code></a></td><td>matches FACILITY_ID</td></tr>
+<tr><td><code>SHIPMENT_METHOD_TYPE_ID</code></td><td><a href="SHIPMENT_METHOD_TYPE.html"><code>SHIPMENT_METHOD_TYPE</code></a></td><td>matches SHIPMENT_METHOD_TYPE_ID</td></tr>
+<tr><td><code>CONTACT_MECH_ID</code></td><td><a href="CONTACT_MECH.html"><code>CONTACT_MECH</code></a></td><td>matches CONTACT_MECH_ID</td></tr>
+<tr><td><code>CONTACT_MECH_ID</code></td><td><a href="POSTAL_ADDRESS.html"><code>POSTAL_ADDRESS</code></a></td><td>matches CONTACT_MECH_ID</td></tr>
+<tr><td><code>TELECOM_CONTACT_MECH_ID</code></td><td><a href="CONTACT_MECH.html"><code>CONTACT_MECH</code></a></td><td>matches CONTACT_MECH_ID</td></tr>
+<tr><td><code>TELECOM_CONTACT_MECH_ID</code></td><td><a href="TELECOM_NUMBER.html"><code>TELECOM_NUMBER</code></a></td><td>matches CONTACT_MECH_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="ORDER_ADJUSTMENT.html"><code>ORDER_ADJUSTMENT</code></a>, <a href="ORDER_PAYMENT_PREFERENCE.html"><code>ORDER_PAYMENT_PREFERENCE</code></a>, <a href="ORDER_ITEM_SHIP_GROUP_ASSOC.html"><code>ORDER_ITEM_SHIP_GROUP_ASSOC</code></a>, <a href="ORDER_ITEM_SHIP_GRP_INV_RES.html"><code>ORDER_ITEM_SHIP_GRP_INV_RES</code></a>, <a href="ORDER_ITEM_ASSOC.html"><code>ORDER_ITEM_ASSOC</code></a>, <a href="SHIPMENT.html"><code>SHIPMENT</code></a>, <a href="PICKLIST_BIN.html"><code>PICKLIST_BIN</code></a>, <a href="PICKLIST_ITEM.html"><code>PICKLIST_ITEM</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/en/modules/10-siparis.md#order_item_ship_group">Open on GitHub</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the Apache OFBiz source code (December 2026). Tables vary by version and installed plugins. Not official OFBiz documentation. Apache OFBiz is a trademark of the Apache Software Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/ORDER_ITEM_SHIP_GROUP.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GIFT_CARD table: Gift cards | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz table GIFT_CARD: Gift cards. Descriptions and types of its 5 fields: PAYMENT_METHOD_ID, CARD_NUMBER, PIN_NUMBER, EXPIRE_DATE, CONTACT_MECH_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/GIFT_CARD.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/GIFT_CARD.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/GIFT_CARD.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Table Guide", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "GIFT_CARD", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/GIFT_CARD.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Table Guide</a> / <a href="../tablolar.html#m14">Payments and Financial Accounts</a></nav>
+<h1><code>GIFT_CARD</code> table</h1>
+<p>Gift cards. Part of the Payments and Financial Accounts module in the Apache OFBiz database.</p>
+<p>Primary key: <code>PAYMENT_METHOD_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>PAYMENT_METHOD_ID</code></td><td>Payment method</td><td>varchar (20)</td></tr>
+<tr><td><code>CARD_NUMBER</code></td><td>Card number (may be stored encrypted)</td><td>varchar (255)</td></tr>
+<tr><td><code>PIN_NUMBER</code></td><td>PIN (stored encrypted)</td><td>varchar (255)</td></tr>
+<tr><td><code>EXPIRE_DATE</code></td><td>Expiry date</td><td>varchar (7)</td></tr>
+<tr><td><code>CONTACT_MECH_ID</code></td><td>Contact detail</td><td>varchar (20)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>PAYMENT_METHOD_ID</code></td><td><a href="PAYMENT_METHOD.html"><code>PAYMENT_METHOD</code></a></td><td>matches PAYMENT_METHOD_ID</td></tr>
+<tr><td><code>CONTACT_MECH_ID</code></td><td><a href="CONTACT_MECH.html"><code>CONTACT_MECH</code></a></td><td>matches CONTACT_MECH_ID</td></tr>
+<tr><td><code>CONTACT_MECH_ID</code></td><td><a href="POSTAL_ADDRESS.html"><code>POSTAL_ADDRESS</code></a></td><td>matches CONTACT_MECH_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="ORDER_PAYMENT_PREFERENCE.html"><code>ORDER_PAYMENT_PREFERENCE</code></a>, <a href="PAYMENT.html"><code>PAYMENT</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/en/modules/15-odeme.md#gift_card">Open on GitHub</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the Apache OFBiz source code (December 2026). Tables vary by version and installed plugins. Not official OFBiz documentation. Apache OFBiz is a trademark of the Apache Software Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/GIFT_CARD.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

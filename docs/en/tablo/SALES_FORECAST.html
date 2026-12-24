@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SALES_FORECAST table: Sales forecasts | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz table SALES_FORECAST: Sales forecasts. Descriptions and types of its 15 fields: SALES_FORECAST_ID, PARENT_SALES_FORECAST_ID, ORGANIZATION_PARTY_ID, INTERNAL_PARTY_ID, CUSTOM_TIME_PERIOD_ID, CURRENCY_UOM_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/SALES_FORECAST.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/SALES_FORECAST.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/SALES_FORECAST.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Table Guide", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "SALES_FORECAST", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/SALES_FORECAST.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Table Guide</a> / <a href="../tablolar.html#m20">Marketing and Sales Opportunities</a></nav>
+<h1><code>SALES_FORECAST</code> table</h1>
+<p>Sales forecasts. Part of the Marketing and Sales Opportunities module in the Apache OFBiz database.</p>
+<p>Primary key: <code>SALES_FORECAST_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>SALES_FORECAST_ID</code></td><td>Record ID (primary key)</td><td>varchar (20)</td></tr>
+<tr><td><code>PARENT_SALES_FORECAST_ID</code></td><td>Parent sales forecast</td><td>varchar (20)</td></tr>
+<tr><td><code>ORGANIZATION_PARTY_ID</code></td><td>Organization (company whose books are kept)</td><td>varchar (20)</td></tr>
+<tr><td><code>INTERNAL_PARTY_ID</code></td><td>Internal party</td><td>varchar (20)</td></tr>
+<tr><td><code>CUSTOM_TIME_PERIOD_ID</code></td><td>Custom time period</td><td>varchar (20)</td></tr>
+<tr><td><code>CURRENCY_UOM_ID</code></td><td>Currency</td><td>varchar (20)</td></tr>
+<tr><td><code>QUOTA_AMOUNT</code></td><td>Quota amount</td><td>numeric (18,2)</td></tr>
+<tr><td><code>FORECAST_AMOUNT</code></td><td>Forecast amount</td><td>numeric (18,2)</td></tr>
+<tr><td><code>BEST_CASE_AMOUNT</code></td><td>Best case amount</td><td>numeric (18,2)</td></tr>
+<tr><td><code>CLOSED_AMOUNT</code></td><td>Closed amount</td><td>numeric (18,2)</td></tr>
+<tr><td><code>PERCENT_OF_QUOTA_FORECAST</code></td><td>Forecast as a percentage of the quota</td><td>numeric (18,6)</td></tr>
+<tr><td><code>PERCENT_OF_QUOTA_CLOSED</code></td><td>Closed amount as a percentage of the quota</td><td>numeric (18,6)</td></tr>
+<tr><td><code>PIPELINE_AMOUNT</code></td><td>Pipeline amount</td><td>numeric (18,2)</td></tr>
+<tr><td><code>CREATED_BY_USER_LOGIN_ID</code></td><td>Created by user</td><td>varchar (255)</td></tr>
+<tr><td><code>MODIFIED_BY_USER_LOGIN_ID</code></td><td>Changed by user</td><td>varchar (255)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>ORGANIZATION_PARTY_ID</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>matches PARTY_ID</td></tr>
+<tr><td><code>INTERNAL_PARTY_ID</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>matches PARTY_ID</td></tr>
+<tr><td><code>CUSTOM_TIME_PERIOD_ID</code></td><td><a href="CUSTOM_TIME_PERIOD.html"><code>CUSTOM_TIME_PERIOD</code></a></td><td>matches CUSTOM_TIME_PERIOD_ID</td></tr>
+<tr><td><code>CURRENCY_UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>matches UOM_ID</td></tr>
+<tr><td><code>CREATED_BY_USER_LOGIN_ID</code></td><td><a href="USER_LOGIN.html"><code>USER_LOGIN</code></a></td><td>matches USER_LOGIN_ID</td></tr>
+<tr><td><code>MODIFIED_BY_USER_LOGIN_ID</code></td><td><a href="USER_LOGIN.html"><code>USER_LOGIN</code></a></td><td>matches USER_LOGIN_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="SALES_FORECAST_DETAIL.html"><code>SALES_FORECAST_DETAIL</code></a>, <a href="SALES_FORECAST_HISTORY.html"><code>SALES_FORECAST_HISTORY</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/en/modules/21-pazarlama.md#sales_forecast">Open on GitHub</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the Apache OFBiz source code (December 2026). Tables vary by version and installed plugins. Not official OFBiz documentation. Apache OFBiz is a trademark of the Apache Software Foundation.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/SALES_FORECAST.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

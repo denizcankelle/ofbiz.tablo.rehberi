@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PARTY_ROLE tablosu: Kişi ve kuruluşların rolleri (müşteri, tedarikçi, satış temsilcisi) | Apache OFBiz</title>
+<meta name="description" content="Apache OFBiz PARTY_ROLE tablosu: Kişi ve kuruluşların rolleri (müşteri, tedarikçi, satış temsilcisi). 2 alanın Türkçe açıklaması ve tipi: PARTY_ID, ROLE_TYPE_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/PARTY_ROLE.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/PARTY_ROLE.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/ofbiz.tablo.rehberi/en/tablo/PARTY_ROLE.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Apache OFBiz Tablo Rehberi", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PARTY_ROLE", "item": "https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablo/PARTY_ROLE.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Apache OFBiz Tablo Rehberi</a> / <a href="../tablolar.html#m0">Kişi ve Kuruluş</a></nav>
+<h1><code>PARTY_ROLE</code> tablosu</h1>
+<p>Kişi ve kuruluşların rolleri (müşteri, tedarikçi, satış temsilcisi). Apache OFBiz veritabanında, Kişi ve Kuruluş modülünde yer alır.</p>
+<p>Birincil anahtar: <code>PARTY_ID + ROLE_TYPE_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>PARTY_ID</code></td><td>Kişi veya kuruluş</td><td>varchar (20)</td></tr>
+<tr><td><code>ROLE_TYPE_ID</code></td><td>Rol türü</td><td>varchar (20)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>PARTY_ID</code></td><td><a href="PARTY.html"><code>PARTY</code></a></td><td>PARTY_ID ile eşleşir</td></tr>
+<tr><td><code>ROLE_TYPE_ID</code></td><td><a href="ROLE_TYPE.html"><code>ROLE_TYPE</code></a></td><td>ROLE_TYPE_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="PARTY_RELATIONSHIP.html"><code>PARTY_RELATIONSHIP</code></a>, <a href="PARTY_NEED.html"><code>PARTY_NEED</code></a>, <a href="PARTY_CONTACT_MECH.html"><code>PARTY_CONTACT_MECH</code></a>, <a href="COMMUNICATION_EVENT.html"><code>COMMUNICATION_EVENT</code></a>, <a href="COMMUNICATION_EVENT_ROLE.html"><code>COMMUNICATION_EVENT_ROLE</code></a>, <a href="AGREEMENT.html"><code>AGREEMENT</code></a>, <a href="AGREEMENT_ROLE.html"><code>AGREEMENT_ROLE</code></a>, <a href="PRODUCT_ROLE.html"><code>PRODUCT_ROLE</code></a>, <a href="PRODUCT_CATEGORY_ROLE.html"><code>PRODUCT_CATEGORY_ROLE</code></a>, <a href="PROD_CATALOG_ROLE.html"><code>PROD_CATALOG_ROLE</code></a>, <a href="PRODUCT_STORE_ROLE.html"><code>PRODUCT_STORE_ROLE</code></a>, <a href="PRODUCT_STORE_GROUP_ROLE.html"><code>PRODUCT_STORE_GROUP_ROLE</code></a>, <a href="SUBSCRIPTION.html"><code>SUBSCRIPTION</code></a>, <a href="FACILITY_GROUP_ROLE.html"><code>FACILITY_GROUP_ROLE</code></a>, <a href="FACILITY_PARTY.html"><code>FACILITY_PARTY</code></a>, <a href="REQUIREMENT_ROLE.html"><code>REQUIREMENT_ROLE</code></a>, <a href="ORDER_ROLE.html"><code>ORDER_ROLE</code></a>, <a href="ORDER_ITEM_SHIP_GROUP.html"><code>ORDER_ITEM_SHIP_GROUP</code></a>, <a href="ORDER_ITEM_ROLE.html"><code>ORDER_ITEM_ROLE</code></a>, <a href="QUOTE_ROLE.html"><code>QUOTE_ROLE</code></a>, <a href="CUST_REQUEST_PARTY.html"><code>CUST_REQUEST_PARTY</code></a>, <a href="SHIPMENT_COST_ESTIMATE.html"><code>SHIPMENT_COST_ESTIMATE</code></a>, <a href="CARRIER_SHIPMENT_METHOD.html"><code>CARRIER_SHIPMENT_METHOD</code></a>, <a href="ITEM_ISSUANCE_ROLE.html"><code>ITEM_ISSUANCE_ROLE</code></a>, <a href="PICKLIST_ROLE.html"><code>PICKLIST_ROLE</code></a>, <a href="SHIPMENT_RECEIPT_ROLE.html"><code>SHIPMENT_RECEIPT_ROLE</code></a>, <a href="INVOICE.html"><code>INVOICE</code></a>, <a href="INVOICE_ROLE.html"><code>INVOICE_ROLE</code></a>, <a href="PAYMENT.html"><code>PAYMENT</code></a>, <a href="BILLING_ACCOUNT_ROLE.html"><code>BILLING_ACCOUNT_ROLE</code></a>, <a href="FIN_ACCOUNT_ROLE.html"><code>FIN_ACCOUNT_ROLE</code></a>, <a href="ACCTG_TRANS.html"><code>ACCTG_TRANS</code></a>, <a href="ACCTG_TRANS_ENTRY.html"><code>ACCTG_TRANS_ENTRY</code></a>, <a href="GL_ACCOUNT_ROLE.html"><code>GL_ACCOUNT_ROLE</code></a>, <a href="GL_ACCOUNT_ORGANIZATION.html"><code>GL_ACCOUNT_ORGANIZATION</code></a>, <a href="PARTY_GL_ACCOUNT.html"><code>PARTY_GL_ACCOUNT</code></a>, <a href="BUDGET_ROLE.html"><code>BUDGET_ROLE</code></a>, <a href="FIXED_ASSET.html"><code>FIXED_ASSET</code></a>, <a href="PARTY_FIXED_ASSET_ASSIGNMENT.html"><code>PARTY_FIXED_ASSET_ASSIGNMENT</code></a>, <a href="WORK_EFFORT_PARTY_ASSIGNMENT.html"><code>WORK_EFFORT_PARTY_ASSIGNMENT</code></a>, <a href="TIMESHEET_ROLE.html"><code>TIMESHEET_ROLE</code></a>, <a href="EMPLOYMENT.html"><code>EMPLOYMENT</code></a>, <a href="PARTY_BENEFIT.html"><code>PARTY_BENEFIT</code></a>, <a href="PAYROLL_PREFERENCE.html"><code>PAYROLL_PREFERENCE</code></a>, <a href="PERF_REVIEW.html"><code>PERF_REVIEW</code></a>, <a href="PERF_REVIEW_ITEM.html"><code>PERF_REVIEW_ITEM</code></a>, <a href="PERFORMANCE_NOTE.html"><code>PERFORMANCE_NOTE</code></a>, <a href="MARKETING_CAMPAIGN_ROLE.html"><code>MARKETING_CAMPAIGN_ROLE</code></a>, <a href="SEGMENT_GROUP_ROLE.html"><code>SEGMENT_GROUP_ROLE</code></a>, <a href="SALES_OPPORTUNITY_ROLE.html"><code>SALES_OPPORTUNITY_ROLE</code></a>, <a href="CONTENT_ROLE.html"><code>CONTENT_ROLE</code></a>, <a href="DATA_RESOURCE_ROLE.html"><code>DATA_RESOURCE_ROLE</code></a>, <a href="WEB_SITE_ROLE.html"><code>WEB_SITE_ROLE</code></a></p>
+<p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/moduller/01-kisi.md#party_role">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Apache OFBiz kaynak koduna göre hazırlandı (Aralık 2026). Tablolar sürüme ve yüklü eklentilere göre değişir. Resmî OFBiz dokümanı değildir. Apache OFBiz, Apache Software Foundation'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/PARTY_ROLE.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>
