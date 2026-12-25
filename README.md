@@ -49,6 +49,8 @@ Açık kaynaklı Apache OFBiz ERP programının veritabanı (PostgreSQL, MySQL v
 
 Bütün programlarda birden arama ve tablo karşılıkları: [ERP Tablo Rehberi](https://denizcankelle.github.io/erp.tablo.rehberi/)
 
+Claude gibi yapay zekâ araçları tablo ve alan adlarını doğrudan bu rehberden okuyabilir: [yapay zekâ bağlantısı (MCP)](https://github.com/denizcankelle/erp.tablo.rehberi/blob/main/mcp/README.md)
+
 ## Okuma notları
 
 - **Adlar:** tablo ve alanlar veritabanındaki haliyle yazıldı. Kaynak koddaki `OrderHeader`, veritabanında `ORDER_HEADER` olur.
