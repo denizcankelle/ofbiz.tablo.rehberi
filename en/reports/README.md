@@ -16,6 +16,15 @@
 | [Trial balance](10-mizan.sql) | Debit, credit and balance by account |
 | [Receipts and payments](11-tahsilat-odeme.sql) | Receipts and payments by payment method |
 | [Open production runs](12-acik-uretim-emirleri.sql) | Unfinished production runs and quantity produced |
+| [Sales price list](13-satis-fiyat-listesi.sql) | Current list and default prices of products |
+| [Shipments not invoiced](14-faturalanmamis-sevkiyatlar.sql) | Sales lines issued from stock but not invoiced |
+| [Customer returns](15-musteri-iadeleri.sql) | Returned quantity by product and reason |
+| [Open quotes](16-acik-teklifler.sql) | Quotes not turned into orders and their amounts |
+| [Stock close to expiry](17-son-kullanma-tarihi.sql) | Expiry date and quantity on hand by lot |
+| [Stock value](18-stok-degeri.sql) | Value of stock on hand by facility at unit cost |
+| [Customer statement](19-musteri-ekstresi.sql) | Invoices and receipts with a running balance |
+| [Purchases by supplier](20-tedarikci-bazinda-alis.sql) | Total of purchase invoices by supplier |
+| [Unapplied payments](21-eslesmemis-odemeler.sql) | Receipts and payments not applied to an invoice |
 
 ## Before you run them
 
