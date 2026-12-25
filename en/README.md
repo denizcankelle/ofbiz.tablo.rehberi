@@ -49,6 +49,8 @@ English reference for the database of the open source Apache OFBiz ERP (PostgreS
 
 Search all programs together and compare their tables: [ERP Table Guide](https://denizcankelle.github.io/erp.tablo.rehberi/en/)
 
+AI tools such as Claude can read table and field names straight from this guide: [AI connection (MCP)](https://github.com/denizcankelle/erp.tablo.rehberi/blob/main/mcp/README.md#english)
+
 ## Reading notes
 
 - **Names:** tables and fields are written as they are in the database. `OrderHeader` in the source code is `ORDER_HEADER` in the database.
