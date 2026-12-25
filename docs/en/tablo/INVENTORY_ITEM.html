@@ -17,6 +17,7 @@
 <nav><a href="../">Apache OFBiz Table Guide</a> / <a href="../tablolar.html#m7">Stock and Facilities</a></nav>
 <h1><code>INVENTORY_ITEM</code> table</h1>
 <p>Stock records: product, facility, lot and quantity on hand. Part of the Stock and Facilities module in the Apache OFBiz database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 8</a></p>
 <p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>INVENTORY_ITEM_ID</code></p>
 <h2>Fields</h2>
@@ -62,6 +63,8 @@
 <tr><td><code>CURRENCY_UOM_ID</code></td><td><a href="UOM.html"><code>UOM</code></a></td><td>matches UOM_ID</td></tr>
 <tr><td><code>FIXED_ASSET_ID</code></td><td><a href="FIXED_ASSET.html"><code>FIXED_ASSET</code></a></td><td>matches FIXED_ASSET_ID</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Stock%20on%20hand">Stock on hand</a></li><li><a href="../?g=sorgular&amp;q=Low%20stock">Low stock</a></li><li><a href="../?g=sorgular&amp;q=Slow%20moving%20stock">Slow-moving stock</a></li><li><a href="../?g=sorgular&amp;q=Stock%20close%20to%20expiry">Stock close to expiry</a></li><li><a href="../?g=sorgular&amp;q=Stock%20value">Stock value</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/ofbiz-hareketsiz-stok.html">Apache OFBiz: slow-moving stock SQL query</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/ofbiz-kritik-stok.html">Apache OFBiz: low stock SQL query</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/ofbiz-stok-miktari.html">Apache OFBiz: stock quantity SQL query</a></li></ul>
 <h2>Tables that refer to this table</h2>
 <p><a href="SUBSCRIPTION.html"><code>SUBSCRIPTION</code></a>, <a href="INVENTORY_ITEM_ATTRIBUTE.html"><code>INVENTORY_ITEM_ATTRIBUTE</code></a>, <a href="INVENTORY_ITEM_DETAIL.html"><code>INVENTORY_ITEM_DETAIL</code></a>, <a href="INVENTORY_ITEM_STATUS.html"><code>INVENTORY_ITEM_STATUS</code></a>, <a href="INVENTORY_ITEM_VARIANCE.html"><code>INVENTORY_ITEM_VARIANCE</code></a>, <a href="INVENTORY_ITEM_LABEL_APPL.html"><code>INVENTORY_ITEM_LABEL_APPL</code></a>, <a href="INVENTORY_TRANSFER.html"><code>INVENTORY_TRANSFER</code></a>, <a href="ORDER_ITEM.html"><code>ORDER_ITEM</code></a>, <a href="ORDER_ITEM_SHIP_GRP_INV_RES.html"><code>ORDER_ITEM_SHIP_GRP_INV_RES</code></a>, <a href="SHIPMENT_RECEIPT.html"><code>SHIPMENT_RECEIPT</code></a>, <a href="ITEM_ISSUANCE.html"><code>ITEM_ISSUANCE</code></a>, <a href="PICKLIST_ITEM.html"><code>PICKLIST_ITEM</code></a>, <a href="INVOICE_ITEM.html"><code>INVOICE_ITEM</code></a>, <a href="ACCTG_TRANS.html"><code>ACCTG_TRANS</code></a>, <a href="ACCTG_TRANS_ENTRY.html"><code>ACCTG_TRANS_ENTRY</code></a>, <a href="WORK_EFFORT_INV_RES.html"><code>WORK_EFFORT_INV_RES</code></a>, <a href="WORK_EFFORT_INVENTORY_ASSIGN.html"><code>WORK_EFFORT_INVENTORY_ASSIGN</code></a>, <a href="WORK_EFFORT_INVENTORY_PRODUCED.html"><code>WORK_EFFORT_INVENTORY_PRODUCED</code></a></p>
 <p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/en/modules/08-stok.md#inventory_item">Open on GitHub</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>

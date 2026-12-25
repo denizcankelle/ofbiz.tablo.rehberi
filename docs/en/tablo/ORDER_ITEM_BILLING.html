@@ -17,6 +17,7 @@
 <nav><a href="../">Apache OFBiz Table Guide</a> / <a href="../tablolar.html#m9">Orders</a></nav>
 <h1><code>ORDER_ITEM_BILLING</code> table</h1>
 <p>Links between order lines and invoice lines. Part of the Orders module in the Apache OFBiz database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 1</a></p>
 <p>Primary key: <code>ORDER_ID + ORDER_ITEM_SEQ_ID + INVOICE_ID + INVOICE_ITEM_SEQ_ID</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -38,6 +39,8 @@
 <tr><td><code>SHIPMENT_RECEIPT_ID</code></td><td><a href="SHIPMENT_RECEIPT.html"><code>SHIPMENT_RECEIPT</code></a></td><td>matches RECEIPT_ID</td></tr>
 <tr><td><code>ITEM_ISSUANCE_ID</code></td><td><a href="ITEM_ISSUANCE.html"><code>ITEM_ISSUANCE</code></a></td><td>matches ITEM_ISSUANCE_ID</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Shipments%20not%20invoiced">Shipments not invoiced</a></li></ul>
 <p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/en/modules/10-siparis.md#order_item_billing">Open on GitHub</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>Based on the Apache OFBiz source code (December 2026). Tables vary by version and installed plugins. Not official OFBiz documentation. Apache OFBiz is a trademark of the Apache Software Foundation.</p>

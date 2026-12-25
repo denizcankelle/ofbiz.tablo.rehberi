@@ -17,6 +17,7 @@
 <nav><a href="../">Apache OFBiz Tablo Rehberi</a> / <a href="../tablolar.html#m9">Siparişler</a></nav>
 <h1><code>ORDER_ITEM_BILLING</code> tablosu</h1>
 <p>Sipariş satırı ile fatura satırı bağlantısı. Apache OFBiz veritabanında, Siparişler modülünde yer alır.</p>
+<p><a href="#sorgular">Bu tabloyu kullanan 1 hazır sorgu var</a></p>
 <p>Birincil anahtar: <code>ORDER_ID + ORDER_ITEM_SEQ_ID + INVOICE_ID + INVOICE_ITEM_SEQ_ID</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -38,6 +39,8 @@
 <tr><td><code>SHIPMENT_RECEIPT_ID</code></td><td><a href="SHIPMENT_RECEIPT.html"><code>SHIPMENT_RECEIPT</code></a></td><td>RECEIPT_ID ile eşleşir</td></tr>
 <tr><td><code>ITEM_ISSUANCE_ID</code></td><td><a href="ITEM_ISSUANCE.html"><code>ITEM_ISSUANCE</code></a></td><td>ITEM_ISSUANCE_ID ile eşleşir</td></tr>
 </tbody></table>
+<h2 id="sorgular">Bu tabloyu kullanan hazır sorgular</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Faturalanmam%C4%B1%C5%9F%20sevkiyatlar">Faturalanmamış sevkiyatlar</a></li></ul>
 <p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/moduller/10-siparis.md#order_item_billing">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Apache OFBiz kaynak koduna göre hazırlandı (Aralık 2026). Tablolar sürüme ve yüklü eklentilere göre değişir. Resmî OFBiz dokümanı değildir. Apache OFBiz, Apache Software Foundation'ın markasıdır.</p>
