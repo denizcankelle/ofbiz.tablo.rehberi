@@ -17,6 +17,7 @@
 <nav><a href="../">Apache OFBiz Table Guide</a> / <a href="../tablolar.html#m9">Orders</a></nav>
 <h1><code>ORDER_ROLE</code> table</h1>
 <p>Customers, suppliers and other parties of an order. Part of the Orders module in the Apache OFBiz database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 2</a></p>
 <p>Primary key: <code>ORDER_ID + PARTY_ID + ROLE_TYPE_ID</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -31,6 +32,8 @@
 <tr><td><code>ROLE_TYPE_ID</code></td><td><a href="PARTY_ROLE.html"><code>PARTY_ROLE</code></a></td><td>PARTY_ID, ROLE_TYPE_ID match together</td></tr>
 <tr><td><code>ROLE_TYPE_ID</code></td><td><a href="ROLE_TYPE.html"><code>ROLE_TYPE</code></a></td><td>matches ROLE_TYPE_ID</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Open%20purchase%20orders">Open purchase orders</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/ofbiz-acik-satinalma-siparisleri.html">Apache OFBiz: open purchase orders SQL query</a></li></ul>
 <p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/en/modules/10-siparis.md#order_role">Open on GitHub</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>Based on the Apache OFBiz source code (December 2026). Tables vary by version and installed plugins. Not official OFBiz documentation. Apache OFBiz is a trademark of the Apache Software Foundation.</p>

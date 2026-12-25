@@ -1,0 +1,13 @@
+[
+["ofbiz-acik-satinalma-siparisleri", "Apache OFBiz açık satınalma siparişleri SQL sorgusu", "Apache OFBiz: open purchase orders SQL query", ["ORDER_HEADER", "ORDER_ITEM", "ORDER_ROLE", "SHIPMENT_RECEIPT"]],
+["ofbiz-acik-siparisler", "Apache OFBiz açık siparişler SQL sorgusu", "Apache OFBiz: open orders SQL query", ["ORDER_HEADER", "ORDER_ITEM", "ITEM_ISSUANCE"]],
+["ofbiz-acik-uretim-emirleri", "Apache OFBiz açık üretim emirleri SQL sorgusu", "Apache OFBiz: open production runs SQL query", ["WORK_EFFORT", "WORK_EFFORT_GOOD_STANDARD", "PRODUCT"]],
+["ofbiz-aylik-satis", "Apache OFBiz aylık satış SQL sorgusu", "Apache OFBiz: monthly sales SQL query", ["INVOICE", "INVOICE_ITEM"]],
+["ofbiz-en-cok-satan-urunler", "Apache OFBiz en çok satan ürünler SQL sorgusu", "Apache OFBiz: best-selling products SQL query", ["INVOICE", "INVOICE_ITEM", "PRODUCT"]],
+["ofbiz-hareketsiz-stok", "Apache OFBiz hareketsiz stok SQL sorgusu", "Apache OFBiz: slow-moving stock SQL query", ["PRODUCT", "INVENTORY_ITEM", "ITEM_ISSUANCE"]],
+["ofbiz-kritik-stok", "Apache OFBiz kritik stok SQL sorgusu", "Apache OFBiz: low stock SQL query", ["PRODUCT_FACILITY", "PRODUCT", "INVENTORY_ITEM"]],
+["ofbiz-mizan", "Apache OFBiz mizan SQL sorgusu", "Apache OFBiz: trial balance SQL query", ["ACCTG_TRANS", "ACCTG_TRANS_ENTRY", "GL_ACCOUNT"]],
+["ofbiz-musteri-acik-faturalari", "Apache OFBiz ödenmemiş müşteri faturaları SQL sorgusu", "Apache OFBiz: unpaid customer invoices SQL query", ["PARTY_GROUP", "PERSON", "INVOICE", "INVOICE_ITEM", "PAYMENT_APPLICATION", "PAYMENT"]],
+["ofbiz-stok-miktari", "Apache OFBiz stok miktarı SQL sorgusu", "Apache OFBiz: stock quantity SQL query", ["INVENTORY_ITEM", "PRODUCT", "FACILITY"]],
+["ofbiz-tedarikci-borclari", "Apache OFBiz tedarikçi borçları SQL sorgusu", "Apache OFBiz: vendor payables SQL query", ["INVOICE", "PARTY_GROUP", "PERSON", "INVOICE_ITEM", "PAYMENT_APPLICATION", "PAYMENT"]]
+]

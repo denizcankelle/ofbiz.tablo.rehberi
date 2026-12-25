@@ -17,6 +17,7 @@
 <nav><a href="../">Apache OFBiz Table Guide</a> / <a href="../tablolar.html#m12">Shipping and Receiving</a></nav>
 <h1><code>ITEM_ISSUANCE</code> table</h1>
 <p>Stock issues to orders or work. Part of the Shipping and Receiving module in the Apache OFBiz database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 5</a></p>
 <p>Primary key: <code>ITEM_ISSUANCE_ID</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -45,6 +46,8 @@
 <tr><td><code>ORDER_ITEM_SEQ_ID</code></td><td><a href="ORDER_ITEM.html"><code>ORDER_ITEM</code></a></td><td>ORDER_ID, ORDER_ITEM_SEQ_ID match together</td></tr>
 <tr><td><code>ISSUED_BY_USER_LOGIN_ID</code></td><td><a href="USER_LOGIN.html"><code>USER_LOGIN</code></a></td><td>matches USER_LOGIN_ID</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Open%20sales%20orders">Open sales orders</a></li><li><a href="../?g=sorgular&amp;q=Slow%20moving%20stock">Slow-moving stock</a></li><li><a href="../?g=sorgular&amp;q=Shipments%20not%20invoiced">Shipments not invoiced</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/ofbiz-acik-siparisler.html">Apache OFBiz: open orders SQL query</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/ofbiz-hareketsiz-stok.html">Apache OFBiz: slow-moving stock SQL query</a></li></ul>
 <h2>Tables that refer to this table</h2>
 <p><a href="INVENTORY_ITEM_DETAIL.html"><code>INVENTORY_ITEM_DETAIL</code></a>, <a href="INVENTORY_TRANSFER.html"><code>INVENTORY_TRANSFER</code></a>, <a href="ORDER_ITEM_BILLING.html"><code>ORDER_ITEM_BILLING</code></a>, <a href="ITEM_ISSUANCE_ROLE.html"><code>ITEM_ISSUANCE_ROLE</code></a></p>
 <p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/en/modules/13-sevkiyat.md#item_issuance">Open on GitHub</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>

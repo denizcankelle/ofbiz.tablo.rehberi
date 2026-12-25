@@ -17,6 +17,7 @@
 <nav><a href="../">Apache OFBiz Tablo Rehberi</a> / <a href="../tablolar.html#m9">Siparişler</a></nav>
 <h1><code>ORDER_ROLE</code> tablosu</h1>
 <p>Siparişteki müşteri, tedarikçi ve diğer kişiler. Apache OFBiz veritabanında, Siparişler modülünde yer alır.</p>
+<p><a href="#sorgular">Bu tabloyu kullanan 2 hazır sorgu var</a></p>
 <p>Birincil anahtar: <code>ORDER_ID + PARTY_ID + ROLE_TYPE_ID</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -31,6 +32,8 @@
 <tr><td><code>ROLE_TYPE_ID</code></td><td><a href="PARTY_ROLE.html"><code>PARTY_ROLE</code></a></td><td>PARTY_ID, ROLE_TYPE_ID birlikte eşleşir</td></tr>
 <tr><td><code>ROLE_TYPE_ID</code></td><td><a href="ROLE_TYPE.html"><code>ROLE_TYPE</code></a></td><td>ROLE_TYPE_ID ile eşleşir</td></tr>
 </tbody></table>
+<h2 id="sorgular">Bu tabloyu kullanan hazır sorgular</h2>
+<ul><li><a href="../?g=sorgular&amp;q=A%C3%A7%C4%B1k%20sat%C4%B1nalma%20sipari%C5%9Fleri">Açık satınalma siparişleri</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/nasil/ofbiz-acik-satinalma-siparisleri.html">Apache OFBiz açık satınalma siparişleri SQL sorgusu</a></li></ul>
 <p><a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/blob/main/moduller/10-siparis.md#order_role">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/ofbiz.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Apache OFBiz kaynak koduna göre hazırlandı (Aralık 2026). Tablolar sürüme ve yüklü eklentilere göre değişir. Resmî OFBiz dokümanı değildir. Apache OFBiz, Apache Software Foundation'ın markasıdır.</p>
