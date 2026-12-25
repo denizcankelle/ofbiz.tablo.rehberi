@@ -41,8 +41,8 @@ Açık kaynaklı Apache OFBiz ERP programının veritabanı (PostgreSQL, MySQL v
 
 - [Bütün tabloların listesi](https://denizcankelle.github.io/ofbiz.tablo.rehberi/tablolar.html): her tablo için ayrı sayfa
 - [Hızlı başlangıç: en çok kullanılan tablolar, temel kavramlar ve kodlar](ofbiz/tablolar.md)
-- [Hazır raporlar](ofbiz/raporlar/README.md): müşteri yaşlandırma, tedarikçi borçları, stok, kritik stok, açık siparişler, satış, mizan, tahsilat, üretim
-- [Tablo ilişki şeması](ofbiz/iliski-semasi.md)
+- [Hazır raporlar](ofbiz/raporlar/README.md): müşteri yaşlandırma, tedarikçi borçları, stok, kritik stok, açık siparişler, satış, mizan, tahsilat, üretim, fiyat listesi, faturalanmamış sevkiyat, iade, teklif, son kullanma, stok değeri, ekstre
+- [Tablo ilişki şeması](ofbiz/iliski-semasi.md) ([sitede görün](https://denizcankelle.github.io/erp.tablo.rehberi/sema/ofbiz.html))
 - [Sık yapılan hatalar](ofbiz/sik-yapilan-hatalar.md)
 - [Kendi sisteminizle doğrulama](dogrulama/README.md)
 - [Sürüm ve değişiklikler](DEGISIKLIKLER.md)
